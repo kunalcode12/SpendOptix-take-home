@@ -1,0 +1,5346 @@
+{
+  "snapshot_date": "2026-12-13",
+  "run_at": "2026-12-13T15:45:47.855Z",
+  "method": "ads.txt / app-ads.txt fetched live (headless Chrome when blocked), every DIRECT line looked up in the exchange sellers.json. A seat counts as \"own\" only if its sellers.json domain equals the publisher domain or OWNERDOMAIN. Names of individuals in sellers.json are withheld.",
+  "exchanges_checked": [
+    {
+      "exchange": "Google Ad Manager / AdX",
+      "system": "google.com",
+      "url": "https://storage.googleapis.com/adx-rtb-dictionaries/sellers.json",
+      "total_seats": 960408,
+      "fetched_at": "2026-12-13T13:29:47.555Z"
+    },
+    {
+      "exchange": "PubMatic",
+      "system": "pubmatic.com",
+      "url": "https://pubmatic.com/sellers.json",
+      "total_seats": 6573,
+      "fetched_at": "2026-12-13T13:29:48.787Z"
+    },
+    {
+      "exchange": "Magnite",
+      "system": "rubiconproject.com",
+      "url": "https://rubiconproject.com/sellers.json",
+      "total_seats": 3371,
+      "fetched_at": "2026-12-13T13:29:48.906Z"
+    },
+    {
+      "exchange": "Index Exchange",
+      "system": "indexexchange.com",
+      "url": "https://indexexchange.com/sellers.json",
+      "total_seats": 4053,
+      "fetched_at": "2026-12-13T13:29:51.300Z"
+    },
+    {
+      "exchange": "OpenX",
+      "system": "openx.com",
+      "url": "https://openx.com/sellers.json",
+      "total_seats": 8304,
+      "fetched_at": "2026-12-13T13:29:54.034Z"
+    },
+    {
+      "exchange": "Microsoft Monetize (Xandr)",
+      "system": "appnexus.com",
+      "url": "https://appnexus.com/sellers.json",
+      "total_seats": 1192,
+      "fetched_at": "2026-12-13T13:29:55.984Z"
+    },
+    {
+      "exchange": "Equativ",
+      "system": "smartadserver.com",
+      "url": "https://smartadserver.com/sellers.json",
+      "total_seats": 2751,
+      "fetched_at": "2026-12-13T13:29:56.146Z"
+    },
+    {
+      "exchange": "InMobi",
+      "system": "inmobi.com",
+      "url": "https://inmobi.com/sellers.json",
+      "total_seats": 3263,
+      "fetched_at": "2026-12-13T13:29:59.266Z"
+    },
+    {
+      "exchange": "TripleLift",
+      "system": "triplelift.com",
+      "url": "https://triplelift.com/sellers.json",
+      "total_seats": 8051,
+      "fetched_at": "2026-12-13T13:30:00.486Z"
+    },
+    {
+      "exchange": "Sharethrough",
+      "system": "sharethrough.com",
+      "url": "https://sharethrough.com/sellers.json",
+      "total_seats": 5253,
+      "fetched_at": "2026-12-13T13:30:01.651Z"
+    },
+    {
+      "exchange": "OneTag",
+      "system": "onetag.com",
+      "url": "https://onetag.com/sellers.json",
+      "total_seats": 2376,
+      "fetched_at": "2026-12-13T13:30:03.799Z"
+    },
+    {
+      "exchange": "Sovrn",
+      "system": "lijit.com",
+      "url": "https://lijit.com/sellers.json",
+      "total_seats": 7365,
+      "fetched_at": "2026-12-13T13:30:05.277Z"
+    },
+    {
+      "exchange": "MediaGrid (Criteo)",
+      "system": "themediagrid.com",
+      "url": "https://themediagrid.com/sellers.json",
+      "total_seats": 1702,
+      "fetched_at": "2026-12-13T13:30:07.120Z"
+    },
+    {
+      "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+      "system": "tremorhub.com",
+      "url": "https://tremorhub.com/sellers.json",
+      "total_seats": 2003,
+      "fetched_at": "2026-12-13T13:30:07.246Z"
+    },
+    {
+      "exchange": "FreeWheel",
+      "system": "freewheel.tv",
+      "url": "https://freewheel.tv/sellers.json",
+      "total_seats": 1885,
+      "fetched_at": "2026-12-13T13:30:08.199Z"
+    },
+    {
+      "exchange": "Media.net",
+      "system": "media.net",
+      "url": "https://media.net/sellers.json",
+      "total_seats": 2285,
+      "fetched_at": "2026-12-13T13:30:11.001Z"
+    },
+    {
+      "exchange": "Smaato",
+      "system": "smaato.com",
+      "url": "https://smaato.com/sellers.json",
+      "total_seats": 2182,
+      "fetched_at": "2026-12-13T13:30:11.491Z"
+    },
+    {
+      "exchange": "Teads",
+      "system": "teads.tv",
+      "url": "https://teads.tv/sellers.json",
+      "total_seats": 4040,
+      "fetched_at": "2026-12-13T13:30:12.329Z"
+    },
+    {
+      "exchange": "Nexxen (Unruly)",
+      "system": "video.unrulymedia.com",
+      "url": "https://video.unrulymedia.com/sellers.json",
+      "total_seats": 1625,
+      "fetched_at": "2026-12-13T13:30:14.239Z"
+    },
+    {
+      "exchange": "33Across",
+      "system": "33across.com",
+      "url": "https://33across.com/sellers.json",
+      "total_seats": 2181,
+      "fetched_at": "2026-12-13T13:30:15.898Z"
+    },
+    {
+      "exchange": "AMX",
+      "system": "amxrtb.com",
+      "url": "https://amxrtb.com/sellers.json",
+      "total_seats": 638,
+      "fetched_at": "2026-12-13T13:30:16.557Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": "app:jiohotstar",
+      "name": "JioHotstar (mobile app)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "934459219",
+          "title": "JioHotstar",
+          "bundle_id": "in.startv.hotstar",
+          "seller": "JIOSTAR INDIA PRIVATE LIMITED",
+          "developer_url": "http://www.hotstar.com",
+          "genre": "Entertainment",
+          "age_rating": "12+",
+          "ui_languages": [
+            "AR",
+            "EN",
+            "HE",
+            "HI",
+            "ID",
+            "MS",
+            "ML",
+            "MR",
+            "TA",
+            "TE",
+            "TH"
+          ],
+          "store_url": "https://apps.apple.com/in/app/jiohotstar/id934459219"
+        },
+        "android": {
+          "id": "in.startv.hotstar",
+          "title": "JioHotstar",
+          "developer": "JIOSTAR INDIA PRIVATE LIMITED",
+          "developer_url": "https://www.hotstar.com",
+          "genre": "Entertainment",
+          "age_rating": "Rated for 12+",
+          "installs": "1,000,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=in.startv.hotstar&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "hotstar.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://hotstar.com/app-ads.txt",
+          "final_url": "https://www.hotstar.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:jiohotstar",
+          "ctv:jiohotstar"
+        ],
+        "url": "https://hotstar.com/app-ads.txt",
+        "final_url": "https://www.hotstar.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:37.862Z",
+        "bytes": 50966,
+        "sha256": "1ec65e23474c86d6f56f4b535549b87380b96dd05d35df8c9ecb58936476d98a",
+        "file": "hotstar.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.hotstar.com/app-ads.txt",
+        "lines": 1077,
+        "direct": 319,
+        "reseller": 758,
+        "reseller_pct": 70,
+        "ad_systems": 197,
+        "invalid_lines": 5,
+        "variables": {
+          "managerdomain": [
+            "incrementx.com",
+            "tapmind.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 319,
+        "checked": 158,
+        "on_other_exchanges": 161,
+        "counts": {
+          "own": 11,
+          "own_legacy": 3,
+          "name_match": 5,
+          "intermediary": 77,
+          "other_publisher": 24,
+          "confidential": 2,
+          "not_found": 36
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-4874685623693608",
+          "name": "VIACOM 18 MEDIA PRIVATE LIMITED",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-5865740403676712",
+          "name": "Jiostar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164208",
+          "name": "Novi Digital Entertainment Pvt. Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 50
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159795",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 52
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "167545",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 53
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163612",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 55
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "166809",
+          "name": "Jiostar Sports PG",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 56
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "9htoj-ia3qm",
+          "name": "Jio Sports (Jiostar)",
+          "domain": "jiostar.com",
+          "seller_type": "PUBLISHER",
+          "line": 78
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "ez4l9-5awps",
+          "name": "Hotstar",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 83
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-1184432201279164",
+          "name": "Jiostar India Private Limited",
+          "domain": "voot.com",
+          "seller_type": "PUBLISHER",
+          "line": 4,
+          "legacy": true
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "21766",
+          "name": "Viacom18 Media Pvt. Ltd.",
+          "domain": "viacom18.com",
+          "seller_type": "PUBLISHER",
+          "line": 87,
+          "legacy": true
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "25866",
+          "name": "Viacom18 Media Pvt. Ltd.",
+          "domain": "viacom18.com",
+          "seller_type": "PUBLISHER",
+          "line": 89,
+          "legacy": true
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158991",
+          "name": "Voot (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 51
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163593",
+          "name": "VIACOM18 Media Pvt Ltd(Sports)  (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 54
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195834",
+          "name": "VIACOM18 Media Pvt Ltd (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 198
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "545631088",
+          "name": "Viacom18 Media Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 204
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559747990",
+          "name": "Viacom18 Media Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 210
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 252
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9298860897894361",
+            "name": "YieldMonk Technologies LLC",
+            "domain": "yieldmonk.com",
+            "seller_type": "PUBLISHER",
+            "line": 277
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6716102264834969",
+            "name": "Karam Media",
+            "domain": "karammedia.co.uk",
+            "seller_type": "PUBLISHER",
+            "line": 279
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2487007469518881",
+            "name": "The Unique Media",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 288
+          },
+          {
+            "exchange": "33Across",
+            "system": "33across.com",
+            "seller_id": "0010b00002e4MRRAA2",
+            "name": "NM Proprietary",
+            "domain": "nextmillennium.io",
+            "seller_type": "PUBLISHER",
+            "line": 509
+          },
+          {
+            "exchange": "MediaGrid (Criteo)",
+            "system": "themediagrid.com",
+            "seller_id": "LVXCEA",
+            "name": "Adlive Technology France",
+            "domain": "adlive.io",
+            "seller_type": "PUBLISHER",
+            "line": 595
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "161652",
+            "name": "Vertoz",
+            "domain": "incrementx.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 1087
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "164418",
+            "name": "Vertoz (via Prebid)",
+            "domain": "incrementx.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 64
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "774083553572acc",
+            "name": "Vertoz Inc",
+            "domain": "vertoz.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 65
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "80faba581f6cfb8-OB",
+            "name": "IncrementX-OB",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 73
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "21768",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 88
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "25868",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 90
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "2166",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "80faba581f6cfb8",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 66
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 164
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4071",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 166
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4073",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 167
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4074",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 168
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "130423",
+          "name": "Novi Digital Entertainment Pvt. Ltd.",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159385",
+          "name": "Novi Digital",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164274",
+          "name": "Viacom 18 (Sports Moloco ORTB)/ Star India Pvt Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164747",
+          "name": "Novi Digital Entertainment Pvt. Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "165489",
+          "name": "Novi Digital Entertainment Pvt. Ltd.",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "ctv:jiohotstar",
+      "name": "JioHotstar (CTV apps)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "ctv",
+      "stores": {},
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "hotstar.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://hotstar.com/app-ads.txt",
+          "final_url": "https://www.hotstar.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:jiohotstar",
+          "ctv:jiohotstar"
+        ],
+        "url": "https://hotstar.com/app-ads.txt",
+        "final_url": "https://www.hotstar.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:37.862Z",
+        "bytes": 50966,
+        "sha256": "1ec65e23474c86d6f56f4b535549b87380b96dd05d35df8c9ecb58936476d98a",
+        "file": "hotstar.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.hotstar.com/app-ads.txt",
+        "lines": 1077,
+        "direct": 319,
+        "reseller": 758,
+        "reseller_pct": 70,
+        "ad_systems": 197,
+        "invalid_lines": 5,
+        "variables": {
+          "managerdomain": [
+            "incrementx.com",
+            "tapmind.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 319,
+        "checked": 158,
+        "on_other_exchanges": 161,
+        "counts": {
+          "own": 11,
+          "own_legacy": 3,
+          "name_match": 5,
+          "intermediary": 77,
+          "other_publisher": 24,
+          "confidential": 2,
+          "not_found": 36
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-4874685623693608",
+          "name": "VIACOM 18 MEDIA PRIVATE LIMITED",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-5865740403676712",
+          "name": "Jiostar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164208",
+          "name": "Novi Digital Entertainment Pvt. Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 50
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159795",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 52
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "167545",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 53
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163612",
+          "name": "JioStar India Private Limited",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 55
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "166809",
+          "name": "Jiostar Sports PG",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 56
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "9htoj-ia3qm",
+          "name": "Jio Sports (Jiostar)",
+          "domain": "jiostar.com",
+          "seller_type": "PUBLISHER",
+          "line": 78
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "ez4l9-5awps",
+          "name": "Hotstar",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER",
+          "line": 83
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-1184432201279164",
+          "name": "Jiostar India Private Limited",
+          "domain": "voot.com",
+          "seller_type": "PUBLISHER",
+          "line": 4,
+          "legacy": true
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "21766",
+          "name": "Viacom18 Media Pvt. Ltd.",
+          "domain": "viacom18.com",
+          "seller_type": "PUBLISHER",
+          "line": 87,
+          "legacy": true
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "25866",
+          "name": "Viacom18 Media Pvt. Ltd.",
+          "domain": "viacom18.com",
+          "seller_type": "PUBLISHER",
+          "line": 89,
+          "legacy": true
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158991",
+          "name": "Voot (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 51
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163593",
+          "name": "VIACOM18 Media Pvt Ltd(Sports)  (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 54
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195834",
+          "name": "VIACOM18 Media Pvt Ltd (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 198
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "545631088",
+          "name": "Viacom18 Media Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 204
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559747990",
+          "name": "Viacom18 Media Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 210
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 252
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9298860897894361",
+            "name": "YieldMonk Technologies LLC",
+            "domain": "yieldmonk.com",
+            "seller_type": "PUBLISHER",
+            "line": 277
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6716102264834969",
+            "name": "Karam Media",
+            "domain": "karammedia.co.uk",
+            "seller_type": "PUBLISHER",
+            "line": 279
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2487007469518881",
+            "name": "The Unique Media",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 288
+          },
+          {
+            "exchange": "33Across",
+            "system": "33across.com",
+            "seller_id": "0010b00002e4MRRAA2",
+            "name": "NM Proprietary",
+            "domain": "nextmillennium.io",
+            "seller_type": "PUBLISHER",
+            "line": 509
+          },
+          {
+            "exchange": "MediaGrid (Criteo)",
+            "system": "themediagrid.com",
+            "seller_id": "LVXCEA",
+            "name": "Adlive Technology France",
+            "domain": "adlive.io",
+            "seller_type": "PUBLISHER",
+            "line": 595
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "161652",
+            "name": "Vertoz",
+            "domain": "incrementx.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 1087
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "164418",
+            "name": "Vertoz (via Prebid)",
+            "domain": "incrementx.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 64
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "774083553572acc",
+            "name": "Vertoz Inc",
+            "domain": "vertoz.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 65
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "80faba581f6cfb8-OB",
+            "name": "IncrementX-OB",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 73
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "21768",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 88
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "25868",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 90
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "2166",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "80faba581f6cfb8",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 66
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 164
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4071",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 166
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4073",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 167
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4074",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 168
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "130423",
+          "name": "Novi Digital Entertainment Pvt. Ltd.",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159385",
+          "name": "Novi Digital",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164274",
+          "name": "Viacom 18 (Sports Moloco ORTB)/ Star India Pvt Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164747",
+          "name": "Novi Digital Entertainment Pvt. Ltd",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "165489",
+          "name": "Novi Digital Entertainment Pvt. Ltd.",
+          "domain": "hotstar.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "web:facebook.com",
+      "name": "facebook.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "stores": {},
+      "page": null,
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://facebook.com/ads.txt",
+          "final_url": "https://www.facebook.com/ads.txt",
+          "status": 400,
+          "method": "fetch",
+          "valid": false
+        },
+        {
+          "url": "https://www.facebook.com/ads.txt",
+          "final_url": "https://www.facebook.com/ads.txt",
+          "status": 400,
+          "method": "fetch",
+          "valid": false
+        }
+      ],
+      "snapshot": null,
+      "verdict": "not_sold",
+      "verdict_text": "No - there is no ads.txt / app-ads.txt at all"
+    },
+    {
+      "id": "web:whatsapp.com",
+      "name": "whatsapp.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "stores": {},
+      "page": null,
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://whatsapp.com/ads.txt",
+          "final_url": "https://www.whatsapp.com/ads.txt",
+          "status": 400,
+          "method": "fetch",
+          "valid": false
+        },
+        {
+          "url": "https://www.whatsapp.com/ads.txt",
+          "final_url": "https://www.whatsapp.com/ads.txt",
+          "status": 400,
+          "method": "fetch",
+          "valid": false
+        }
+      ],
+      "snapshot": null,
+      "verdict": "not_sold",
+      "verdict_text": "No - there is no ads.txt / app-ads.txt at all"
+    },
+    {
+      "id": "ctv:netflix",
+      "name": "Netflix (CTV)",
+      "publisher": "Netflix Inc",
+      "environment": "ctv",
+      "stores": {
+        "android_tv": {
+          "id": "com.netflix.ninja",
+          "title": "Netflix",
+          "developer": "Netflix, Inc.",
+          "developer_url": "http://www.netflix.com",
+          "genre": "Entertainment",
+          "age_rating": "Rated for 12+",
+          "installs": "500,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=com.netflix.ninja&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "netflix.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://netflix.com/app-ads.txt",
+          "final_url": "https://www.netflix.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "ctv:netflix"
+        ],
+        "url": "https://netflix.com/app-ads.txt",
+        "final_url": "https://www.netflix.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:40.620Z",
+        "bytes": 104,
+        "sha256": "af3c71636a8a789c772f71a84d0e851f7bc4465477f302c13387b498df8c0581",
+        "file": "netflix.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.netflix.com/app-ads.txt",
+        "lines": 1,
+        "direct": 1,
+        "reseller": 0,
+        "reseller_pct": 0,
+        "ad_systems": 1,
+        "invalid_lines": 0,
+        "variables": {
+          "ownerdomain": [
+            "netflix.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 1,
+        "checked": 0,
+        "on_other_exchanges": 1,
+        "counts": {
+          "own": 0,
+          "own_legacy": 0,
+          "name_match": 0,
+          "intermediary": 0,
+          "other_publisher": 0,
+          "confidential": 0,
+          "not_found": 0
+        }
+      },
+      "own_seats": [],
+      "likely_own_seats": [],
+      "examples": {
+        "other_publisher": [],
+        "intermediary": [],
+        "not_found": []
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "ujzt8-7jnno",
+          "name": "Netflix",
+          "domain": "netflix.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "1",
+          "name": "Netflix",
+          "domain": "netflix.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "xx3vn-07mwe",
+          "name": "Netflix Test Seat",
+          "domain": "netflix.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "53lpj-rjjd0",
+          "name": "Netflix",
+          "domain": "netflix.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=netflix.com (no own seats on the exchanges checked, nothing to compare)",
+      "verdict": "own_platform_only",
+      "verdict_text": "Only the publisher's own ad platform is authorised - no SSP can sell it"
+    },
+    {
+      "id": "web:bhaskar.com",
+      "name": "bhaskar.com (Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://bhaskar.com/",
+        "finalUrl": "https://www.bhaskar.com/",
+        "status": 200,
+        "lang": "hi",
+        "title": null,
+        "method": "fetch"
+      },
+      "extra_pages": [
+        {
+          "url": "https://divyamarathi.bhaskar.com/",
+          "finalUrl": "https://divyamarathi.bhaskar.com/",
+          "status": 200,
+          "lang": "mr",
+          "title": null,
+          "method": "fetch"
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://bhaskar.com/ads.txt",
+          "final_url": "https://www.bhaskar.com/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:bhaskar.com"
+        ],
+        "url": "https://bhaskar.com/ads.txt",
+        "final_url": "https://www.bhaskar.com/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:41.293Z",
+        "bytes": 43045,
+        "sha256": "be122ba0ed5a72781c1d936e1db27d02cb807a0fc1ab2d5102c23b164f39da60",
+        "file": "bhaskar.com_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.bhaskar.com/ads.txt",
+        "lines": 927,
+        "direct": 238,
+        "reseller": 689,
+        "reseller_pct": 74,
+        "ad_systems": 160,
+        "invalid_lines": 0,
+        "variables": {}
+      },
+      "direct_check": {
+        "direct_lines": 238,
+        "checked": 116,
+        "on_other_exchanges": 122,
+        "counts": {
+          "own": 3,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 63,
+          "other_publisher": 9,
+          "confidential": 1,
+          "not_found": 35
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-3985955077200088",
+          "name": "D B CORP LIMITED - DIGITAL DIVISION",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6939370777058488",
+          "name": "D B CORP LIMITED - DIGITAL DIVISION",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "69363",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 18
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-2726387970108209",
+          "name": "D B CORP LIMITED - DIGITAL DIVISION",
+          "domain": null,
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "9144",
+          "name": "DB Corp Ltd - Digital Division",
+          "domain": "dainikbhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 9
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "187023",
+          "name": "DB CORP LTD. (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 16
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "556580513",
+          "name": "Dainik Bhaskar Digital Group (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 20
+        },
+        {
+          "exchange": "OneTag",
+          "system": "onetag.com",
+          "seller_id": "808b607544bd214-OB",
+          "name": "D.B.Corp ltd-OB",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 73
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-0283997907865840",
+            "name": "Skyline Digital",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 7
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "10726",
+            "name": "Excellence Advertising Corp.",
+            "domain": "losandes.com.ar",
+            "seller_type": "PUBLISHER",
+            "line": 12
+          },
+          {
+            "exchange": "Smaato",
+            "system": "smaato.com",
+            "seller_id": "1100053606",
+            "name": "A9 Zero1 Inc. DBA VDO.AI (110004526)",
+            "domain": "vdo.ai",
+            "seller_type": "PUBLISHER",
+            "line": 127
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-8431644635469171",
+            "name": "Digital Solution International Company Limited",
+            "domain": "ad360.live",
+            "seller_type": "PUBLISHER",
+            "line": 399
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 469
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 524
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "18796",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 19
+          },
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "545708355",
+            "name": "Somo Media LLC (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 87
+          },
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "558218698",
+            "name": "Somo Media LLC (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 95
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62e564782c44a66",
+            "name": "Zero1 Inc DBA VDO.AI",
+            "domain": "vdo.ai",
+            "seller_type": "INTERMEDIARY",
+            "line": 125
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "27408",
+            "name": "Zero1 Inc (DBA VDO.AI)",
+            "domain": "vdo.ai",
+            "seller_type": "INTERMEDIARY",
+            "line": 142
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62e564782c44a66-OB",
+            "name": "Zero1 Inc DBA VDO.AI (via OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 144
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-5894843607713008",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 4
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9293642373617664",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "8209",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 8
+          },
+          {
+            "exchange": "Teads",
+            "system": "teads.tv",
+            "seller_id": "10948",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 10
+          },
+          {
+            "exchange": "Teads",
+            "system": "teads.tv",
+            "seller_id": "23388",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 11
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "808b607544bd214",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 72
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160598",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "161004",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "6c1aff4a07e8487d96db6030c9d63cff",
+          "name": "DB Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "app:dainik-bhaskar",
+      "name": "Dainik Bhaskar app (Hindi News by Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "782321678",
+          "title": "Hindi News by Dainik Bhaskar",
+          "bundle_id": "com.DainikBhaskarNew",
+          "seller": "D. B. Corp. Ltd",
+          "developer_url": "http://www.bhaskar.com",
+          "genre": "News",
+          "age_rating": "12+",
+          "ui_languages": [
+            "HI"
+          ],
+          "store_url": "https://apps.apple.com/in/app/hindi-news-by-dainik-bhaskar/id782321678"
+        },
+        "android": {
+          "id": "com.ak.ta.dainikbhaskar.activity",
+          "title": "Hindi News by Dainik Bhaskar",
+          "developer": "Dainik Bhaskar Group",
+          "developer_url": "https://www.bhaskar.com",
+          "genre": "News & Magazines",
+          "age_rating": "Rated for 3+",
+          "installs": "100,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=com.ak.ta.dainikbhaskar.activity&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "bhaskar.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://bhaskar.com/app-ads.txt",
+          "final_url": "https://www.bhaskar.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:dainik-bhaskar"
+        ],
+        "url": "https://bhaskar.com/app-ads.txt",
+        "final_url": "https://www.bhaskar.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:42.285Z",
+        "bytes": 1540,
+        "sha256": "ee604a3deb0bbdffbe2ec448142a37b41bd83e401d3a7d8fa51486e5875d507e",
+        "file": "bhaskar.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.bhaskar.com/app-ads.txt",
+        "lines": 25,
+        "direct": 8,
+        "reseller": 17,
+        "reseller_pct": 68,
+        "ad_systems": 18,
+        "invalid_lines": 0,
+        "variables": {}
+      },
+      "direct_check": {
+        "direct_lines": 8,
+        "checked": 8,
+        "on_other_exchanges": 0,
+        "counts": {
+          "own": 2,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 1,
+          "other_publisher": 0,
+          "confidential": 0,
+          "not_found": 0
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6939370777058488",
+          "name": "D B CORP LIMITED - DIGITAL DIVISION",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "6c1aff4a07e8487d96db6030c9d63cff",
+          "name": "DB Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 24
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "156995",
+          "name": "DB Corp Ltd. - Dainik Bhaskar Group (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 3
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "9144",
+          "name": "DB Corp Ltd - Digital Division",
+          "domain": "dainikbhaskar.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "3d3544f7c4404f6ebc0a7507fcb84d1f",
+          "name": "DB Corp. Ltd.",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 7
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "187023",
+          "name": "DB CORP LTD. (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 26
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "556580513",
+          "name": "Dainik Bhaskar Digital Group (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 31
+        }
+      ],
+      "examples": {
+        "other_publisher": [],
+        "intermediary": [
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "18796",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 5
+          }
+        ],
+        "not_found": []
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-3985955077200088",
+          "name": "D B CORP LIMITED - DIGITAL DIVISION",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "69363",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160598",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "161004",
+          "name": "D B Corp Limited",
+          "domain": "bhaskar.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "app:zee-news",
+      "name": "Zee News app (Zee News: Live News in Hindi)",
+      "publisher": "Zee Media / IndiaDotcom Digital Pvt Ltd",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "1055277215",
+          "title": "Zee News Live",
+          "bundle_id": "com.zeenews.hindiNews",
+          "seller": "Zee Media Corporation Limited",
+          "developer_url": "https://zeenews.india.com/",
+          "genre": "News",
+          "age_rating": "4+",
+          "ui_languages": [
+            "EN"
+          ],
+          "store_url": "https://apps.apple.com/in/app/zee-news-live/id1055277215"
+        },
+        "android": {
+          "id": "com.zeenews.hindinews",
+          "title": "Zee News: Live News in Hindi",
+          "developer": "INDIADOTCOM DIGITAL PRIVATE LIMITED",
+          "developer_url": "https://zeenews.india.com/",
+          "genre": "News & Magazines",
+          "age_rating": "Rated for 3+",
+          "installs": "10,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=com.zeenews.hindinews&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "zeenews.india.com",
+        "india.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://zeenews.india.com/app-ads.txt",
+          "final_url": "https://zeenews.india.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:zee-news"
+        ],
+        "url": "https://zeenews.india.com/app-ads.txt",
+        "final_url": "https://zeenews.india.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:42.769Z",
+        "bytes": 112094,
+        "sha256": "64060fbce73f0798dc8c32861be27b6baa99be3b1de518eada1e45c046757ed8",
+        "file": "zeenews.india.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://zeenews.india.com/app-ads.txt",
+        "lines": 2470,
+        "direct": 542,
+        "reseller": 1928,
+        "reseller_pct": 78,
+        "ad_systems": 218,
+        "invalid_lines": 41,
+        "variables": {
+          "inventorypartnerdomain": [
+            "tappx.com",
+            "amagi.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 542,
+        "checked": 235,
+        "on_other_exchanges": 307,
+        "counts": {
+          "own": 8,
+          "own_legacy": 0,
+          "name_match": 11,
+          "intermediary": 123,
+          "other_publisher": 19,
+          "confidential": 4,
+          "not_found": 70
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-5539691492742074",
+          "name": "IndiaDotcom Digital Private Limited (IDPL)",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6717584324019958",
+          "name": "IndiaDotcom Digital Private Limited (IDPL)",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158141",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 25
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160928",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 102
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163465",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 28
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163788",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER",
+          "line": 29
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "230a48f58caf40d48ff2069536b56fe8",
+          "name": "IndiaDotCom Digital Private Limited",
+          "domain": "zeenews.india.com",
+          "seller_type": "PUBLISHER",
+          "line": 265
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-4649483402144641",
+          "name": "India Webportal Pvt Ltd",
+          "domain": null,
+          "seller_type": "PUBLISHER",
+          "line": 6
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "191716",
+          "name": "Zee Publishing (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 11
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195352",
+          "name": "Zee Publishing",
+          "domain": "bollywoodlife.com",
+          "seller_type": "PUBLISHER",
+          "line": 101
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "193817",
+          "name": "Zee Publishing",
+          "domain": "bollywoodlife.com",
+          "seller_type": "PUBLISHER",
+          "line": 13
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "205955",
+          "name": "Zee Publishing",
+          "domain": "bollywoodlife.com",
+          "seller_type": "PUBLISHER",
+          "line": 15
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159077",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 26
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "21736",
+          "name": "INDIADOTCOME DIGITAL PRIVATE LIMITED",
+          "domain": "zeenews.com",
+          "seller_type": "PUBLISHER",
+          "line": 100
+        },
+        {
+          "exchange": "Smaato",
+          "system": "smaato.com",
+          "seller_id": "1100049306",
+          "name": "A9-Zee Media 110004132",
+          "domain": "zeemedia.in",
+          "seller_type": "PUBLISHER",
+          "line": 141
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "545699047",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 122
+          },
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "545695324",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 22
+          },
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "559610052",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 21
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "358336",
+            "name": "Digital Private Limited",
+            "domain": "esselgroup.com",
+            "seller_type": "PUBLISHER",
+            "line": 118
+          },
+          {
+            "exchange": "Teads",
+            "system": "teads.tv",
+            "seller_id": "25598",
+            "name": "Unibots",
+            "domain": "unibots.in",
+            "seller_type": "PUBLISHER",
+            "line": 821
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "8683",
+            "name": "SunMedia",
+            "domain": "sunmedia.tv",
+            "seller_type": "PUBLISHER",
+            "line": 2094
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "OpenX",
+            "system": "openx.com",
+            "seller_id": "545661430",
+            "name": "Rapidcube Technologies Pvt Ltd (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 20
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "21738",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 33
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "358336-eb",
+            "name": "Digital Private Limited (via Google EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 42
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "7809",
+            "name": "TAN Media",
+            "domain": "tan-media.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 116
+          },
+          {
+            "exchange": "Smaato",
+            "system": "smaato.com",
+            "seller_id": "1100004890",
+            "name": "Smaato Managed",
+            "domain": "smaato.com",
+            "seller_type": "BOTH",
+            "line": 1293
+          },
+          {
+            "exchange": "Nexxen (Unruly)",
+            "system": "video.unrulymedia.com",
+            "seller_id": "8167205979129043832",
+            "name": "Lemma Technologies",
+            "domain": "lemmatechnologies.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 211
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Index Exchange",
+            "system": "indexexchange.com",
+            "seller_id": "208898",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14
+          },
+          {
+            "exchange": "MediaGrid (Criteo)",
+            "system": "themediagrid.com",
+            "seller_id": "3VKB7T",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 37
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "10787",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 53
+          },
+          {
+            "exchange": "FreeWheel",
+            "system": "freewheel.tv",
+            "seller_id": "1606816",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 56
+          },
+          {
+            "exchange": "FreeWheel",
+            "system": "freewheel.tv",
+            "seller_id": "1606817",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 57
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "13861",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 130
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "167150",
+          "name": "zeenews ORTB",
+          "domain": "zeenews.india.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163464",
+          "name": "Zee Entertainment Enterprises Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Smaato",
+          "system": "smaato.com",
+          "seller_id": "1100054206",
+          "name": "Indiadotcom Digital Private Limited",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "26247",
+          "name": "Indiadotcom Digital Private Limited (Zee Group)",
+          "domain": "zeenews.india.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "31803",
+          "name": "ZeeNews_CTV",
+          "domain": "zeenews.india.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "33Across",
+          "system": "33across.com",
+          "seller_id": "0014000001ZAJGVAA5",
+          "name": "India Webportal Private Limited",
+          "domain": "india.com",
+          "seller_type": "BOTH"
+        },
+        {
+          "exchange": "AMX",
+          "system": "amxrtb.com",
+          "seller_id": "105199758",
+          "name": "Zee Media",
+          "domain": "india.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "web:ndtv.com",
+      "name": "ndtv.com",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://ndtv.com/",
+        "finalUrl": "https://www.ndtv.com/",
+        "status": 200,
+        "lang": "en",
+        "title": "Get Latest News, India News, Breaking News, Today's News - NDTV.com",
+        "method": "fetch"
+      },
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://ndtv.com/ads.txt",
+          "final_url": "https://www.ndtv.com/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:ndtv.com"
+        ],
+        "url": "https://ndtv.com/ads.txt",
+        "final_url": "https://www.ndtv.com/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:42.920Z",
+        "bytes": 43499,
+        "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+        "file": "ndtv.com_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.ndtv.com/ads.txt",
+        "lines": 897,
+        "direct": 249,
+        "reseller": 648,
+        "reseller_pct": 72,
+        "ad_systems": 147,
+        "invalid_lines": 0,
+        "variables": {
+          "ownerdomain": [
+            "ndtv.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 249,
+        "checked": 113,
+        "on_other_exchanges": 136,
+        "counts": {
+          "own": 21,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 47,
+          "other_publisher": 20,
+          "confidential": 4,
+          "not_found": 16
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7641565019577886",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-8609501543919728",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6492718903754769",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7809897560547623",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "162091",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 234
+        },
+        {
+          "exchange": "Equativ",
+          "system": "smartadserver.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 347
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "199221",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 258
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559523605",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 566
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "11990",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 633
+        },
+        {
+          "exchange": "Sharethrough",
+          "system": "sharethrough.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 348
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195207",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 475
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+          "name": "NDTV CONVERGENCE LIMITED",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 499
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "542481009",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 564
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "156914",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 595
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158451",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 596
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "r6w6b-xh0ie",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "BOTH",
+          "line": 636
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 866
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "188078",
+          "name": "NDTV Convergence Limited (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 476
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+          "name": "NDTV",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 500
+        },
+        {
+          "exchange": "OneTag",
+          "system": "onetag.com",
+          "seller_id": "7c9bf33fea190a2-OB",
+          "name": "NDTV  (via OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 535
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "541190436",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 565
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846-EB",
+          "name": "NDTV (via EB Network)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 867
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-7470290111873442",
+            "name": "Adomega Mena FZC",
+            "domain": "adomega.in",
+            "seller_type": "PUBLISHER",
+            "line": 12
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 22
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 44
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 49
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "13982",
+            "name": "First Media",
+            "domain": "first.media",
+            "seller_type": "PUBLISHER",
+            "line": 415
+          },
+          {
+            "exchange": "Nexxen (Unruly)",
+            "system": "video.unrulymedia.com",
+            "seller_id": "460076256",
+            "name": "Dexerto Limited",
+            "domain": "dexerto.com",
+            "seller_type": "PUBLISHER",
+            "line": 81
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2655167539977380",
+            "name": "SMC Advertising FZ-LLC",
+            "domain": "smc.sa",
+            "seller_type": "BOTH",
+            "line": 30
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2928302863075097",
+            "name": "Idea Programmatic Solutions and Services FZ-LLC",
+            "domain": "ideanetwork.site",
+            "seller_type": "BOTH",
+            "line": 31
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20616",
+            "name": "ADPUSHUP INC.",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 39
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20618",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 40
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158260",
+            "name": "AdPushup (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 41
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158261",
+            "name": "AdPushup, Inc",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 42
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-4705378643509430",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 13
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-4653142450538603",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-7279106442205788",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1790208922999347",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9367447655012052",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 17
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "155977",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159886",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160630",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163510",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "MediaGrid (Criteo)",
+          "system": "themediagrid.com",
+          "seller_id": "KARIC6",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "26245",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "32220",
+          "name": "NDTV_CTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "33Across",
+          "system": "33across.com",
+          "seller_id": "0014000001YrMoBAAV",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "web:ndtv.in",
+      "name": "ndtv.in (NDTV India, Hindi)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://ndtv.in/",
+        "finalUrl": "https://ndtv.in/",
+        "status": 200,
+        "lang": "hi",
+        "title": "Hindi News, हिंदी न्यूज़,  बड़ी खबरें,Today Hindi News, Breaking Hindi News, Top 10 News Headlines in Hindi TodayHindi Samachar, Latest Hindi News, ताजा ख़बरें - NDTV India",
+        "method": "fetch"
+      },
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://ndtv.in/ads.txt",
+          "final_url": "https://ndtv.in/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:ndtv.in"
+        ],
+        "url": "https://ndtv.in/ads.txt",
+        "final_url": "https://ndtv.in/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:43.232Z",
+        "bytes": 43499,
+        "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+        "file": "ndtv.in_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://ndtv.in/ads.txt",
+        "lines": 897,
+        "direct": 249,
+        "reseller": 648,
+        "reseller_pct": 72,
+        "ad_systems": 147,
+        "invalid_lines": 0,
+        "variables": {
+          "ownerdomain": [
+            "ndtv.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 249,
+        "checked": 113,
+        "on_other_exchanges": 136,
+        "counts": {
+          "own": 21,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 47,
+          "other_publisher": 20,
+          "confidential": 4,
+          "not_found": 16
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7641565019577886",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-8609501543919728",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6492718903754769",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7809897560547623",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "162091",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 234
+        },
+        {
+          "exchange": "Equativ",
+          "system": "smartadserver.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 347
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "199221",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 258
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559523605",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 566
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "11990",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 633
+        },
+        {
+          "exchange": "Sharethrough",
+          "system": "sharethrough.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 348
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195207",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 475
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+          "name": "NDTV CONVERGENCE LIMITED",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 499
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "542481009",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 564
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "156914",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 595
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158451",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 596
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "r6w6b-xh0ie",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "BOTH",
+          "line": 636
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 866
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "188078",
+          "name": "NDTV Convergence Limited (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 476
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+          "name": "NDTV",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 500
+        },
+        {
+          "exchange": "OneTag",
+          "system": "onetag.com",
+          "seller_id": "7c9bf33fea190a2-OB",
+          "name": "NDTV  (via OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 535
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "541190436",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 565
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846-EB",
+          "name": "NDTV (via EB Network)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 867
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-7470290111873442",
+            "name": "Adomega Mena FZC",
+            "domain": "adomega.in",
+            "seller_type": "PUBLISHER",
+            "line": 12
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 22
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 44
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 49
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "13982",
+            "name": "First Media",
+            "domain": "first.media",
+            "seller_type": "PUBLISHER",
+            "line": 415
+          },
+          {
+            "exchange": "Nexxen (Unruly)",
+            "system": "video.unrulymedia.com",
+            "seller_id": "460076256",
+            "name": "Dexerto Limited",
+            "domain": "dexerto.com",
+            "seller_type": "PUBLISHER",
+            "line": 81
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2655167539977380",
+            "name": "SMC Advertising FZ-LLC",
+            "domain": "smc.sa",
+            "seller_type": "BOTH",
+            "line": 30
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2928302863075097",
+            "name": "Idea Programmatic Solutions and Services FZ-LLC",
+            "domain": "ideanetwork.site",
+            "seller_type": "BOTH",
+            "line": 31
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20616",
+            "name": "ADPUSHUP INC.",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 39
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20618",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 40
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158260",
+            "name": "AdPushup (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 41
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158261",
+            "name": "AdPushup, Inc",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 42
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-4705378643509430",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 13
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-4653142450538603",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-7279106442205788",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1790208922999347",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9367447655012052",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 17
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "155977",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159886",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160630",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163510",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "MediaGrid (Criteo)",
+          "system": "themediagrid.com",
+          "seller_id": "KARIC6",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "26245",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "32220",
+          "name": "NDTV_CTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "33Across",
+          "system": "33across.com",
+          "seller_id": "0014000001YrMoBAAV",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "app:ndtv",
+      "name": "NDTV app (NDTV : Daily News & Updates)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "377869410",
+          "title": "NDTV News",
+          "bundle_id": "com.ndtv.ndtvnews",
+          "seller": "NDTV Convergence Private Limited",
+          "developer_url": "https://www.ndtv.com/",
+          "genre": "News",
+          "age_rating": "12+",
+          "ui_languages": [
+            "EN"
+          ],
+          "store_url": "https://apps.apple.com/in/app/ndtv-news/id377869410"
+        },
+        "android": {
+          "id": "com.july.ndtv",
+          "title": "NDTV : Daily News & Updates",
+          "developer": "NDTV Apps",
+          "developer_url": "http://www.ndtv.com/",
+          "genre": "News & Magazines",
+          "age_rating": "Rated for 3+",
+          "installs": "10,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=com.july.ndtv&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "ndtv.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://ndtv.com/app-ads.txt",
+          "final_url": "https://www.ndtv.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:ndtv"
+        ],
+        "url": "https://ndtv.com/app-ads.txt",
+        "final_url": "https://www.ndtv.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:43.663Z",
+        "bytes": 23291,
+        "sha256": "003f67cb5856efd527944a36605633506784b90301abc1f716d3833840e14089",
+        "file": "ndtv.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.ndtv.com/app-ads.txt",
+        "lines": 474,
+        "direct": 144,
+        "reseller": 330,
+        "reseller_pct": 70,
+        "ad_systems": 121,
+        "invalid_lines": 0,
+        "variables": {
+          "ownerdomain": [
+            "ndtv.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 144,
+        "checked": 70,
+        "on_other_exchanges": 74,
+        "counts": {
+          "own": 20,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 29,
+          "other_publisher": 10,
+          "confidential": 2,
+          "not_found": 4
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7641565019577886",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-8609501543919728",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-6492718903754769",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-7809897560547623",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 5
+        },
+        {
+          "exchange": "Equativ",
+          "system": "smartadserver.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 157
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+          "name": "NDTV CONVERGENCE LIMITED",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 251
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "162091",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 130
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "11990",
+          "name": "NDTV Convergence Ltd.",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 330
+        },
+        {
+          "exchange": "Sharethrough",
+          "system": "sharethrough.com",
+          "seller_id": "4816",
+          "name": "ndtvrtb",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 158
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "195207",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 246
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "542481009",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 319
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559523605",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 321
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "156914",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 325
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158451",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 326
+        },
+        {
+          "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+          "system": "tremorhub.com",
+          "seller_id": "r6w6b-xh0ie",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "BOTH",
+          "line": 333
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER",
+          "line": 468
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "188078",
+          "name": "NDTV Convergence Limited (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 247
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+          "name": "NDTV",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 252
+        },
+        {
+          "exchange": "OneTag",
+          "system": "onetag.com",
+          "seller_id": "7c9bf33fea190a2-OB",
+          "name": "NDTV  (via OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 312
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "541190436",
+          "name": "NDTV Convergence (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 320
+        },
+        {
+          "exchange": "TripleLift",
+          "system": "triplelift.com",
+          "seller_id": "13846-EB",
+          "name": "NDTV (via EB Network)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 469
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 19
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 24
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "13982",
+            "name": "First Media",
+            "domain": "first.media",
+            "seller_type": "PUBLISHER",
+            "line": 38
+          },
+          {
+            "exchange": "Nexxen (Unruly)",
+            "system": "video.unrulymedia.com",
+            "seller_id": "460076256",
+            "name": "Dexerto Limited",
+            "domain": "dexerto.com",
+            "seller_type": "PUBLISHER",
+            "line": 56
+          },
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "7592",
+            "name": "Dexerto",
+            "domain": "dexerto.com",
+            "seller_type": "PUBLISHER",
+            "line": 58
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "system": "tremorhub.com",
+            "seller_id": "86wyq-8imy6",
+            "name": "Amagi O&O",
+            "domain": "amagi.com",
+            "seller_type": "PUBLISHER",
+            "line": 104
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20616",
+            "name": "ADPUSHUP INC.",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 14
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "20618",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 15
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158260",
+            "name": "AdPushup (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 16
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "158261",
+            "name": "AdPushup, Inc",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 17
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "161132",
+            "name": "AdPushup, Inc",
+            "domain": "adpushup.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 18
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "265720-eb",
+            "name": "AdPushup (via Google EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 20
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "21274",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 49
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "7c9bf33fea190a2",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 311
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "17576",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 331
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "155977",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "159886",
+          "name": "NDTV Convergence",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "160630",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163510",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "199221",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "MediaGrid (Criteo)",
+          "system": "themediagrid.com",
+          "seller_id": "KARIC6",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "26245",
+          "name": "NDTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "32220",
+          "name": "NDTV_CTV",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "33Across",
+          "system": "33across.com",
+          "seller_id": "0014000001YrMoBAAV",
+          "name": "NDTV Convergence Limited",
+          "domain": "ndtv.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "app:way2news",
+      "name": "Way2News app",
+      "publisher": "Way2News Pvt Ltd",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "1021537384",
+          "title": "Way2News - Short News App",
+          "bundle_id": "com.sun.Way2News",
+          "seller": "Way2Online Interactive India Private Limited",
+          "developer_url": "https://www.way2news.com",
+          "genre": "News",
+          "age_rating": "4+",
+          "ui_languages": [
+            "EN"
+          ],
+          "store_url": "https://apps.apple.com/in/app/way2news-short-news-app/id1021537384"
+        },
+        "android": {
+          "id": "sun.way2sms.hyd.com",
+          "title": "Way2News Daily News App",
+          "developer": "Way2News Private Limited",
+          "developer_url": "https://www.way2news.com",
+          "genre": "News & Magazines",
+          "age_rating": "Rated for 3+",
+          "installs": "50,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "way2news.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://way2news.com/app-ads.txt",
+          "final_url": "https://way2news.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:way2news"
+        ],
+        "url": "https://way2news.com/app-ads.txt",
+        "final_url": "https://way2news.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:45.005Z",
+        "bytes": 364923,
+        "sha256": "bd204ff052762c468bdee2366349b630584ab6489694fa624601bd6c6218de41",
+        "file": "way2news.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://way2news.com/app-ads.txt",
+        "lines": 7996,
+        "direct": 1176,
+        "reseller": 6820,
+        "reseller_pct": 85,
+        "ad_systems": 623,
+        "invalid_lines": 0,
+        "variables": {
+          "inventorypartnerdomain": [
+            "thegermanemedia.com"
+          ],
+          "managerdomain": [
+            "streamlyn.com",
+            "thegermanemedia.com",
+            "yieldmonk.com",
+            "anymanager.io"
+          ],
+          "ownerdomain": [
+            "way2news.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 1176,
+        "checked": 413,
+        "on_other_exchanges": 763,
+        "counts": {
+          "own": 2,
+          "own_legacy": 0,
+          "name_match": 2,
+          "intermediary": 184,
+          "other_publisher": 43,
+          "confidential": 7,
+          "not_found": 175
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-5935134472332636",
+          "name": "Way2news Private limited",
+          "domain": "way2news.com",
+          "seller_type": "PUBLISHER",
+          "line": 2351
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "53b5780f9880488c8cb1e4b34f115c17",
+          "name": "Way2News Private Limited",
+          "domain": "way2news.com",
+          "seller_type": "PUBLISHER",
+          "line": 2956
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559675084",
+          "name": "ADMOB way2news private limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 4100
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "560716329",
+          "name": "GAM Way2News Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 4112
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "33Across",
+            "system": "33across.com",
+            "seller_id": "0010b00002e4MRRAA2",
+            "name": "NM Proprietary",
+            "domain": "nextmillennium.io",
+            "seller_type": "PUBLISHER",
+            "line": 34
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "280",
+            "name": "Microsoft Advertising Exchange",
+            "domain": "microsoft.com",
+            "seller_type": "PUBLISHER",
+            "line": 875
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2505569504233831",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2163
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2749054827332983",
+            "name": "GreedyGame Inc.",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2177
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2843405949989126",
+            "name": "Maelico LTD",
+            "domain": "hyperaudience.com",
+            "seller_type": "PUBLISHER",
+            "line": 2180
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-3076479851646180",
+            "name": "Readwhere Digital DMCC",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2197
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "33Across",
+            "system": "33across.com",
+            "seller_id": "0010b00001rrPUnAAM",
+            "name": "The COOL Company",
+            "domain": "insticator.com",
+            "seller_type": "BOTH",
+            "line": 32
+          },
+          {
+            "exchange": "33Across",
+            "system": "33across.com",
+            "seller_id": "001Pg000002MH4HIAW",
+            "name": "Smaato",
+            "domain": "smaato.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 49
+          },
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199388",
+            "name": "Insticator",
+            "domain": "insticator.com",
+            "seller_type": "BOTH",
+            "line": 625
+          },
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199445",
+            "name": "diDNA",
+            "domain": "didna.io",
+            "seller_type": "INTERMEDIARY",
+            "line": 628
+          },
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199467",
+            "name": "Next Millenium",
+            "domain": "nextmillennium.io",
+            "seller_type": "BOTH",
+            "line": 629
+          },
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199579",
+            "name": "Duration Media",
+            "domain": "durationmedia.net",
+            "seller_type": "INTERMEDIARY",
+            "line": 635
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199546",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 634
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "12366",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 742
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "13841",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 803
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "15799",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 841
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "15846",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 844
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "3567",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 880
+          }
+        ]
+      },
+      "own_seats_not_in_file": [],
+      "ownerdomain_check": "OWNERDOMAIN=way2news.com matches the publisher's seats",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "web:dailyhunt.in",
+      "name": "dailyhunt.in",
+      "publisher": "Eterno Infotech (VerSe Innovation)",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://dailyhunt.in/",
+        "finalUrl": "https://dailyhunt.in/",
+        "status": 200,
+        "lang": "en",
+        "title": "Dailyhunt - Personalized News in 14 Indian Languages | Latest Updates",
+        "method": "fetch"
+      },
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://dailyhunt.in/ads.txt",
+          "final_url": "https://dailyhunt.in/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:dailyhunt.in"
+        ],
+        "url": "https://dailyhunt.in/ads.txt",
+        "final_url": "https://dailyhunt.in/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:45.155Z",
+        "bytes": 103285,
+        "sha256": "5dfbdfa0fe10b50361f3f478625a65082fc6a284dbf569906a760b5b82fd2c6c",
+        "file": "dailyhunt.in_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://dailyhunt.in/ads.txt",
+        "lines": 2265,
+        "direct": 475,
+        "reseller": 1790,
+        "reseller_pct": 79,
+        "ad_systems": 341,
+        "invalid_lines": 13,
+        "variables": {
+          "ownerdomain": [
+            "dailyhunt.in"
+          ],
+          "managerdomain": [
+            "nexverse.ai"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 475,
+        "checked": 187,
+        "on_other_exchanges": 288,
+        "counts": {
+          "own": 6,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 100,
+          "other_publisher": 15,
+          "confidential": 0,
+          "not_found": 61
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "200644",
+          "name": "ETERNO INFOTECH PRIVATE LIMITED",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER",
+          "line": 172
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-9660255799901050",
+          "name": "Eterno Infotech Pvt Ltd",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER",
+          "line": 397
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "156489",
+          "name": "Eterno Infotech Private Limited",
+          "domain": "dailyhunt.com",
+          "seller_type": "PUBLISHER",
+          "line": 415
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "167893",
+          "name": "Eterno Infotech Private Limited (Dailyhunt)",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER",
+          "line": 417
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "16164",
+          "name": "Eterno Infotech Pvt. Ltd. dba Dailyhunt",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER",
+          "line": 739
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "29103",
+          "name": "Eterno Infotech Pvt Ltd",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER",
+          "line": 974
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "21d105dbff274edebe3d5f0f325d13a5",
+          "name": "Eterno Infotech",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 319
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158336",
+          "name": "Eterno Infotech Private Limited (Dailyhunt) (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 414
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559805998",
+          "name": "Eterno infotech pvt ltd",
+          "domain": "eternoinfotech.com",
+          "seller_type": "PUBLISHER",
+          "line": 598
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "564844097",
+          "name": "Eterno infotech pvt ltd",
+          "domain": "eternoinfotech.com",
+          "seller_type": "PUBLISHER",
+          "line": 600
+        },
+        {
+          "exchange": "OneTag",
+          "system": "onetag.com",
+          "seller_id": "8a66baf2a052b48-OB",
+          "name": "Eterno Infotech Private Limited -OB",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 730
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-3619133031508264",
+            "name": "WebTVAsia Sdn Bhd",
+            "domain": "webtvasia.com",
+            "seller_type": "PUBLISHER",
+            "line": 405
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-5539691492742074",
+            "name": "IndiaDotcom Digital Private Limited (IDPL)",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 411
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6488206828617342",
+            "name": "individual (name withheld)",
+            "domain": "napeek.com",
+            "seller_type": "PUBLISHER",
+            "line": 494
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-3076479851646180",
+            "name": "Readwhere Digital DMCC",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 542
+          },
+          {
+            "exchange": "Teads",
+            "system": "teads.tv",
+            "seller_id": "26836",
+            "name": "TapMind Technologies Private Limited",
+            "domain": "tapmind.com",
+            "seller_type": "PUBLISHER",
+            "line": 591
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2843405949989126",
+            "name": "Maelico LTD",
+            "domain": "hyperaudience.com",
+            "seller_type": "PUBLISHER",
+            "line": 659
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1714061154748628",
+            "name": "Streamlyn Semisoft Private Limited",
+            "domain": "tapmind.com",
+            "seller_type": "BOTH",
+            "line": 1847
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-8686615022940025",
+            "name": "TapMind Technologies Pte Ltd",
+            "domain": "tapmind.com",
+            "seller_type": "BOTH",
+            "line": 1848
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "349013",
+            "name": "MGID Inc",
+            "domain": "mgid.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 64
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "349013-eb",
+            "name": "MGID Inc (via Google EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 65
+          },
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199704",
+            "name": "Mgid",
+            "domain": "mgid.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 152
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "7cd9d7c7c13ff36",
+            "name": "MGID Inc.",
+            "domain": "mgid.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 99
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "TripleLift",
+            "system": "triplelift.com",
+            "seller_id": "7845",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "3782",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 20
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2031672524179033",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 886
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 206
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4071",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 208
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "4073",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 209
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "158618",
+          "name": "Eterno Infotech Private Limited",
+          "domain": "dailyhunt.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "MediaGrid (Criteo)",
+          "system": "themediagrid.com",
+          "seller_id": "JFVZW3",
+          "name": "Eterno Infotech Private Limited",
+          "domain": "dailyhunt.in",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=dailyhunt.in matches the publisher's seats",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "app:roblox",
+      "name": "Roblox",
+      "publisher": "Roblox Corporation",
+      "environment": "app",
+      "stores": {
+        "ios": {
+          "id": "431946152",
+          "title": "Roblox",
+          "bundle_id": "com.roblox.robloxmobile",
+          "seller": "Roblox Corporation",
+          "developer_url": "http://www.roblox.com/",
+          "genre": "Games",
+          "age_rating": "12+",
+          "ui_languages": [
+            "EN",
+            "FR",
+            "DE",
+            "ID",
+            "IT",
+            "JA",
+            "KO",
+            "PT",
+            "RU",
+            "ZH",
+            "ES",
+            "TH",
+            "ZH",
+            "TR",
+            "VI"
+          ],
+          "store_url": "https://apps.apple.com/in/app/roblox/id431946152"
+        },
+        "android": {
+          "id": "com.roblox.client",
+          "title": "Roblox",
+          "developer": "Roblox Corporation",
+          "developer_url": "http://www.roblox.com",
+          "genre": "Adventure",
+          "age_rating": "Rated for 12+",
+          "installs": "1,000,000,000+",
+          "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=in"
+        }
+      },
+      "page": null,
+      "extra_pages": [],
+      "developer_hosts": [
+        "roblox.com"
+      ],
+      "attempts": [
+        {
+          "url": "https://roblox.com/app-ads.txt",
+          "final_url": "https://www.roblox.com/app-ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "app:roblox"
+        ],
+        "url": "https://roblox.com/app-ads.txt",
+        "final_url": "https://www.roblox.com/app-ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:46.421Z",
+        "bytes": 805,
+        "sha256": "0ba2ce55d6a6718c2f19ae15450f23f90de1cec868a42c5b2c14f19289bd615a",
+        "file": "roblox.com_app-ads.txt"
+      },
+      "ads_file": {
+        "url": "https://www.roblox.com/app-ads.txt",
+        "lines": 15,
+        "direct": 9,
+        "reseller": 6,
+        "reseller_pct": 40,
+        "ad_systems": 12,
+        "invalid_lines": 0,
+        "variables": {}
+      },
+      "direct_check": {
+        "direct_lines": 9,
+        "checked": 8,
+        "on_other_exchanges": 1,
+        "counts": {
+          "own": 2,
+          "own_legacy": 0,
+          "name_match": 3,
+          "intermediary": 1,
+          "other_publisher": 0,
+          "confidential": 1,
+          "not_found": 1
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "164509",
+          "name": "Roblox",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER",
+          "line": 1
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-2259409436529642",
+          "name": "Roblox Advertising Services, LLC",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER",
+          "line": 4
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "166802",
+          "name": "Roblox (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 6
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "214070",
+          "name": "Roblox Corporation (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 7
+        },
+        {
+          "exchange": "InMobi",
+          "system": "inmobi.com",
+          "seller_id": "351176ac251d40529aec1a0204f17303",
+          "name": "Roblox Advertising Services, LLC",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 14
+        }
+      ],
+      "examples": {
+        "other_publisher": [],
+        "intermediary": [
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "19318",
+            "name": "Google",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 5
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1067768462113947",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 3
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "Equativ",
+          "system": "smartadserver.com",
+          "seller_id": "5968",
+          "name": "Roblox",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Sharethrough",
+          "system": "sharethrough.com",
+          "seller_id": "5968",
+          "name": "Roblox",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "Sovrn",
+          "system": "lijit.com",
+          "seller_id": "25567",
+          "name": "roblox.com",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "33Across",
+          "system": "33across.com",
+          "seller_id": "0010b00001si4qtAAA",
+          "name": "Roblox Corporation",
+          "domain": "roblox.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    },
+    {
+      "id": "web:sarkariresult.com",
+      "name": "sarkariresult.com",
+      "publisher": "unknown (managed by vdo.ai per ads.txt)",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://sarkariresult.com/",
+        "finalUrl": "https://www.sarkariresult.com/",
+        "status": 200,
+        "lang": "en-US",
+        "title": "SarkariResult.com : Sarkari Result 2026 Official Website for Sarkari Results",
+        "method": "fetch"
+      },
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://sarkariresult.com/ads.txt",
+          "final_url": "https://sarkariresult.com/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:sarkariresult.com"
+        ],
+        "url": "https://sarkariresult.com/ads.txt",
+        "final_url": "https://sarkariresult.com/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:46.462Z",
+        "bytes": 47042,
+        "sha256": "43be251fe1d20300164db116ee19eccdd99c78390d6aa7358ad1a42687524fb5",
+        "file": "sarkariresult.com_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://sarkariresult.com/ads.txt",
+        "lines": 1026,
+        "direct": 229,
+        "reseller": 797,
+        "reseller_pct": 78,
+        "ad_systems": 174,
+        "invalid_lines": 4,
+        "variables": {
+          "managerdomain": [
+            "vdo.ai"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 229,
+        "checked": 91,
+        "on_other_exchanges": 138,
+        "counts": {
+          "own": 0,
+          "own_legacy": 0,
+          "name_match": 0,
+          "intermediary": 45,
+          "other_publisher": 13,
+          "confidential": 3,
+          "not_found": 30
+        }
+      },
+      "own_seats": [],
+      "likely_own_seats": [],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9222595088627935",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 1
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-8431644635469171",
+            "name": "Digital Solution International Company Limited",
+            "domain": "ad360.live",
+            "seller_type": "PUBLISHER",
+            "line": 35
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "160665",
+            "name": "Rakuten",
+            "domain": "rakuten.tv",
+            "seller_type": "PUBLISHER",
+            "line": 89
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1661229542422591",
+            "name": "BIGFOURTH GLOBAL ADVERTISING PTE LTD",
+            "domain": "inauanngon.com",
+            "seller_type": "PUBLISHER",
+            "line": 206
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-8926073280154137",
+            "name": "BIGFOURTH GLOBAL ADVERTISING PTE LTD",
+            "domain": "inauanngon.com",
+            "seller_type": "PUBLISHER",
+            "line": 207
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1409218547787175",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 210
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "161652",
+            "name": "Vertoz",
+            "domain": "incrementx.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 36
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "774083553572acc",
+            "name": "Vertoz Inc",
+            "domain": "vertoz.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 37
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "27408",
+            "name": "Zero1 Inc (DBA VDO.AI)",
+            "domain": "vdo.ai",
+            "seller_type": "INTERMEDIARY",
+            "line": 66
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "10815",
+            "name": "Adnimation LTD",
+            "domain": "adnimation.com",
+            "seller_type": "BOTH",
+            "line": 81
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62d98ebd4882fb0",
+            "name": "Adnimation",
+            "domain": "adnimation.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 85
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "62d98ebd4882fb0-OB",
+            "name": "Adnimation (via OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 86
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "InMobi",
+            "system": "inmobi.com",
+            "seller_id": "64390d9c0d0541bc9b06ab42a124b396",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 38
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6645287046856849",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 44
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-5348345762832984",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 69
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9084396328078500",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 70
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-6914523826711866",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 71
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-7119804600138686",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 72
+          }
+        ]
+      },
+      "own_seats_not_in_file": [],
+      "ownerdomain_check": "no OWNERDOMAIN declared",
+      "verdict": "resold_only",
+      "lookalikes": {
+        "count": 29,
+        "distinct_domains": 27,
+        "examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1426535712342366",
+            "name": "Sarkari Result",
+            "domain": "sarkariresultsearch.com",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1503059099560106",
+            "name": "individual (name withheld)",
+            "domain": "sarkariresult.study",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-1979526588016615",
+            "name": "individual (name withheld)",
+            "domain": "thesarkariresults.com.co",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2168269096483308",
+            "name": "individual (name withheld)",
+            "domain": "dailysarkariresults.com",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2272840966344738",
+            "name": "individual (name withheld)",
+            "domain": "sarkariresultscafe.com",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2551156693767010",
+            "name": "individual (name withheld)",
+            "domain": "sarkariresultlives.com",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2559024342600252",
+            "name": "individual (name withheld)",
+            "domain": "sarkariresultsjob.com",
+            "seller_type": "PUBLISHER"
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-2611177574909359",
+            "name": "individual (name withheld)",
+            "domain": "rajsarkariresult.com",
+            "seller_type": "PUBLISHER"
+          }
+        ]
+      },
+      "verdict_text": "Yes, but only through other companies' seats (no seat with the publisher's domain on the exchanges checked)"
+    },
+    {
+      "id": "web:tv9hindi.com",
+      "name": "tv9hindi.com (only in the audience split, not in the export)",
+      "publisher": "Associated Broadcasting Co Pvt Ltd (TV9)",
+      "environment": "web",
+      "stores": {},
+      "page": {
+        "url": "https://tv9hindi.com/",
+        "finalUrl": "https://www.tv9hindi.com/",
+        "status": 200,
+        "lang": "hi",
+        "title": "Hindi News: हिंदी न्यूज़, Latest & Breaking News in Hindi, आज का ताजा समाचार, Hindi Samachar | TV9 भारतवर्ष",
+        "method": "fetch"
+      },
+      "extra_pages": [],
+      "attempts": [
+        {
+          "url": "https://tv9hindi.com/ads.txt",
+          "final_url": "https://tv9hindi.com/ads.txt",
+          "status": 200,
+          "method": "fetch",
+          "valid": true
+        }
+      ],
+      "snapshot": {
+        "properties": [
+          "web:tv9hindi.com"
+        ],
+        "url": "https://tv9hindi.com/ads.txt",
+        "final_url": "https://tv9hindi.com/ads.txt",
+        "status": 200,
+        "method": "fetch",
+        "fetched_at": "2026-12-13T15:45:46.749Z",
+        "bytes": 182679,
+        "sha256": "6a764e5e758d26fc23e7c8152604e005470ad2b890f85d37eb9583a62a062daa",
+        "file": "tv9hindi.com_ads.txt"
+      },
+      "ads_file": {
+        "url": "https://tv9hindi.com/ads.txt",
+        "lines": 3865,
+        "direct": 803,
+        "reseller": 3062,
+        "reseller_pct": 79,
+        "ad_systems": 286,
+        "invalid_lines": 4,
+        "variables": {
+          "inventorypartnerdomain": [
+            "voisetech.com",
+            "amagi.com",
+            "voisetech.com"
+          ],
+          "managerdomain": [
+            "adapex.io",
+            "adpushup.com"
+          ],
+          "ownerdomain": [
+            "tv9telugu.com"
+          ]
+        }
+      },
+      "direct_check": {
+        "direct_lines": 803,
+        "checked": 338,
+        "on_other_exchanges": 465,
+        "counts": {
+          "own": 8,
+          "own_legacy": 0,
+          "name_match": 5,
+          "intermediary": 195,
+          "other_publisher": 48,
+          "confidential": 8,
+          "not_found": 74
+        }
+      },
+      "own_seats": [
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "557921614",
+          "name": "Associated Broadcasting Company Pvt Ltd",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 2631
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "559452362",
+          "name": "Associated Broadcasting Company Pvt Ltd",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 2632
+        },
+        {
+          "exchange": "OpenX",
+          "system": "openx.com",
+          "seller_id": "561242664",
+          "name": "Associated Broadcasting Company Pvt Ltd",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 2633
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "163246",
+          "name": "TV9 India",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 2641
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "166978",
+          "name": "Associated Broadcasting Company Private Limited",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 2642
+        },
+        {
+          "exchange": "Equativ",
+          "system": "smartadserver.com",
+          "seller_id": "5961",
+          "name": "Tv9com",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 3028
+        },
+        {
+          "exchange": "Sharethrough",
+          "system": "sharethrough.com",
+          "seller_id": "5961",
+          "name": "Tv9com",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 3029
+        },
+        {
+          "exchange": "Magnite",
+          "system": "rubiconproject.com",
+          "seller_id": "24832",
+          "name": "Associated Broadcasting Company Private Limited",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER",
+          "line": 4253
+        }
+      ],
+      "likely_own_seats": [
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-3954569533798621",
+          "name": "Associated Broadcasting Co Pvt Ltd",
+          "domain": null,
+          "seller_type": "PUBLISHER",
+          "line": 2
+        },
+        {
+          "exchange": "Google Ad Manager / AdX",
+          "system": "google.com",
+          "seller_id": "pub-5316967398532234",
+          "name": "Associated Broadcasting Co Pvt Ltd",
+          "domain": null,
+          "seller_type": "PUBLISHER",
+          "line": 3
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "161810",
+          "name": "Associated Broadcasting Company Private Limited (via EB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 2640
+        },
+        {
+          "exchange": "Index Exchange",
+          "system": "indexexchange.com",
+          "seller_id": "199061",
+          "name": "Associated Broadcasting Company Private Limited (via Google OB)",
+          "domain": "google.com",
+          "seller_type": "INTERMEDIARY",
+          "line": 2663
+        },
+        {
+          "exchange": "Teads",
+          "system": "teads.tv",
+          "seller_id": "26264",
+          "name": "Associated Broadcasting Company Private Limited (TV9 Network)",
+          "domain": "tv9marathi.com",
+          "seller_type": "PUBLISHER",
+          "line": 2979
+        }
+      ],
+      "examples": {
+        "other_publisher": [
+          {
+            "exchange": "Teads",
+            "system": "teads.tv",
+            "seller_id": "21974",
+            "name": "Anphonic FZ LLC",
+            "domain": "alchemyx.io",
+            "seller_type": "PUBLISHER",
+            "line": 167
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-9828813683935848",
+            "name": "ADBATTLE TECHNOLOGIES - FZCO",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 175
+          },
+          {
+            "exchange": "Media.net",
+            "system": "media.net",
+            "seller_id": "8CUTQ396X",
+            "name": "MGID",
+            "domain": "mgid.com",
+            "seller_type": "PUBLISHER",
+            "line": 457
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-3701918577924839",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 710
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-5258294772616347",
+            "name": "DISKWALA LLC",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 1081
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "system": "google.com",
+            "seller_id": "pub-3712980317884292",
+            "name": "WEFORADS PTE. LTD.",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 1082
+          }
+        ],
+        "intermediary": [
+          {
+            "exchange": "AMX",
+            "system": "amxrtb.com",
+            "seller_id": "105199687",
+            "name": "Anphonic FZ LLC",
+            "domain": "alchemyx.io",
+            "seller_type": "INTERMEDIARY",
+            "line": 75
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "397546",
+            "name": "Seedtag",
+            "domain": "seedtag.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 3384
+          },
+          {
+            "exchange": "OneTag",
+            "system": "onetag.com",
+            "seller_id": "75601b04186d260",
+            "name": "SeedTag",
+            "domain": "seedtag.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 3387
+          },
+          {
+            "exchange": "Equativ",
+            "system": "smartadserver.com",
+            "seller_id": "3050",
+            "name": "Seedtag",
+            "domain": "seedtag.com",
+            "seller_type": "BOTH",
+            "line": 3380
+          },
+          {
+            "exchange": "PubMatic",
+            "system": "pubmatic.com",
+            "seller_id": "157743",
+            "name": "Seedtag Advertising, S.L.",
+            "domain": "seedtag.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 3382
+          },
+          {
+            "exchange": "Magnite",
+            "system": "rubiconproject.com",
+            "seller_id": "17280",
+            "name": "Seedtag Advertising SL",
+            "domain": "seedtag.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 3379
+          }
+        ],
+        "not_found": [
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "595834",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 39
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "595834-eb",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 40
+          },
+          {
+            "exchange": "Smaato",
+            "system": "smaato.com",
+            "seller_id": "1100056735",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 470
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "system": "appnexus.com",
+            "seller_id": "2020000186",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 472
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "587302",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 677
+          },
+          {
+            "exchange": "Sovrn",
+            "system": "lijit.com",
+            "seller_id": "587302-eb",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 678
+          }
+        ]
+      },
+      "own_seats_not_in_file": [
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "161755",
+          "name": "TV9 India",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER"
+        },
+        {
+          "exchange": "PubMatic",
+          "system": "pubmatic.com",
+          "seller_id": "167903",
+          "name": "TV9 India",
+          "domain": "tv9.com",
+          "seller_type": "PUBLISHER"
+        }
+      ],
+      "ownerdomain_check": "OWNERDOMAIN=tv9telugu.com but the publisher's own seats use tv9.com",
+      "verdict": "sold_own_seat",
+      "verdict_text": "Yes - sold through the publisher's own seat(s)"
+    }
+  ]
+}

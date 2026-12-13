@@ -1,0 +1,30 @@
+{
+  "_about": "Everything I relied on that isn't in evidence/. The web demo (About tab) and the doc read this file; the README has the same list. App Store / Play Store pages and the 21 sellers.json URLs are in evidence/verification.json.",
+  "sources": [
+    { "group": "Standards", "label": "IAB Tech Lab: ads.txt / app-ads.txt (1.1)", "url": "https://iabtechlab.com/ads-txt/", "used_for": "file format, DIRECT vs RESELLER, OWNERDOMAIN / MANAGERDOMAIN" },
+    { "group": "Standards", "label": "IAB Tech Lab: sellers.json", "url": "https://iabtechlab.com/sellers-json/", "used_for": "seller_type, domain, confidential seats" },
+    { "group": "Standards", "label": "IAB Tech Lab: OpenRTB 2.6", "url": "https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md", "used_for": "geo.region is an ISO 3166-2 code, so state targeting needs IN-UP etc." },
+    { "group": "Standards", "label": "ISO 3166-2:IN (Indian state codes)", "url": "https://en.wikipedia.org/wiki/ISO_3166-2:IN", "used_for": "IN-UP = Uttar Pradesh" },
+    { "group": "Standards", "label": "ISO 639-1 language codes", "url": "https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes", "used_for": "hi, mr, te... in the cleaned file" },
+
+    { "group": "DV360", "label": "DV360 Help: household income targeting (country list includes India)", "url": "https://support.google.com/displayvideo/answer/6071542", "used_for": "A03" },
+    { "group": "DV360", "label": "DV360 API: HouseholdIncome", "url": "https://developers.google.com/display-video/api/reference/rest/v4/HouseholdIncome", "used_for": "percentile tiers (Top 10% ... Lower 50%, Unknown)" },
+    { "group": "DV360", "label": "DV360 API: AgeRange", "url": "https://developers.google.com/display-video/api/reference/rest/v4/AgeRange", "used_for": "55-64 and 65+ are separate, plus Unknown (A07)" },
+
+    { "group": "Market facts", "label": "JioHotstar 451M monthly users in FY26 (indiantelevision.com, 20 Jun 2026)", "url": "https://www.indiantelevision.com/iworld/jiohotstar-clocks-451-million-monthly-users-in-fy26-says-ambani/", "used_for": "I23" },
+    { "group": "Market facts", "label": "India's CTV audience: 207M viewers, ~62-65M homes (exchange4media, 2026)", "url": "https://www.exchange4media.com/digital-news/indias-ctv-audience-hits-207-million-as-rural-viewing-doubles-reshaping-tv-advertising-157474.html", "used_for": "I22" },
+    { "group": "Market facts", "label": "ndtv.com 37.3M users, Feb 2026 Comscore (exchange4media; page blocks bots, figure from the search snippet)", "url": "https://www.exchange4media.com/industry-briefing-news/ndtvcom-remains-most-visited-english-news-site-in-india-153186.html", "used_for": "I24" },
+    { "group": "Market facts", "label": "Netflix ad tier: 15 new markets for 2027, India not one of them (medianews4u, 21 Oct 2026)", "url": "https://www.medianews4u.com/netflix-lowers-2026-ad-revenue-target-to-2-7-billion-plans-expansion-into-15-new-markets/", "used_for": "I03" },
+    { "group": "Market facts", "label": "Roblox ad age rules and user ages (AdExchanger, 4 Jun 2026)", "url": "https://www.adexchanger.com/gaming/roblox-opens-up-advertising-to-kids-under-13/", "used_for": "I04" },
+    { "group": "Market facts", "label": "WhatsApp ads in the Updates tab, bought via Meta's tools (Meta newsroom, 16 Jun 2025)", "url": "https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/", "used_for": "I02" },
+    { "group": "Market facts", "label": "Curation fees: median 14% where curators charge a margin (Jounce Media via AdExchanger)", "url": "https://www.adexchanger.com/programmatic/publishers-dont-fear-curation-fees-theyre-just-the-same-old-ad-tech-tax", "used_for": "I27" },
+    { "group": "Market facts", "label": "IAB Europe supply-chain transparency study, Aug 2025: ~79% of ads.txt lines matched sellers.json (PPC Land)", "url": "https://ppc.land/european-publishers-show-73-adoption-of-supply-chain-transparency-standards/", "used_for": "for scale next to my 29% unlisted DIRECT lines (S03)" },
+
+    { "group": "Regulation", "label": "DPDP Rules 2025 notified, PIB backgrounder (14 Nov 2025)", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655", "used_for": "I04: no tracking or targeted ads to under-18s" },
+    { "group": "Regulation", "label": "DPDP Rules 2025, which rules start when (SCC Online)", "url": "https://www.scconline.com/blog/post/2025/11/14/meity-notified-digital-personal-data-protection-rules-2025/", "used_for": "I04: most obligations, incl. children's, from 13 May 2027" },
+
+    { "group": "Store listings", "label": "Way2News on the App Store (8 languages)", "url": "https://apps.apple.com/in/app/way2news-short-news-app/id1021537384", "used_for": "I11, I14" },
+    { "group": "Store listings", "label": "Zee News on Google Play (9 languages, no Punjabi)", "url": "https://play.google.com/store/apps/details?id=com.zeenews.hindinews", "used_for": "I07" },
+    { "group": "Store listings", "label": "NDTV on Google Play", "url": "https://play.google.com/store/apps/details?id=com.july.ndtv", "used_for": "I13, I18" }
+  ]
+}

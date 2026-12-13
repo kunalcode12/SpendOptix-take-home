@@ -1,0 +1,14 @@
+# deps / caches
+node_modules/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.vercel
+
+# my own notes - not part of the submission
+PLAN.md
+ARCHITECTURE.md
+PREP_GUIDE.md
+assignment.md
+_private/

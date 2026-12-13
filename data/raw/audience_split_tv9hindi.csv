@@ -1,0 +1,13 @@
+site,reach_m,dimension,bucket,share_pct
+tv9hindi.com,18,gender,Male,62
+tv9hindi.com,18,gender,Female,38
+tv9hindi.com,18,age,18-24,18
+tv9hindi.com,18,age,25-34,26
+tv9hindi.com,18,age,35-44,24
+tv9hindi.com,18,age,45-54,14
+tv9hindi.com,18,age,55+,18
+tv9hindi.com,18,household_income,"Premium (₹1,00,000+)",4
+tv9hindi.com,18,household_income,"Upper-Middle (₹60,000–99,999)",12
+tv9hindi.com,18,household_income,"Middle (₹30,000–59,999)",27
+tv9hindi.com,18,household_income,"Lower-Middle (₹15,000–29,999)",33
+tv9hindi.com,18,household_income,"Value (under ₹15,000)",25

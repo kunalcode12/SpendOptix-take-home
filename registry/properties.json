@@ -1,0 +1,527 @@
+{
+  "_about": "One entry per real property (site / app / CTV app). This is the 'golden record' the raw rows get matched to. IDs come from the App Store / Play Store (looked up 13 Dec 2026). 'aliases' = how the raw export names it + which environment, used for matching. 'decision' is my call after checking, see data/clean/issues.csv for why.",
+  "properties": [
+    {
+      "id": "app:jiohotstar",
+      "name": "JioHotstar (mobile app)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "Entertainment / OTT (incl. live sports)",
+      "languages": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ml",
+        "mr",
+        "kn",
+        "bn"
+      ],
+      "languages_source": "App Store localisations (hi, en, ta, te, ml, mr) + regional Star channels on the app (Suvarna = kn, Jalsha = bn)",
+      "ios_id": "934459219",
+      "android_id": "in.startv.hotstar",
+      "app_ads_domain": "hotstar.com",
+      "owner_domains": [
+        "hotstar.com",
+        "jiohotstar.com",
+        "jiostar.com"
+      ],
+      "legacy_domains": [
+        "voot.com",
+        "jiocinema.com",
+        "viacom18.com"
+      ],
+      "aliases": [
+        [
+          "JioHotstar",
+          "app"
+        ]
+      ],
+      "benchmarks": [
+        {
+          "label": "451M monthly active users (FY26 average, company-reported)",
+          "value_m": 451,
+          "source": "Akash Ambani at Reliance AGM, via indiantelevision.com, 20 Jun 2026",
+          "url": "https://www.indiantelevision.com/iworld/jiohotstar-clocks-451-million-monthly-users-in-fy26-says-ambani/"
+        }
+      ],
+      "decision": "check",
+      "decision_note": "Real and sold through JioStar's own seats. Reach number is undefined and well below what JioStar reports, languages were incomplete.",
+      "name_patterns": "jio ?star|hotstar|viacom ?18|novi digital|star india|voot|jio ?cinema|jio sports",
+      "primary_language": "hi"
+    },
+    {
+      "id": "ctv:jiohotstar",
+      "name": "JioHotstar (CTV apps)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "ctv",
+      "device": "ctv",
+      "category": "Entertainment / OTT (incl. live sports)",
+      "languages": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ml",
+        "mr",
+        "kn",
+        "bn"
+      ],
+      "languages_source": "same catalogue as the mobile app",
+      "ctv_store_ids": "TODO: Samsung / LG / Fire TV IDs - no public lookup API, would need the CTV stores or JioStar",
+      "app_ads_domain": "hotstar.com",
+      "owner_domains": [
+        "hotstar.com",
+        "jiohotstar.com",
+        "jiostar.com"
+      ],
+      "legacy_domains": [
+        "voot.com",
+        "jiocinema.com",
+        "viacom18.com"
+      ],
+      "aliases": [
+        [
+          "JioHotstar",
+          "ctv"
+        ]
+      ],
+      "benchmarks": [
+        {
+          "label": "62-65M CTV households in all of India (207M viewers)",
+          "value_m": 65,
+          "source": "WPP Media + The Trade Desk with Ormax, via exchange4media, 2026",
+          "url": "https://www.exchange4media.com/digital-news/indias-ctv-audience-hits-207-million-as-rural-viewing-doubles-reshaping-tv-advertising-157474.html"
+        }
+      ],
+      "decision": "check",
+      "decision_note": "Sold programmatically (JioStar seats + Magnite streaming lines). 130.4M is ~2x every CTV household in India, so it can only be people (co-viewing), not homes or devices - the unit has to be stated.",
+      "name_patterns": "jio ?star|hotstar|viacom ?18|novi digital|star india|voot|jio ?cinema|jio sports",
+      "primary_language": "hi"
+    },
+    {
+      "id": "web:facebook.com",
+      "name": "facebook.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Social (walled garden)",
+      "languages": [],
+      "domain": "facebook.com",
+      "owner_domains": [
+        "facebook.com"
+      ],
+      "aliases": [
+        [
+          "facebook.com",
+          "web"
+        ]
+      ],
+      "decision": "removed",
+      "decision_note": "No ads.txt (HTTP 400). Meta sells its own apps/sites only through Meta Ads Manager, not via SSPs/DV360. Probably mislabelled traffic (referrer, or facebook.com picked up as an ad system name)."
+    },
+    {
+      "id": "web:whatsapp.com",
+      "name": "whatsapp.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Messaging (walled garden)",
+      "languages": [],
+      "domain": "whatsapp.com",
+      "owner_domains": [
+        "whatsapp.com"
+      ],
+      "aliases": [
+        [
+          "whatsapp.com",
+          "web"
+        ]
+      ],
+      "decision": "removed",
+      "decision_note": "No ads.txt (HTTP 400). whatsapp.com has no ad slots; WhatsApp's Status ads are bought in Meta Ads Manager, in-app only."
+    },
+    {
+      "id": "ctv:netflix",
+      "name": "Netflix (CTV)",
+      "publisher": "Netflix Inc",
+      "environment": "ctv",
+      "device": "ctv",
+      "category": "Entertainment / OTT",
+      "languages": [],
+      "android_tv_id": "com.netflix.ninja",
+      "app_ads_domain": "netflix.com",
+      "owner_domains": [
+        "netflix.com"
+      ],
+      "aliases": [
+        [
+          "Netflix",
+          "ctv"
+        ]
+      ],
+      "benchmarks": [
+        {
+          "label": "Ad tier not offered in India; India not in the 15 markets named for 2027",
+          "source": "medianews4u, 21 Oct 2026",
+          "url": "https://www.medianews4u.com/netflix-lowers-2026-ad-revenue-target-to-2-7-billion-plans-expansion-into-15-new-markets/"
+        }
+      ],
+      "decision": "removed",
+      "decision_note": "Netflix has no ad-supported plan in India. Its app-ads.txt only authorises netflix.com itself (in-house ad server), so no SSP can sell it anyway.",
+      "name_patterns": "netflix"
+    },
+    {
+      "id": "web:bhaskar.com",
+      "name": "bhaskar.com (Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "languages": [
+        "hi"
+      ],
+      "languages_source": "site declares <html lang=\"hi\">; the Marathi edition lives on divyamarathi.bhaskar.com (lang=\"mr\")",
+      "domain": "bhaskar.com",
+      "extra_pages": [
+        "https://divyamarathi.bhaskar.com/"
+      ],
+      "owner_domains": [
+        "bhaskar.com",
+        "divyabhaskar.co.in"
+      ],
+      "aliases": [
+        [
+          "bhaskar.com",
+          "web"
+        ]
+      ],
+      "decision": "ready",
+      "decision_note": "Language was wrong (Marathi). Fixed to Hindi.",
+      "name_patterns": "d\\.? ?b\\.? ?corp|bhaskar",
+      "primary_language": "hi"
+    },
+    {
+      "id": "app:dainik-bhaskar",
+      "name": "Dainik Bhaskar app (Hindi News by Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "languages": [
+        "hi"
+      ],
+      "languages_source": "store listing (Hindi News by Dainik Bhaskar)",
+      "ios_id": "782321678",
+      "android_id": "com.ak.ta.dainikbhaskar.activity",
+      "app_ads_domain": "bhaskar.com",
+      "owner_domains": [
+        "bhaskar.com",
+        "divyabhaskar.co.in"
+      ],
+      "aliases": [
+        [
+          "Dainik Bhaskar",
+          "app"
+        ]
+      ],
+      "decision": "ready",
+      "decision_note": "Looks right. Same publisher as bhaskar.com - group them so reach isn't added twice.",
+      "name_patterns": "d\\.? ?b\\.? ?corp|bhaskar",
+      "primary_language": "hi"
+    },
+    {
+      "id": "app:zee-news",
+      "name": "Zee News app (Zee News: Live News in Hindi)",
+      "publisher": "Zee Media / IndiaDotcom Digital Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "languages": [
+        "hi",
+        "en",
+        "mr",
+        "bn",
+        "ta",
+        "ml",
+        "gu",
+        "te",
+        "kn"
+      ],
+      "languages_source": "Play Store listing: '9 different languages - English, Hindi, Marathi, Bengali, Tamil, Malayalam, Gujarati, Telugu and Kannada'. Hindi is primary (title + iOS bundle com.zeenews.hindiNews). No Punjabi.",
+      "ios_id": "1055277215",
+      "android_id": "com.zeenews.hindinews",
+      "app_ads_domain": "zeenews.india.com",
+      "owner_domains": [
+        "zeenews.india.com",
+        "india.com"
+      ],
+      "aliases": [
+        [
+          "Zee News",
+          "app"
+        ]
+      ],
+      "decision": "ready",
+      "decision_note": "Language was wrong (Punjabi is not even one of the app's 9 languages). Primary language is Hindi.",
+      "name_patterns": "indiadotcom|india ?dot ?com|zee|india webportal",
+      "primary_language": "hi"
+    },
+    {
+      "id": "web:ndtv.com",
+      "name": "ndtv.com",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "languages": [
+        "en"
+      ],
+      "domain": "ndtv.com",
+      "owner_domains": [
+        "ndtv.com",
+        "ndtv.in"
+      ],
+      "aliases": [
+        [
+          "ndtv.com",
+          "web"
+        ]
+      ],
+      "benchmarks": [
+        {
+          "label": "37.3M users, Feb 2026 (Comscore MMX Multi-Platform, as reported)",
+          "value_m": 37.3,
+          "source": "exchange4media (article blocks automated readers; figure taken from search snippet)",
+          "url": "https://www.exchange4media.com/industry-briefing-news/ndtvcom-remains-most-visited-english-news-site-in-india-153186.html"
+        }
+      ],
+      "decision": "ready",
+      "decision_note": "Fine. Same publisher (and same ads.txt file) as ndtv.in.",
+      "name_patterns": "ndtv",
+      "primary_language": "en"
+    },
+    {
+      "id": "web:ndtv.in",
+      "name": "ndtv.in (NDTV India, Hindi)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "languages": [
+        "hi"
+      ],
+      "languages_source": "ndtv.in declares <html lang=\"hi\"> and its title says NDTV India (Hindi). Note: curl requests to ndtv sites sometimes get Akamai \"Access Denied\", the crawler falls back to headless Chrome then",
+      "domain": "ndtv.in",
+      "owner_domains": [
+        "ndtv.com",
+        "ndtv.in"
+      ],
+      "aliases": [
+        [
+          "ndtv.in",
+          "web"
+        ]
+      ],
+      "decision": "ready",
+      "decision_note": "Language was wrong (English). ndtv.in is NDTV's Hindi site.",
+      "name_patterns": "ndtv",
+      "primary_language": "hi"
+    },
+    {
+      "id": "app:ndtv",
+      "name": "NDTV app (NDTV : Daily News & Updates)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "languages": [
+        "en",
+        "hi",
+        "mr"
+      ],
+      "languages_source": "Play Store listing: one app with NDTV, NDTV World, NDTV India (Hindi), NDTV Marathi, NDTV MP-CG, NDTV Rajasthan",
+      "ios_id": "377869410",
+      "android_id": "com.july.ndtv",
+      "app_ads_domain": "ndtv.com",
+      "owner_domains": [
+        "ndtv.com",
+        "ndtv.in"
+      ],
+      "aliases": [
+        [
+          "NDTV",
+          "app"
+        ]
+      ],
+      "decision": "check",
+      "decision_note": "'NDTV' is ambiguous - NDTV publishes several apps (News, Profit, Cricket...). I assumed the main news app. It also carries Marathi now.",
+      "name_patterns": "ndtv",
+      "primary_language": "en"
+    },
+    {
+      "id": "app:way2news",
+      "name": "Way2News app",
+      "publisher": "Way2News Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News (hyperlocal short news)",
+      "languages": [
+        "te",
+        "ta",
+        "kn",
+        "hi",
+        "mr",
+        "bn",
+        "ml",
+        "gu"
+      ],
+      "languages_source": "App Store description: 'eight Indian languages - Telugu, Tamil, Kannada, Hindi, Marathi, Bengali, Malayalam & Gujarati'",
+      "ios_id": "1021537384",
+      "android_id": "sun.way2sms.hyd.com",
+      "app_ads_domain": "way2news.com",
+      "owner_domains": [
+        "way2news.com",
+        "way2online.com"
+      ],
+      "aliases": [
+        [
+          "Way2News",
+          "app"
+        ],
+        [
+          "Way2News - Short News App",
+          "app"
+        ]
+      ],
+      "decision": "check",
+      "decision_note": "Rows 12 and 13 are the same app (13 uses the iOS store title). Merged. It's a news app, not OTT; the video row at a Rs 60 floor needs confirming with the publisher.",
+      "name_patterns": "way2",
+      "primary_language": "te"
+    },
+    {
+      "id": "web:dailyhunt.in",
+      "name": "dailyhunt.in",
+      "publisher": "Eterno Infotech (VerSe Innovation)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News (aggregator - 5000+ publishers)",
+      "languages": [
+        "hi",
+        "en",
+        "bn",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa",
+        "ta",
+        "te",
+        "ur",
+        "as"
+      ],
+      "languages_source": "App Store localisations for Dailyhunt (Indian languages only). Per-language share on the web site unknown.",
+      "domain": "dailyhunt.in",
+      "owner_domains": [
+        "dailyhunt.in",
+        "dailyhunt.com",
+        "m.dailyhunt.in"
+      ],
+      "aliases": [
+        [
+          "dailyhunt.in",
+          "web"
+        ]
+      ],
+      "decision": "check",
+      "decision_note": "'Multilingual' can't be filtered - replaced by the list. It's an aggregator, so brand safety depends on the source publisher.",
+      "name_patterns": "eterno|dailyhunt|verse innovation",
+      "primary_language": null
+    },
+    {
+      "id": "app:roblox",
+      "name": "Roblox",
+      "publisher": "Roblox Corporation",
+      "environment": "app",
+      "device": "mobile",
+      "category": "Gaming",
+      "languages": [
+        "en"
+      ],
+      "ios_id": "431946152",
+      "android_id": "com.roblox.client",
+      "app_ads_domain": "roblox.com",
+      "owner_domains": [
+        "roblox.com"
+      ],
+      "aliases": [
+        [
+          "Roblox",
+          "app"
+        ]
+      ],
+      "benchmarks": [
+        {
+          "label": "Of age-verified users (Q4 2025): 35% under 13, 38% 13-17, 27% 18+",
+          "source": "AdExchanger, 4 Jun 2026",
+          "url": "https://www.adexchanger.com/gaming/roblox-opens-up-advertising-to-kids-under-13/"
+        }
+      ],
+      "decision": "restricted",
+      "decision_note": "Real programmatic inventory (13+ only), but mostly minors. India's DPDP Rules ban targeted ads to under-18s from 13 May 2027, and it isn't Indian OTT/CTV/regional. Keep out of default results.",
+      "name_patterns": "roblox",
+      "primary_language": "en"
+    },
+    {
+      "id": "web:sarkariresult.com",
+      "name": "sarkariresult.com",
+      "publisher": "unknown (managed by vdo.ai per ads.txt)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Jobs / exam results",
+      "languages": [
+        "en"
+      ],
+      "languages_source": "site declares <html lang=\"en-US\"> and is mostly English; the audience is Hindi-belt, which is probably where 'Hindi' came from",
+      "domain": "sarkariresult.com",
+      "owner_domains": [
+        "sarkariresult.com"
+      ],
+      "aliases": [
+        [
+          "sarkariresult.com",
+          "web"
+        ]
+      ],
+      "decision": "restricted",
+      "decision_note": "Not news, English site, no seller on the exchanges we checked carries its domain (resold through partners), and lots of look-alike domains sell under the same name.",
+      "lookalike_pattern": "sarkari\\s*-?\\s*results?",
+      "primary_language": "en"
+    },
+    {
+      "id": "web:tv9hindi.com",
+      "name": "tv9hindi.com (only in the audience split, not in the export)",
+      "publisher": "Associated Broadcasting Co Pvt Ltd (TV9)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "languages": [
+        "hi"
+      ],
+      "domain": "tv9hindi.com",
+      "owner_domains": [
+        "tv9hindi.com",
+        "tv9.com",
+        "tv9telugu.com"
+      ],
+      "aliases": [],
+      "in_export": false,
+      "decision": "not_in_export",
+      "decision_note": "Has an audience split in the console but no row in the export. Verified anyway because it's the best Hindi-news match for the planner query.",
+      "name_patterns": "associated broadcasting|tv9",
+      "primary_language": "hi"
+    }
+  ]
+}

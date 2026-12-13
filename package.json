@@ -1,0 +1,25 @@
+{
+  "name": "spendoptix-inventory-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SpendOptix take-home: checking, cleaning and verifying a sample of Discover Inventory rows",
+  "author": "Kunal Sharma",
+  "type": "module",
+  "scripts": {
+    "verify": "node --max-old-space-size=4096 scripts/verify.js",
+    "clean": "node scripts/clean.js",
+    "search": "node scripts/search.js",
+    "web": "node scripts/build-web.js",
+    "doc": "node scripts/build-doc.js",
+    "serve": "node scripts/serve.js",
+    "build": "npm run clean && npm run web && npm run doc",
+    "all": "npm run verify && npm run build"
+  },
+  "dependencies": {
+    "google-play-scraper": "^10.1.4",
+    "puppeteer": "^26.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
