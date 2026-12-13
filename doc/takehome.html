@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SpendOptix take-home - Kunal Sharma</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif; font-size: 9.6pt; line-height: 1.3; color: #111; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 1mm; }
+  h2 { font-size: 11.2pt; margin: 3.2mm 0 1.2mm; padding-bottom: 0.6mm; border-bottom: 1px solid #999; }
+  p { margin: 0 0 1.4mm; }
+  ul, ol { margin: 0 0 1.4mm; padding-left: 4.5mm; }
+  li { margin-bottom: 0.6mm; }
+  a { color: #1a4fb5; text-decoration: none; }
+  .by { color: #444; margin-bottom: 2mm; }
+  .summary { background: #f2f4f7; padding: 1.8mm 2.5mm; border-left: 2px solid #1a4fb5; margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; margin: 0.5mm 0 1.5mm; }
+  th, td { border: 1px solid #bbb; padding: 0.9mm 1.4mm; vertical-align: top; text-align: left; }
+  th { background: #eceef1; font-size: 8.8pt; }
+  td { font-size: 8.9pt; }
+  td.n { text-align: center; font-weight: bold; }
+  .small { font-size: 8.6pt; color: #333; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .q { font-style: italic; }
+  .no { color: #a33; font-weight: bold; }
+  .yes { color: #1d6b2f; font-weight: bold; }
+  code { font-family: Consolas, monospace; font-size: 8.4pt; background: #f2f2f2; padding: 0 0.6mm; }
+  tr, li, .summary, p.small { break-inside: avoid; }
+  h2 { break-after: avoid; }
+</style>
+</head>
+<body>
+
+<h1>Discover Inventory check: what's wrong, what's real, what a planner should see</h1>
+<div class="by">Kunal Sharma · SpendOptix Junior PM take-home · 13 Dec 2026 ·
+  Code + cleaned data: <a href="{{REPO_URL}}">{{REPO_URL}}</a> · Demo: <a href="{{DEMO_URL}}">{{DEMO_URL}}</a></div>
+
+<div class="summary">
+I matched the 16 rows to real properties (domain / store IDs), checked each against its live ads.txt or app-ads.txt,
+the exchanges' sellers.json and the store listings, and cleaned only what I could prove. Short version: <b>3 rows can't be bought at all,
+4 have the wrong language</b> (3 are Hindi news sites, exactly what part 3 asks for), and <b>most reach and floor values look like
+placeholders</b>. Root cause: rows are names with no IDs, so nothing checks them on the way in.
+</div>
+
+<h2>1. Top 5 problems, ranked by how much they'd hurt a planner's trust or a campaign</h2>
+<table>
+  <thead><tr><th style="width:3%">#</th><th style="width:13.5%">Problem</th><th style="width:9.5%">Rows</th><th style="width:45%">What I found / why it hurts</th><th>What I did / would do</th></tr></thead>
+  <tr><td class="n">1</td><td><b>Inventory nobody can buy is listed</b></td><td>3, 4, 5<br>(+15, 16 restricted)</td>
+    <td>facebook.com and whatsapp.com have no ads.txt (HTTP 400); Meta only sells its own properties in its own ad tools. Netflix has no ad plan in India and its app-ads.txt authorises only netflix.com. The planner finds out at activation, and after that doubts every other row.</td>
+    <td>Removed (kept in the file with the reason). Ingest rule: no ads.txt or no authorised seller = not listed. Roblox (mostly minors, DPDP) and sarkariresult.com (resold only, 29 look-alikes) restricted.</td></tr>
+  <tr><td class="n">2</td><td><b>Wrong language on inventory that's sold by language</b></td><td>6, 8, 10, 16 wrong; 6 more incomplete</td>
+    <td>bhaskar.com is Hindi, not Marathi (Marathi lives on divyamarathi.bhaskar.com). Zee News app is Hindi, not Punjabi (Punjabi isn't even one of its 9 languages). ndtv.in is NDTV India, Hindi, not English. A "Hindi news" search silently misses three of its best answers.</td>
+    <td>Fixed from the page's <code>lang</code> attribute and store listings (ISO codes, main + others). Content language is not audience language: sarkariresult.com is an English site with a Hindi-belt audience.</td></tr>
+  <tr><td class="n">3</td><td><b>Same inventory listed several ways, no IDs</b></td><td>12+13, 9-11, 6+7, 1+2</td>
+    <td>Way2News is in twice (row 13's name is its iOS store title) with different reach, format and language. JioHotstar's seats carry 7 different names in sellers.json (Star / Viacom18 / Voot leftovers). Without IDs nothing can be deduped, checked or added up.</td>
+    <td>One canonical ID per property with the publisher above it (<code>registry/properties.json</code>). Rows must match an ID to be listed. Merged 12+13; grouped NDTV and Bhaskar by publisher.</td></tr>
+  <tr><td class="n">4</td><td><b>Reach and floor look generated, not measured</b></td><td>reach 11/16, floor 9/16</td>
+    <td>11 of 16 reach values are exactly a round number x 0.9 (315 = 350 x 0.9, 31.5 = 35 x 0.9...); chance alone would give about 2. 9 floors are exactly ₹60, including a video row. JioHotstar CTV's 130.4M is about twice India's 62-65M CTV homes, so it must be people, but nothing says so.</td>
+    <td>Kept as reported and flagged, not "fixed". Reach needs metric, unit, period, source and date; floor = what a DV360 bid must beat (gross, INR, FX date).</td></tr>
+  <tr><td class="n">5</td><td><b>Audience split can't support targeting</b></td><td>tv9hindi.com</td>
+    <td>Gender and age are separate, so "women 25-34" can't be worked out. Income adds to 101 with no period, and rupee bands don't map to DV360's percentile tiers. And tv9hindi.com isn't in the export at all.</td>
+    <td>Store gender x age (x state) as one table with source, date and an unknown share; use DV360's own buckets.</td></tr>
+</table>
+<p class="small">All 41 issues: <code>data/clean/issues.csv</code>. Cleaned file: <code>data/clean/inventory_clean.csv</code>, assumptions in <code>data/clean/assumptions.md</code>.
+Two rules: nothing deleted silently, and no invented numbers (doubtful values are flagged, not replaced).</p>
+
+<h2>2. Three rows checked against public sources</h2>
+<p class="small">Picked to show three different failures. The same check ran on all 16 rows (<code>evidence/verification.md</code>).</p>
+<table>
+  <thead><tr><th style="width:15%">Row</th><th style="width:42%">Sold programmatically? Through which sellers?</th><th>What the row gets wrong</th></tr></thead>
+  <tr><td><b>ndtv.in</b> (row 10)</td>
+    <td><span class="yes">Yes, own seats.</span> ndtv.in/ads.txt (897 lines, byte-identical to ndtv.com's, OWNERDOMAIN=ndtv.com) authorises NDTV Convergence's own seats on 10 exchanges, e.g. Google pub-7641565019577886, PubMatic 162091, Index 199221, Magnite 11990.</td>
+    <td><b>Language.</b> The site declares <code>lang="hi"</code> and its title says NDTV India: it's NDTV's Hindi site. Smaller: 16 of 113 DIRECT lines I could check aren't in the exchange's sellers.json, and PubMatic 165691 (listed DIRECT) is Fugo Games' seat.</td></tr>
+  <tr><td><b>Way2News</b> (rows 12 + 13)</td>
+    <td><span class="yes">Yes</span>, but mostly through others. way2news.com/app-ads.txt has 7,996 lines, 85% RESELLER, 623 ad systems and 4 manager domains. Only 2 own seats: Google pub-5935134472332636 and InMobi. 175 of 413 checkable DIRECT lines aren't in sellers.json at all.</td>
+    <td><b>Duplicate.</b> One app, listed twice (iOS 1021537384 / Android sun.way2sms.hyd.com). It's a news app, not OTT, so "video at ₹60" needs confirming. 8 languages, not 1-3. Any deal on it should be pinned to the own seat.</td></tr>
+  <tr><td><b>JioHotstar CTV</b> (row 2)</td>
+    <td><span class="yes">Yes, own seats.</span> hotstar.com/app-ads.txt (1,077 lines, 70% reseller) lists JioStar's own seats on Google, PubMatic and Magnite Streaming ("Hotstar", "Jio Sports"), plus pre-merger Viacom18 / Voot seats.</td>
+    <td><b>Reach unit.</b> 130.4M is about 2x every CTV home in India, so it can only be people (co-viewing). Languages: 8, not 2. No CTV store IDs (Samsung / LG / Fire TV have no public lookup), so only the shared app-ads.txt could be checked.</td></tr>
+</table>
+<p class="small">The rest in one line: facebook.com / whatsapp.com have no ads.txt; Netflix's app-ads.txt is one line, itself; sarkariresult.com has no seat with its own domain on 21 exchanges, is run by a monetisation partner (vdo.ai) and has 29 look-alike seats.
+Across the 12 distinct files, <b>502 of 1,737 checked DIRECT lines (29%) name a seat the exchange's sellers.json doesn't list</b> (closed seats, typos or incomplete files; IAB Europe's 2025 study matched ~79% of lines, so it's common). Files rot, so this has to run on a schedule, not once.</p>
+
+<h2>3. "<span class="q">Hindi news, mobile, Uttar Pradesh, women 25-34, floor under ₹100</span>"</h2>
+<p><b>What the planner should see, top to bottom</b></p>
+<ol>
+  <li><b>The query split into filters, honestly.</b> Hindi, news, mobile and floor &lt; ₹100 are applied. Uttar Pradesh and women 25-34 are shown as <i>"not in the data yet"</i> with a one-line reason. Results are for all of India and all adults, and the screen says so instead of quietly dropping the filters.</li>
+  <li><b>7 results, ranked:</b> Dainik Bhaskar app and Zee News app (Hindi-first news apps) → bhaskar.com and ndtv.in (Hindi news sites, but "mobile share unknown" because web rows mix desktop) → Way2News and NDTV app (Hindi is one of several languages; status "check") → dailyhunt.in (13 languages, aggregator). Each shows its status, "own seat verified", reach <i>as reported</i> with a warning, and the ₹60 floor marked "probably a default, confirm before bidding".</li>
+  <li><b>Near miss: tv9hindi.com.</b> Best fit on paper (Hindi news, own seats on 5 exchanges, the only site with an audience split) but it has no row or floor in the export.</li>
+  <li><b>Collapsed at the bottom:</b> the 5 hidden rows with reasons, so nobody wonders where facebook.com went.</li>
+</ol>
+<p><b>Why that order:</b> language fit matters most to this buyer, then how sure we are (ready before check), then device certainty (apps are definitely mobile). Reported reach is only a tie-break, because I don't trust it yet.</p>
+<p><b>Data needed to answer it properly</b></p>
+<ul>
+  <li><b>State split per property:</b> share of impressions from IN-UP, from SSP / bid-stream geo (<code>device.geo.region</code>).</li>
+  <li><b>Gender x age as one table per property</b>, not two separate splits, with source, date and an unknown share. The best I can do today for tv9hindi is 38% x 26% ≈ 9.9% (~1.8M), and only if gender and age were independent. I wouldn't show that number.</li>
+  <li><b>Mobile vs desktop split</b> for web properties, and <b>Hindi share of impressions</b> for multi-language apps (Way2News, NDTV, Dailyhunt).</li>
+  <li><b>The real deal floor</b> (gross, incl. curation fee) and deal ID per property.</li>
+</ul>
+<p>End state: one number per row, <i>"est. UP women 25-34 impressions per month"</i>, with a confidence label next to it.</p>
+
+<h2>4. What I built (bonus)</h2>
+<div class="two">
+<div>
+<ul>
+  <li><code>npm run verify</code>: crawler. App Store / Play Store lookup → developer site → ads.txt / app-ads.txt (falls back to headless Chrome if a site blocks plain requests) → dated snapshot with sha256 → page language → every DIRECT line looked up in sellers.json from 21 exchanges (~1M seats).</li>
+  <li><code>npm run clean</code>: runs the checks on the raw export (x0.9 and ₹60 patterns, duplicates, malformed fields, sums), matches rows to the registry, writes the cleaned CSVs and issue log.</li>
+  <li><code>npm run search</code> and the <a href="{{DEMO_URL}}">web demo</a>: the part 3 search, with every row's evidence one click away.</li>
+</ul>
+</div>
+<div>
+<p><b>What I'd do next</b></p>
+<ul>
+  <li>Run the crawler weekly and alert when a seller disappears or a file changes.</li>
+  <li>Make "no ID or no authorised seller = not listed" an ingest rule, plus a walled-garden blocklist.</li>
+  <li>Pin every curated deal to the publisher's own seat IDs, not just the domain.</li>
+  <li>Keep source platform, seller ID and last-verified date on every row.</li>
+</ul>
+</div>
+</div>
+
+<h2>5. Questions I'd ask the team before going further</h2>
+<ul>
+  <li>Which platform sent each row, and when was it last synced? (The export doesn't say, so when two rows disagree I can't tell which one to trust.)</li>
+  <li>What is <code>reach_m</code> exactly: users, devices or households, over what period, measured by whom? Is the x0.9 a deliberate haircut?</li>
+  <li>Are floors gross or net of our curation fee, and is ₹60 a real floor or the platform's default?</li>
+  <li>Is tv9hindi.com live inventory? If so, why does it have an audience split but no row in the export?</li>
+</ul>
+
+<h2>6. AI use</h2>
+<p>I used Claude (Anthropic) throughout: to research and fact-check sources, to write most of the code with me, and to draft this doc.
+I went through the findings and the calls on each row myself, and every number here comes from the saved evidence or a linked source.</p>
+
+<h2>Sources (full list in the README)</h2>
+<p class="small">
+<a href="https://iabtechlab.com/ads-txt/">IAB Tech Lab ads.txt / app-ads.txt</a> ·
+<a href="https://iabtechlab.com/sellers-json/">IAB Tech Lab sellers.json</a> ·
+<a href="https://support.google.com/displayvideo/answer/6071542">DV360 household income targeting</a> ·
+<a href="https://developers.google.com/display-video/api/reference/rest/v4/HouseholdIncome">DV360 income tiers</a> ·
+<a href="https://www.indiantelevision.com/iworld/jiohotstar-clocks-451-million-monthly-users-in-fy26-says-ambani/">JioHotstar 451M MAU (Jun 2026)</a> ·
+<a href="https://www.exchange4media.com/digital-news/indias-ctv-audience-hits-207-million-as-rural-viewing-doubles-reshaping-tv-advertising-157474.html">India CTV homes (2026)</a> ·
+<a href="https://www.medianews4u.com/netflix-lowers-2026-ad-revenue-target-to-2-7-billion-plans-expansion-into-15-new-markets/">Netflix ad-tier markets (Oct 2026)</a> ·
+<a href="https://www.adexchanger.com/gaming/roblox-opens-up-advertising-to-kids-under-13/">Roblox user ages (Jun 2026)</a> ·
+<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2190655">DPDP Rules 2025</a> ·
+<a href="https://www.adexchanger.com/programmatic/publishers-dont-fear-curation-fees-theyre-just-the-same-old-ad-tech-tax">Jounce on curation fees</a> ·
+<a href="https://ppc.land/european-publishers-show-73-adoption-of-supply-chain-transparency-standards/">IAB Europe ads.txt study (2025)</a> ·
+App Store / Play Store listings linked in <code>evidence/verification.md</code>.
+</p>
+
+</body>
+</html>
