@@ -7,7 +7,7 @@ I took the 16 rows from the Discover Inventory export, matched each one to a rea
 - **The 2-page doc:** [`doc/SpendOptix_TakeHome_Kunal_Sharma.pdf`](doc/SpendOptix_TakeHome_Kunal_Sharma.pdf)
 - **Cleaned data:** [`data/clean/inventory_clean.csv`](data/clean/inventory_clean.csv) + [`assumptions.md`](data/clean/assumptions.md) + the full [`issues.csv`](data/clean/issues.csv)
 - **Evidence:** [`evidence/verification.md`](evidence/verification.md) (raw ads.txt snapshots with sha256 in `evidence/snapshots/`)
-- **Demo:** https://spendoptix-inventory-kunal.vercel.app (the planner search from part 3, with each row's evidence one click away)
+- **Demo:** https://spendoptix-take-home-web.vercel.app (the planner search from part 3, with each row's evidence one click away)
 
 ## What I found (short version)
 
