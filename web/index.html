@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventory check - SpendOptix take-home (Kunal Sharma)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232563eb'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Discover Inventory: cleaned + verified sample</h1>
+      <p class="sub">
+        Take-home for the Junior PM role at SpendOptix, by Kunal Sharma. Not an official SpendOptix tool.
+        The 16 rows from the export, matched to real properties and checked against ads.txt, sellers.json and the app stores
+        on <b id="snap">...</b>.
+      </p>
+      <nav id="tabs">
+        <button data-tab="search" class="active">Planner search</button>
+        <button data-tab="inventory">Inventory</button>
+        <button data-tab="issues">Issues</button>
+        <button data-tab="audience">Audience split</button>
+        <button data-tab="about">How this works</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="tab-search" class="tab">
+      <form id="search-form">
+        <input id="q" type="text" autocomplete="off" aria-label="Search query">
+        <button type="submit">Search</button>
+      </form>
+      <p class="examples">Try:
+        <a href="#" data-q="Hindi news, mobile, Uttar Pradesh, women 25-34, floor under Rs 100">the brief's query</a> ·
+        <a href="#" data-q="Telugu news app">Telugu news app</a> ·
+        <a href="#" data-q="CTV under Rs 300">CTV under Rs 300</a> ·
+        <a href="#" data-q="English news">English news</a>
+      </p>
+      <div id="search-out"></div>
+    </section>
+
+    <section id="tab-inventory" class="tab" hidden>
+      <div id="status-filter" class="filters"></div>
+      <div class="table-wrap"><table id="inv-table"></table></div>
+      <p class="muted small">Click a row to see the evidence. Reach and floor are shown exactly as the export reported them; flags explain why I don't trust them yet.</p>
+    </section>
+
+    <section id="tab-issues" class="tab" hidden>
+      <h2>Top 5 problems, ranked by how much they'd hurt a planner</h2>
+      <div id="top5"></div>
+      <h2>Full issue log</h2>
+      <div id="sev-filter" class="filters"></div>
+      <div id="issue-list"></div>
+      <h2>What the script flags on its own</h2>
+      <p class="muted small">These come from <code>scripts/clean.js</code>, which runs on the raw export with no hand-written rules about specific sites (except a short walled-garden list).</p>
+      <ul id="auto-checks" class="small"></ul>
+    </section>
+
+    <section id="tab-audience" class="tab" hidden>
+      <div id="audience-out"></div>
+    </section>
+
+    <section id="tab-about" class="tab" hidden>
+      <div id="about-out"></div>
+    </section>
+  </main>
+
+  <div id="backdrop" hidden></div>
+  <aside id="drawer" hidden aria-label="Evidence">
+    <button id="drawer-close" aria-label="Close">x</button>
+    <div id="drawer-body"></div>
+  </aside>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+[
+  {
+    "properties": [
+      "app:jiohotstar",
+      "ctv:jiohotstar"
+    ],
+    "url": "https://hotstar.com/app-ads.txt",
+    "final_url": "https://www.hotstar.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:37.862Z",
+    "bytes": 50966,
+    "sha256": "1ec65e23474c86d6f56f4b535549b87380b96dd05d35df8c9ecb58936476d98a",
+    "file": "hotstar.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "ctv:netflix"
+    ],
+    "url": "https://netflix.com/app-ads.txt",
+    "final_url": "https://www.netflix.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:40.620Z",
+    "bytes": 104,
+    "sha256": "af3c71636a8a789c772f71a84d0e851f7bc4465477f302c13387b498df8c0581",
+    "file": "netflix.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "web:bhaskar.com"
+    ],
+    "url": "https://bhaskar.com/ads.txt",
+    "final_url": "https://www.bhaskar.com/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:41.293Z",
+    "bytes": 43045,
+    "sha256": "be122ba0ed5a72781c1d936e1db27d02cb807a0fc1ab2d5102c23b164f39da60",
+    "file": "bhaskar.com_ads.txt"
+  },
+  {
+    "properties": [
+      "app:dainik-bhaskar"
+    ],
+    "url": "https://bhaskar.com/app-ads.txt",
+    "final_url": "https://www.bhaskar.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:42.285Z",
+    "bytes": 1540,
+    "sha256": "ee604a3deb0bbdffbe2ec448142a37b41bd83e401d3a7d8fa51486e5875d507e",
+    "file": "bhaskar.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "app:zee-news"
+    ],
+    "url": "https://zeenews.india.com/app-ads.txt",
+    "final_url": "https://zeenews.india.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:42.769Z",
+    "bytes": 112094,
+    "sha256": "64060fbce73f0798dc8c32861be27b6baa99be3b1de518eada1e45c046757ed8",
+    "file": "zeenews.india.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "web:ndtv.com"
+    ],
+    "url": "https://ndtv.com/ads.txt",
+    "final_url": "https://www.ndtv.com/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:42.920Z",
+    "bytes": 43499,
+    "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+    "file": "ndtv.com_ads.txt"
+  },
+  {
+    "properties": [
+      "web:ndtv.in"
+    ],
+    "url": "https://ndtv.in/ads.txt",
+    "final_url": "https://ndtv.in/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:43.232Z",
+    "bytes": 43499,
+    "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+    "file": "ndtv.in_ads.txt"
+  },
+  {
+    "properties": [
+      "app:ndtv"
+    ],
+    "url": "https://ndtv.com/app-ads.txt",
+    "final_url": "https://www.ndtv.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:43.663Z",
+    "bytes": 23291,
+    "sha256": "003f67cb5856efd527944a36605633506784b90301abc1f716d3833840e14089",
+    "file": "ndtv.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "app:way2news"
+    ],
+    "url": "https://way2news.com/app-ads.txt",
+    "final_url": "https://way2news.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:45.005Z",
+    "bytes": 364923,
+    "sha256": "bd204ff052762c468bdee2366349b630584ab6489694fa624601bd6c6218de41",
+    "file": "way2news.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "web:dailyhunt.in"
+    ],
+    "url": "https://dailyhunt.in/ads.txt",
+    "final_url": "https://dailyhunt.in/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:45.155Z",
+    "bytes": 103285,
+    "sha256": "5dfbdfa0fe10b50361f3f478625a65082fc6a284dbf569906a760b5b82fd2c6c",
+    "file": "dailyhunt.in_ads.txt"
+  },
+  {
+    "properties": [
+      "app:roblox"
+    ],
+    "url": "https://roblox.com/app-ads.txt",
+    "final_url": "https://www.roblox.com/app-ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:46.421Z",
+    "bytes": 805,
+    "sha256": "0ba2ce55d6a6718c2f19ae15450f23f90de1cec868a42c5b2c14f19289bd615a",
+    "file": "roblox.com_app-ads.txt"
+  },
+  {
+    "properties": [
+      "web:sarkariresult.com"
+    ],
+    "url": "https://sarkariresult.com/ads.txt",
+    "final_url": "https://sarkariresult.com/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:46.462Z",
+    "bytes": 47042,
+    "sha256": "43be251fe1d20300164db116ee19eccdd99c78390d6aa7358ad1a42687524fb5",
+    "file": "sarkariresult.com_ads.txt"
+  },
+  {
+    "properties": [
+      "web:tv9hindi.com"
+    ],
+    "url": "https://tv9hindi.com/ads.txt",
+    "final_url": "https://tv9hindi.com/ads.txt",
+    "status": 200,
+    "method": "fetch",
+    "fetched_at": "2026-12-13T15:45:46.749Z",
+    "bytes": 182679,
+    "sha256": "6a764e5e758d26fc23e7c8152604e005470ad2b890f85d37eb9583a62a062daa",
+    "file": "tv9hindi.com_ads.txt"
+  }
+]

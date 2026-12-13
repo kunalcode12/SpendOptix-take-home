@@ -1,0 +1,5307 @@
+{
+  "built_from": "data/clean/clean.json + evidence/verification.json (npm run web)",
+  "snapshot_date": "2026-12-13",
+  "exchanges_checked": [
+    {
+      "exchange": "Google Ad Manager / AdX",
+      "total_seats": 960408
+    },
+    {
+      "exchange": "PubMatic",
+      "total_seats": 6573
+    },
+    {
+      "exchange": "Magnite",
+      "total_seats": 3371
+    },
+    {
+      "exchange": "Index Exchange",
+      "total_seats": 4053
+    },
+    {
+      "exchange": "OpenX",
+      "total_seats": 8304
+    },
+    {
+      "exchange": "Microsoft Monetize (Xandr)",
+      "total_seats": 1192
+    },
+    {
+      "exchange": "Equativ",
+      "total_seats": 2751
+    },
+    {
+      "exchange": "InMobi",
+      "total_seats": 3263
+    },
+    {
+      "exchange": "TripleLift",
+      "total_seats": 8051
+    },
+    {
+      "exchange": "Sharethrough",
+      "total_seats": 5253
+    },
+    {
+      "exchange": "OneTag",
+      "total_seats": 2376
+    },
+    {
+      "exchange": "Sovrn",
+      "total_seats": 7365
+    },
+    {
+      "exchange": "MediaGrid (Criteo)",
+      "total_seats": 1702
+    },
+    {
+      "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+      "total_seats": 2003
+    },
+    {
+      "exchange": "FreeWheel",
+      "total_seats": 1885
+    },
+    {
+      "exchange": "Media.net",
+      "total_seats": 2285
+    },
+    {
+      "exchange": "Smaato",
+      "total_seats": 2182
+    },
+    {
+      "exchange": "Teads",
+      "total_seats": 4040
+    },
+    {
+      "exchange": "Nexxen (Unruly)",
+      "total_seats": 1625
+    },
+    {
+      "exchange": "33Across",
+      "total_seats": 2181
+    },
+    {
+      "exchange": "AMX",
+      "total_seats": 638
+    }
+  ],
+  "supply_totals": {
+    "files": 12,
+    "checked": 1737,
+    "own": 83,
+    "own_legacy": 3,
+    "name_match": 51,
+    "intermediary": 865,
+    "other_publisher": 201,
+    "confidential": 32,
+    "not_found": 502,
+    "not_found_pct": 28.9
+  },
+  "inventory": [
+    {
+      "property_id": "app:jiohotstar",
+      "property": "JioHotstar (mobile app)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "Entertainment / OTT (incl. live sports)",
+      "primary_language": "hi",
+      "languages": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ml",
+        "mr",
+        "kn",
+        "bn"
+      ],
+      "media_types": [
+        "Video"
+      ],
+      "reach_m_reported": [
+        330
+      ],
+      "floor_cpm_inr_reported": [
+        218
+      ],
+      "status": "check",
+      "status_reason": "Real and sold through JioStar's own seats. Reach number is undefined and well below what JioStar reports, languages were incomplete.",
+      "sold_programmatically": "yes - own seat (file has 1077 lines, 70% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic",
+        "Magnite Streaming"
+      ],
+      "reach_note": "330 is 0.7x the 451M monthly active users (FY26 average, company-reported)",
+      "floor_note": "Rs 218 ~ $2.51, converted from USD?",
+      "what_changed": [
+        "language: added Tamil, Telugu, Malayalam, Marathi, Kannada, Bengali"
+      ],
+      "raw_rows": [
+        1
+      ],
+      "ids": [
+        "ios:934459219",
+        "android:in.startv.hotstar"
+      ],
+      "issue_ids": [
+        "I10",
+        "I17",
+        "I23",
+        "I27",
+        "I28"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://hotstar.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "hotstar.com_app-ads.txt",
+          "url": "https://www.hotstar.com/app-ads.txt",
+          "sha256": "1ec65e23474c86d6f56f4b535549b87380b96dd05d35df8c9ecb58936476d98a",
+          "fetched_at": "2026-12-13T15:45:37.862Z"
+        },
+        "summary": {
+          "lines": 1077,
+          "direct": 319,
+          "reseller": 758,
+          "reseller_pct": 70,
+          "ad_systems": 197,
+          "variables": {
+            "managerdomain": [
+              "incrementx.com",
+              "tapmind.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "934459219",
+            "title": "JioHotstar",
+            "developer": "JIOSTAR INDIA PRIVATE LIMITED",
+            "developer_url": "http://www.hotstar.com",
+            "age_rating": "12+",
+            "url": "https://apps.apple.com/in/app/jiohotstar/id934459219"
+          },
+          "android": {
+            "id": "in.startv.hotstar",
+            "title": "JioHotstar",
+            "developer": "JIOSTAR INDIA PRIVATE LIMITED",
+            "developer_url": "https://www.hotstar.com",
+            "age_rating": "Rated for 12+",
+            "installs": "1,000,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=in.startv.hotstar&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 319,
+          "checked": 158,
+          "on_other_exchanges": 161,
+          "counts": {
+            "own": 11,
+            "own_legacy": 3,
+            "name_match": 5,
+            "intermediary": 77,
+            "other_publisher": 24,
+            "confidential": 2,
+            "not_found": 36
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4874685623693608",
+            "name": "VIACOM 18 MEDIA PRIVATE LIMITED",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5865740403676712",
+            "name": "Jiostar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "164208",
+            "name": "Novi Digital Entertainment Pvt. Ltd",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 50,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "159795",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 52,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "167545",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 53,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163612",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 55,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "166809",
+            "name": "Jiostar Sports PG",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 56,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "9htoj-ia3qm",
+            "name": "Jio Sports (Jiostar)",
+            "domain": "jiostar.com",
+            "seller_type": "PUBLISHER",
+            "line": 78,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "ez4l9-5awps",
+            "name": "Hotstar",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 83,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-1184432201279164",
+            "name": "Jiostar India Private Limited",
+            "domain": "voot.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": true
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "21766",
+            "name": "Viacom18 Media Pvt. Ltd.",
+            "domain": "viacom18.com",
+            "seller_type": "PUBLISHER",
+            "line": 87,
+            "legacy": true
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "25866",
+            "name": "Viacom18 Media Pvt. Ltd.",
+            "domain": "viacom18.com",
+            "seller_type": "PUBLISHER",
+            "line": 89,
+            "legacy": true
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158991",
+            "name": "Voot (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 51,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163593",
+            "name": "VIACOM18 Media Pvt Ltd(Sports)  (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 54,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195834",
+            "name": "VIACOM18 Media Pvt Ltd (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 198,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "545631088",
+            "name": "Viacom18 Media Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 204,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559747990",
+            "name": "Viacom18 Media Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 210,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "AMX",
+            "seller_id": "2166",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "80faba581f6cfb8",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 66,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 164,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4071",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 166,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 252,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9298860897894361",
+            "name": "YieldMonk Technologies LLC",
+            "domain": "yieldmonk.com",
+            "seller_type": "PUBLISHER",
+            "line": 277,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6716102264834969",
+            "name": "Karam Media",
+            "domain": "karammedia.co.uk",
+            "seller_type": "PUBLISHER",
+            "line": 279,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2487007469518881",
+            "name": "The Unique Media",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 288,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": [
+        {
+          "label": "451M monthly active users (FY26 average, company-reported)",
+          "value_m": 451,
+          "source": "Akash Ambani at Reliance AGM, via indiantelevision.com, 20 Jun 2026",
+          "url": "https://www.indiantelevision.com/iworld/jiohotstar-clocks-451-million-monthly-users-in-fy26-says-ambani/"
+        }
+      ]
+    },
+    {
+      "property_id": "ctv:jiohotstar",
+      "property": "JioHotstar (CTV apps)",
+      "publisher": "JioStar India Pvt Ltd",
+      "environment": "ctv",
+      "device": "ctv",
+      "category": "Entertainment / OTT (incl. live sports)",
+      "primary_language": "hi",
+      "languages": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ml",
+        "mr",
+        "kn",
+        "bn"
+      ],
+      "media_types": [
+        "Video"
+      ],
+      "reach_m_reported": [
+        130.4
+      ],
+      "floor_cpm_inr_reported": [
+        260
+      ],
+      "status": "check",
+      "status_reason": "Sold programmatically (JioStar seats + Magnite streaming lines). 130.4M is ~2x every CTV household in India, so it can only be people (co-viewing), not homes or devices - the unit has to be stated.",
+      "sold_programmatically": "yes - own seat (file has 1077 lines, 70% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic",
+        "Magnite Streaming"
+      ],
+      "reach_note": "130.4 is 2.0x the 62-65M CTV households in all of India (207M viewers)",
+      "floor_note": "",
+      "what_changed": [
+        "language: added Tamil, Telugu, Malayalam, Marathi, Kannada, Bengali"
+      ],
+      "raw_rows": [
+        2
+      ],
+      "ids": [
+        "ctv store ids: TODO"
+      ],
+      "issue_ids": [
+        "I10",
+        "I17",
+        "I22"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://hotstar.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "hotstar.com_app-ads.txt",
+          "url": "https://www.hotstar.com/app-ads.txt",
+          "sha256": "1ec65e23474c86d6f56f4b535549b87380b96dd05d35df8c9ecb58936476d98a",
+          "fetched_at": "2026-12-13T15:45:37.862Z"
+        },
+        "summary": {
+          "lines": 1077,
+          "direct": 319,
+          "reseller": 758,
+          "reseller_pct": 70,
+          "ad_systems": 197,
+          "variables": {
+            "managerdomain": [
+              "incrementx.com",
+              "tapmind.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": null,
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 319,
+          "checked": 158,
+          "on_other_exchanges": 161,
+          "counts": {
+            "own": 11,
+            "own_legacy": 3,
+            "name_match": 5,
+            "intermediary": 77,
+            "other_publisher": 24,
+            "confidential": 2,
+            "not_found": 36
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4874685623693608",
+            "name": "VIACOM 18 MEDIA PRIVATE LIMITED",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5865740403676712",
+            "name": "Jiostar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "164208",
+            "name": "Novi Digital Entertainment Pvt. Ltd",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 50,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "159795",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 52,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "167545",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 53,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163612",
+            "name": "JioStar India Private Limited",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 55,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "166809",
+            "name": "Jiostar Sports PG",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 56,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "9htoj-ia3qm",
+            "name": "Jio Sports (Jiostar)",
+            "domain": "jiostar.com",
+            "seller_type": "PUBLISHER",
+            "line": 78,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "ez4l9-5awps",
+            "name": "Hotstar",
+            "domain": "hotstar.com",
+            "seller_type": "PUBLISHER",
+            "line": 83,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-1184432201279164",
+            "name": "Jiostar India Private Limited",
+            "domain": "voot.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": true
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "21766",
+            "name": "Viacom18 Media Pvt. Ltd.",
+            "domain": "viacom18.com",
+            "seller_type": "PUBLISHER",
+            "line": 87,
+            "legacy": true
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "25866",
+            "name": "Viacom18 Media Pvt. Ltd.",
+            "domain": "viacom18.com",
+            "seller_type": "PUBLISHER",
+            "line": 89,
+            "legacy": true
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158991",
+            "name": "Voot (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 51,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163593",
+            "name": "VIACOM18 Media Pvt Ltd(Sports)  (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 54,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195834",
+            "name": "VIACOM18 Media Pvt Ltd (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 198,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "545631088",
+            "name": "Viacom18 Media Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 204,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559747990",
+            "name": "Viacom18 Media Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 210,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "AMX",
+            "seller_id": "2166",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 16,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "80faba581f6cfb8",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 66,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 164,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4071",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 166,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 252,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9298860897894361",
+            "name": "YieldMonk Technologies LLC",
+            "domain": "yieldmonk.com",
+            "seller_type": "PUBLISHER",
+            "line": 277,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6716102264834969",
+            "name": "Karam Media",
+            "domain": "karammedia.co.uk",
+            "seller_type": "PUBLISHER",
+            "line": 279,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2487007469518881",
+            "name": "The Unique Media",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 288,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": [
+        {
+          "label": "62-65M CTV households in all of India (207M viewers)",
+          "value_m": 65,
+          "source": "WPP Media + The Trade Desk with Ormax, via exchange4media, 2026",
+          "url": "https://www.exchange4media.com/digital-news/indias-ctv-audience-hits-207-million-as-rural-viewing-doubles-reshaping-tv-advertising-157474.html"
+        }
+      ]
+    },
+    {
+      "property_id": "web:facebook.com",
+      "property": "facebook.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Social (walled garden)",
+      "primary_language": "",
+      "languages": [],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        315
+      ],
+      "floor_cpm_inr_reported": [
+        80
+      ],
+      "status": "removed",
+      "status_reason": "No ads.txt (HTTP 400). Meta sells its own apps/sites only through Meta Ads Manager, not via SSPs/DV360. Probably mislabelled traffic (referrer, or facebook.com picked up as an ad system name).",
+      "sold_programmatically": "no - ads.txt returns HTTP 400",
+      "own_seat_on": [],
+      "reach_note": "315 = 350 x 0.9",
+      "floor_note": "",
+      "what_changed": [
+        "removed from planner results (kept in this file so nothing disappears silently)"
+      ],
+      "raw_rows": [
+        3
+      ],
+      "ids": [
+        "web:facebook.com"
+      ],
+      "issue_ids": [
+        "I01",
+        "I20"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "not_sold",
+        "verdict_text": "No - there is no ads.txt / app-ads.txt at all",
+        "attempts": [
+          {
+            "url": "https://facebook.com/ads.txt",
+            "status": 400,
+            "valid": false
+          },
+          {
+            "url": "https://www.facebook.com/ads.txt",
+            "status": 400,
+            "valid": false
+          }
+        ],
+        "file": null,
+        "summary": null,
+        "ownerdomain_check": null,
+        "page": null,
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": null,
+        "own_seats": [],
+        "likely_own": [],
+        "dead_examples": [],
+        "other_publisher_examples": [],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "web:whatsapp.com",
+      "property": "whatsapp.com",
+      "publisher": "Meta Platforms",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Messaging (walled garden)",
+      "primary_language": "",
+      "languages": [],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        45
+      ],
+      "floor_cpm_inr_reported": [
+        150
+      ],
+      "status": "removed",
+      "status_reason": "No ads.txt (HTTP 400). whatsapp.com has no ad slots; WhatsApp's Status ads are bought in Meta Ads Manager, in-app only.",
+      "sold_programmatically": "no - ads.txt returns HTTP 400",
+      "own_seat_on": [],
+      "reach_note": "45 = 50 x 0.9",
+      "floor_note": "",
+      "what_changed": [
+        "removed from planner results (kept in this file so nothing disappears silently)"
+      ],
+      "raw_rows": [
+        4
+      ],
+      "ids": [
+        "web:whatsapp.com"
+      ],
+      "issue_ids": [
+        "I02",
+        "I20"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "not_sold",
+        "verdict_text": "No - there is no ads.txt / app-ads.txt at all",
+        "attempts": [
+          {
+            "url": "https://whatsapp.com/ads.txt",
+            "status": 400,
+            "valid": false
+          },
+          {
+            "url": "https://www.whatsapp.com/ads.txt",
+            "status": 400,
+            "valid": false
+          }
+        ],
+        "file": null,
+        "summary": null,
+        "ownerdomain_check": null,
+        "page": null,
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": null,
+        "own_seats": [],
+        "likely_own": [],
+        "dead_examples": [],
+        "other_publisher_examples": [],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "ctv:netflix",
+      "property": "Netflix (CTV)",
+      "publisher": "Netflix Inc",
+      "environment": "ctv",
+      "device": "ctv",
+      "category": "Entertainment / OTT",
+      "primary_language": "",
+      "languages": [],
+      "media_types": [
+        "Video"
+      ],
+      "reach_m_reported": [
+        30
+      ],
+      "floor_cpm_inr_reported": [
+        650
+      ],
+      "status": "removed",
+      "status_reason": "Netflix has no ad-supported plan in India. Its app-ads.txt only authorises netflix.com itself (in-house ad server), so no SSP can sell it anyway.",
+      "sold_programmatically": "no SSP - its app-ads.txt only authorises the publisher itself",
+      "own_seat_on": [],
+      "reach_note": "",
+      "floor_note": "",
+      "what_changed": [
+        "removed from planner results (kept in this file so nothing disappears silently)"
+      ],
+      "raw_rows": [
+        5
+      ],
+      "ids": [
+        "android_tv:com.netflix.ninja"
+      ],
+      "issue_ids": [
+        "I03"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "own_platform_only",
+        "verdict_text": "Only the publisher's own ad platform is authorised - no SSP can sell it",
+        "attempts": [
+          {
+            "url": "https://netflix.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "netflix.com_app-ads.txt",
+          "url": "https://www.netflix.com/app-ads.txt",
+          "sha256": "af3c71636a8a789c772f71a84d0e851f7bc4465477f302c13387b498df8c0581",
+          "fetched_at": "2026-12-13T15:45:40.620Z"
+        },
+        "summary": {
+          "lines": 1,
+          "direct": 1,
+          "reseller": 0,
+          "reseller_pct": 0,
+          "ad_systems": 1,
+          "variables": {
+            "ownerdomain": [
+              "netflix.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=netflix.com (no own seats on the exchanges checked, nothing to compare)",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "android_tv": {
+            "id": "com.netflix.ninja",
+            "title": "Netflix",
+            "developer": "Netflix, Inc.",
+            "developer_url": "http://www.netflix.com",
+            "age_rating": "Rated for 12+",
+            "installs": "500,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=com.netflix.ninja&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 1,
+          "checked": 0,
+          "on_other_exchanges": 1,
+          "counts": {
+            "own": 0,
+            "own_legacy": 0,
+            "name_match": 0,
+            "intermediary": 0,
+            "other_publisher": 0,
+            "confidential": 0,
+            "not_found": 0
+          }
+        },
+        "own_seats": [],
+        "likely_own": [],
+        "dead_examples": [],
+        "other_publisher_examples": [],
+        "lookalikes": null
+      },
+      "benchmarks": [
+        {
+          "label": "Ad tier not offered in India; India not in the 15 markets named for 2027",
+          "source": "medianews4u, 21 Oct 2026",
+          "url": "https://www.medianews4u.com/netflix-lowers-2026-ad-revenue-target-to-2-7-billion-plans-expansion-into-15-new-markets/"
+        }
+      ]
+    },
+    {
+      "property_id": "web:bhaskar.com",
+      "property": "bhaskar.com (Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "primary_language": "hi",
+      "languages": [
+        "hi"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        31.5
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "ready",
+      "status_reason": "Language was wrong (Marathi). Fixed to Hindi.",
+      "sold_programmatically": "yes - own seat (file has 927 lines, 74% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic"
+      ],
+      "reach_note": "31.5 = 35 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "language: Marathi was wrong, now Hindi"
+      ],
+      "raw_rows": [
+        6
+      ],
+      "ids": [
+        "web:bhaskar.com"
+      ],
+      "issue_ids": [
+        "I06",
+        "I16",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://bhaskar.com/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "bhaskar.com_ads.txt",
+          "url": "https://www.bhaskar.com/ads.txt",
+          "sha256": "be122ba0ed5a72781c1d936e1db27d02cb807a0fc1ab2d5102c23b164f39da60",
+          "fetched_at": "2026-12-13T15:45:41.293Z"
+        },
+        "summary": {
+          "lines": 927,
+          "direct": 238,
+          "reseller": 689,
+          "reseller_pct": 74,
+          "ad_systems": 160,
+          "variables": {}
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": {
+          "url": "https://www.bhaskar.com/",
+          "lang": "hi",
+          "title": null
+        },
+        "extra_pages": [
+          {
+            "url": "https://divyamarathi.bhaskar.com/",
+            "lang": "mr"
+          }
+        ],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 238,
+          "checked": 116,
+          "on_other_exchanges": 122,
+          "counts": {
+            "own": 3,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 63,
+            "other_publisher": 9,
+            "confidential": 1,
+            "not_found": 35
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-3985955077200088",
+            "name": "D B CORP LIMITED - DIGITAL DIVISION",
+            "domain": "bhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6939370777058488",
+            "name": "D B CORP LIMITED - DIGITAL DIVISION",
+            "domain": "bhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "69363",
+            "name": "D B Corp Limited",
+            "domain": "bhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 18,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2726387970108209",
+            "name": "D B CORP LIMITED - DIGITAL DIVISION",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "9144",
+            "name": "DB Corp Ltd - Digital Division",
+            "domain": "dainikbhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 9,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "187023",
+            "name": "DB CORP LTD. (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 16,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "556580513",
+            "name": "Dainik Bhaskar Digital Group (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 20,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "808b607544bd214-OB",
+            "name": "D.B.Corp ltd-OB",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 73,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5894843607713008",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9293642373617664",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "8209",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 8,
+            "legacy": false
+          },
+          {
+            "exchange": "Teads",
+            "seller_id": "10948",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 10,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-0283997907865840",
+            "name": "Skyline Digital",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 7,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "10726",
+            "name": "Excellence Advertising Corp.",
+            "domain": "losandes.com.ar",
+            "seller_type": "PUBLISHER",
+            "line": 12,
+            "legacy": false
+          },
+          {
+            "exchange": "Smaato",
+            "seller_id": "1100053606",
+            "name": "A9 Zero1 Inc. DBA VDO.AI (110004526)",
+            "domain": "vdo.ai",
+            "seller_type": "PUBLISHER",
+            "line": 127,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-8431644635469171",
+            "name": "Digital Solution International Company Limited",
+            "domain": "ad360.live",
+            "seller_type": "PUBLISHER",
+            "line": 399,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "app:dainik-bhaskar",
+      "property": "Dainik Bhaskar app (Hindi News by Dainik Bhaskar)",
+      "publisher": "D B Corp Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "primary_language": "hi",
+      "languages": [
+        "hi"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        22.5
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "ready",
+      "status_reason": "Looks right. Same publisher as bhaskar.com - group them so reach isn't added twice.",
+      "sold_programmatically": "yes - own seat (file has 25 lines, 68% resellers)",
+      "own_seat_on": [
+        "Google",
+        "InMobi"
+      ],
+      "reach_note": "22.5 = 25 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [],
+      "raw_rows": [
+        7
+      ],
+      "ids": [
+        "ios:782321678",
+        "android:com.ak.ta.dainikbhaskar.activity"
+      ],
+      "issue_ids": [
+        "I16",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://bhaskar.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "bhaskar.com_app-ads.txt",
+          "url": "https://www.bhaskar.com/app-ads.txt",
+          "sha256": "ee604a3deb0bbdffbe2ec448142a37b41bd83e401d3a7d8fa51486e5875d507e",
+          "fetched_at": "2026-12-13T15:45:42.285Z"
+        },
+        "summary": {
+          "lines": 25,
+          "direct": 8,
+          "reseller": 17,
+          "reseller_pct": 68,
+          "ad_systems": 18,
+          "variables": {}
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "782321678",
+            "title": "Hindi News by Dainik Bhaskar",
+            "developer": "D. B. Corp. Ltd",
+            "developer_url": "http://www.bhaskar.com",
+            "age_rating": "12+",
+            "url": "https://apps.apple.com/in/app/hindi-news-by-dainik-bhaskar/id782321678"
+          },
+          "android": {
+            "id": "com.ak.ta.dainikbhaskar.activity",
+            "title": "Hindi News by Dainik Bhaskar",
+            "developer": "Dainik Bhaskar Group",
+            "developer_url": "https://www.bhaskar.com",
+            "age_rating": "Rated for 3+",
+            "installs": "100,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=com.ak.ta.dainikbhaskar.activity&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 8,
+          "checked": 8,
+          "on_other_exchanges": 0,
+          "counts": {
+            "own": 2,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 1,
+            "other_publisher": 0,
+            "confidential": 0,
+            "not_found": 0
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6939370777058488",
+            "name": "D B CORP LIMITED - DIGITAL DIVISION",
+            "domain": "bhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "6c1aff4a07e8487d96db6030c9d63cff",
+            "name": "DB Corp Limited",
+            "domain": "bhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 24,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "156995",
+            "name": "DB Corp Ltd. - Dainik Bhaskar Group (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "9144",
+            "name": "DB Corp Ltd - Digital Division",
+            "domain": "dainikbhaskar.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "3d3544f7c4404f6ebc0a7507fcb84d1f",
+            "name": "DB Corp. Ltd.",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 7,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "187023",
+            "name": "DB CORP LTD. (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 26,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "556580513",
+            "name": "Dainik Bhaskar Digital Group (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 31,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [],
+        "other_publisher_examples": [],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "app:zee-news",
+      "property": "Zee News app (Zee News: Live News in Hindi)",
+      "publisher": "Zee Media / IndiaDotcom Digital Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "primary_language": "hi",
+      "languages": [
+        "hi",
+        "en",
+        "mr",
+        "bn",
+        "ta",
+        "ml",
+        "gu",
+        "te",
+        "kn"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        9
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "ready",
+      "status_reason": "Language was wrong (Punjabi is not even one of the app's 9 languages). Primary language is Hindi.",
+      "sold_programmatically": "yes - own seat (file has 2470 lines, 78% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic",
+        "InMobi"
+      ],
+      "reach_note": "9 = 10 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "language: Punjabi was wrong, now Hindi (+8 more)"
+      ],
+      "raw_rows": [
+        8
+      ],
+      "ids": [
+        "ios:1055277215",
+        "android:com.zeenews.hindinews"
+      ],
+      "issue_ids": [
+        "I07",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://zeenews.india.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "zeenews.india.com_app-ads.txt",
+          "url": "https://zeenews.india.com/app-ads.txt",
+          "sha256": "64060fbce73f0798dc8c32861be27b6baa99be3b1de518eada1e45c046757ed8",
+          "fetched_at": "2026-12-13T15:45:42.769Z"
+        },
+        "summary": {
+          "lines": 2470,
+          "direct": 542,
+          "reseller": 1928,
+          "reseller_pct": 78,
+          "ad_systems": 218,
+          "variables": {
+            "inventorypartnerdomain": [
+              "tappx.com",
+              "amagi.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "1055277215",
+            "title": "Zee News Live",
+            "developer": "Zee Media Corporation Limited",
+            "developer_url": "https://zeenews.india.com/",
+            "age_rating": "4+",
+            "url": "https://apps.apple.com/in/app/zee-news-live/id1055277215"
+          },
+          "android": {
+            "id": "com.zeenews.hindinews",
+            "title": "Zee News: Live News in Hindi",
+            "developer": "INDIADOTCOM DIGITAL PRIVATE LIMITED",
+            "developer_url": "https://zeenews.india.com/",
+            "age_rating": "Rated for 3+",
+            "installs": "10,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=com.zeenews.hindinews&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 542,
+          "checked": 235,
+          "on_other_exchanges": 307,
+          "counts": {
+            "own": 8,
+            "own_legacy": 0,
+            "name_match": 11,
+            "intermediary": 123,
+            "other_publisher": 19,
+            "confidential": 4,
+            "not_found": 70
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5539691492742074",
+            "name": "IndiaDotcom Digital Private Limited (IDPL)",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6717584324019958",
+            "name": "IndiaDotcom Digital Private Limited (IDPL)",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158141",
+            "name": "Zee Entertainment Enterprises Limited",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 25,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "160928",
+            "name": "Zee Entertainment Enterprises Limited",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 102,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163465",
+            "name": "Zee Entertainment Enterprises Limited",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 28,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163788",
+            "name": "Zee Entertainment Enterprises Limited",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 29,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "230a48f58caf40d48ff2069536b56fe8",
+            "name": "IndiaDotCom Digital Private Limited",
+            "domain": "zeenews.india.com",
+            "seller_type": "PUBLISHER",
+            "line": 265,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4649483402144641",
+            "name": "India Webportal Pvt Ltd",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "191716",
+            "name": "Zee Publishing (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 11,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195352",
+            "name": "Zee Publishing",
+            "domain": "bollywoodlife.com",
+            "seller_type": "PUBLISHER",
+            "line": 101,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "193817",
+            "name": "Zee Publishing",
+            "domain": "bollywoodlife.com",
+            "seller_type": "PUBLISHER",
+            "line": 13,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "205955",
+            "name": "Zee Publishing",
+            "domain": "bollywoodlife.com",
+            "seller_type": "PUBLISHER",
+            "line": 15,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "159077",
+            "name": "Zee Entertainment Enterprises Limited",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 26,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "208898",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14,
+            "legacy": false
+          },
+          {
+            "exchange": "MediaGrid (Criteo)",
+            "seller_id": "3VKB7T",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 37,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "10787",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 53,
+            "legacy": false
+          },
+          {
+            "exchange": "FreeWheel",
+            "seller_id": "1606816",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 56,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "OpenX",
+            "seller_id": "545699047",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 122,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "545695324",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 22,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559610052",
+            "name": "Rapidcube Technologies Pvt Ltd",
+            "domain": "zeemedia.in",
+            "seller_type": "PUBLISHER",
+            "line": 21,
+            "legacy": false
+          },
+          {
+            "exchange": "Sovrn",
+            "seller_id": "358336",
+            "name": "Digital Private Limited",
+            "domain": "esselgroup.com",
+            "seller_type": "PUBLISHER",
+            "line": 118,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "web:ndtv.com",
+      "property": "ndtv.com",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "primary_language": "en",
+      "languages": [
+        "en"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        45
+      ],
+      "floor_cpm_inr_reported": [
+        80
+      ],
+      "status": "ready",
+      "status_reason": "Fine. Same publisher (and same ads.txt file) as ndtv.in.",
+      "sold_programmatically": "yes - own seat (file has 897 lines, 72% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic",
+        "Equativ",
+        "Index Exchange",
+        "OpenX",
+        "Magnite",
+        "Sharethrough",
+        "InMobi",
+        "Magnite Streaming",
+        "TripleLift"
+      ],
+      "reach_note": "45 = 50 x 0.9; 45 is 1.2x the 37.3M users, Feb 2026 (Comscore MMX Multi-Platform, as reported)",
+      "floor_note": "",
+      "what_changed": [],
+      "raw_rows": [
+        9
+      ],
+      "ids": [
+        "web:ndtv.com"
+      ],
+      "issue_ids": [
+        "I15",
+        "I20",
+        "I24",
+        "S02"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://ndtv.com/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "ndtv.com_ads.txt",
+          "url": "https://www.ndtv.com/ads.txt",
+          "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+          "fetched_at": "2026-12-13T15:45:42.920Z"
+        },
+        "summary": {
+          "lines": 897,
+          "direct": 249,
+          "reseller": 648,
+          "reseller_pct": 72,
+          "ad_systems": 147,
+          "variables": {
+            "ownerdomain": [
+              "ndtv.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+        "page": {
+          "url": "https://www.ndtv.com/",
+          "lang": "en",
+          "title": "Get Latest News, India News, Breaking News, Today's News - NDTV.com"
+        },
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 249,
+          "checked": 113,
+          "on_other_exchanges": 136,
+          "counts": {
+            "own": 21,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 47,
+            "other_publisher": 20,
+            "confidential": 4,
+            "not_found": 16
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7641565019577886",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-8609501543919728",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6492718903754769",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7809897560547623",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "162091",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 234,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 347,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "199221",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 258,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559523605",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 566,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "11990",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 633,
+            "legacy": false
+          },
+          {
+            "exchange": "Sharethrough",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 348,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195207",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 475,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+            "name": "NDTV CONVERGENCE LIMITED",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 499,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "542481009",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 564,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "156914",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 595,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158451",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 596,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "r6w6b-xh0ie",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "BOTH",
+            "line": 636,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 866,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "188078",
+            "name": "NDTV Convergence Limited (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 476,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+            "name": "NDTV",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 500,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "7c9bf33fea190a2-OB",
+            "name": "NDTV  (via OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 535,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "541190436",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 565,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846-EB",
+            "name": "NDTV (via EB Network)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 867,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4705378643509430",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 13,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4653142450538603",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7279106442205788",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7470290111873442",
+            "name": "Adomega Mena FZC",
+            "domain": "adomega.in",
+            "seller_type": "PUBLISHER",
+            "line": 12,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 22,
+            "legacy": false
+          },
+          {
+            "exchange": "Sovrn",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 44,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 49,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": [
+        {
+          "label": "37.3M users, Feb 2026 (Comscore MMX Multi-Platform, as reported)",
+          "value_m": 37.3,
+          "source": "exchange4media (article blocks automated readers; figure taken from search snippet)",
+          "url": "https://www.exchange4media.com/industry-briefing-news/ndtvcom-remains-most-visited-english-news-site-in-india-153186.html"
+        }
+      ]
+    },
+    {
+      "property_id": "web:ndtv.in",
+      "property": "ndtv.in (NDTV India, Hindi)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "primary_language": "hi",
+      "languages": [
+        "hi"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        18
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "ready",
+      "status_reason": "Language was wrong (English). ndtv.in is NDTV's Hindi site.",
+      "sold_programmatically": "yes - own seat (file has 897 lines, 72% resellers)",
+      "own_seat_on": [
+        "Google",
+        "PubMatic",
+        "Equativ",
+        "Index Exchange",
+        "OpenX",
+        "Magnite",
+        "Sharethrough",
+        "InMobi",
+        "Magnite Streaming",
+        "TripleLift"
+      ],
+      "reach_note": "18 = 20 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "language: English was wrong, now Hindi"
+      ],
+      "raw_rows": [
+        10
+      ],
+      "ids": [
+        "web:ndtv.in"
+      ],
+      "issue_ids": [
+        "I08",
+        "I15",
+        "I20",
+        "I25",
+        "S02"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://ndtv.in/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "ndtv.in_ads.txt",
+          "url": "https://ndtv.in/ads.txt",
+          "sha256": "78387e066d64c4761b19ac527ce8094bfcea43c5a2bcb2eab83a74e65fa3605e",
+          "fetched_at": "2026-12-13T15:45:43.232Z"
+        },
+        "summary": {
+          "lines": 897,
+          "direct": 249,
+          "reseller": 648,
+          "reseller_pct": 72,
+          "ad_systems": 147,
+          "variables": {
+            "ownerdomain": [
+              "ndtv.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+        "page": {
+          "url": "https://ndtv.in/",
+          "lang": "hi",
+          "title": "Hindi News, हिंदी न्यूज़,  बड़ी खबरें,Today Hindi News, Breaking Hindi News, Top 10 News Headlines in Hindi TodayHindi Samachar, Latest Hindi News, ताजा ख़बरें - NDTV India"
+        },
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 249,
+          "checked": 113,
+          "on_other_exchanges": 136,
+          "counts": {
+            "own": 21,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 47,
+            "other_publisher": 20,
+            "confidential": 4,
+            "not_found": 16
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7641565019577886",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-8609501543919728",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6492718903754769",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7809897560547623",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "162091",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 234,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 347,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "199221",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 258,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559523605",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 566,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "11990",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 633,
+            "legacy": false
+          },
+          {
+            "exchange": "Sharethrough",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 348,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195207",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 475,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+            "name": "NDTV CONVERGENCE LIMITED",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 499,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "542481009",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 564,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "156914",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 595,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158451",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 596,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "r6w6b-xh0ie",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "BOTH",
+            "line": 636,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 866,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "188078",
+            "name": "NDTV Convergence Limited (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 476,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+            "name": "NDTV",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 500,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "7c9bf33fea190a2-OB",
+            "name": "NDTV  (via OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 535,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "541190436",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 565,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846-EB",
+            "name": "NDTV (via EB Network)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 867,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4705378643509430",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 13,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-4653142450538603",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 14,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7279106442205788",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7470290111873442",
+            "name": "Adomega Mena FZC",
+            "domain": "adomega.in",
+            "seller_type": "PUBLISHER",
+            "line": 12,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "165691",
+            "name": "Fugo Games",
+            "domain": "fugo.com.tr",
+            "seller_type": "PUBLISHER",
+            "line": 22,
+            "legacy": false
+          },
+          {
+            "exchange": "Sovrn",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 44,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 49,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "app:ndtv",
+      "property": "NDTV app (NDTV : Daily News & Updates)",
+      "publisher": "NDTV Convergence Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News",
+      "primary_language": "en",
+      "languages": [
+        "en",
+        "hi",
+        "mr"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        12.2
+      ],
+      "floor_cpm_inr_reported": [
+        80
+      ],
+      "status": "check",
+      "status_reason": "'NDTV' is ambiguous - NDTV publishes several apps (News, Profit, Cricket...). I assumed the main news app. It also carries Marathi now.",
+      "sold_programmatically": "yes - own seat (file has 474 lines, 70% resellers)",
+      "own_seat_on": [
+        "Google",
+        "Equativ",
+        "InMobi",
+        "PubMatic",
+        "Magnite",
+        "Sharethrough",
+        "Index Exchange",
+        "OpenX",
+        "Magnite Streaming",
+        "TripleLift"
+      ],
+      "reach_note": "",
+      "floor_note": "",
+      "what_changed": [
+        "language: added Marathi"
+      ],
+      "raw_rows": [
+        11
+      ],
+      "ids": [
+        "ios:377869410",
+        "android:com.july.ndtv"
+      ],
+      "issue_ids": [
+        "I13",
+        "I15",
+        "I18"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://ndtv.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "ndtv.com_app-ads.txt",
+          "url": "https://www.ndtv.com/app-ads.txt",
+          "sha256": "003f67cb5856efd527944a36605633506784b90301abc1f716d3833840e14089",
+          "fetched_at": "2026-12-13T15:45:43.663Z"
+        },
+        "summary": {
+          "lines": 474,
+          "direct": 144,
+          "reseller": 330,
+          "reseller_pct": 70,
+          "ad_systems": 121,
+          "variables": {
+            "ownerdomain": [
+              "ndtv.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=ndtv.com matches the publisher's seats",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "377869410",
+            "title": "NDTV News",
+            "developer": "NDTV Convergence Private Limited",
+            "developer_url": "https://www.ndtv.com/",
+            "age_rating": "12+",
+            "url": "https://apps.apple.com/in/app/ndtv-news/id377869410"
+          },
+          "android": {
+            "id": "com.july.ndtv",
+            "title": "NDTV : Daily News & Updates",
+            "developer": "NDTV Apps",
+            "developer_url": "http://www.ndtv.com/",
+            "age_rating": "Rated for 3+",
+            "installs": "10,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=com.july.ndtv&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 144,
+          "checked": 70,
+          "on_other_exchanges": 74,
+          "counts": {
+            "own": 20,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 29,
+            "other_publisher": 10,
+            "confidential": 2,
+            "not_found": 4
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7641565019577886",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-8609501543919728",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6492718903754769",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-7809897560547623",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 5,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 157,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "d1ebadd5a35c4c06ba0a7be58094d715",
+            "name": "NDTV CONVERGENCE LIMITED",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 251,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "162091",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 130,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "11990",
+            "name": "NDTV Convergence Ltd.",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 330,
+            "legacy": false
+          },
+          {
+            "exchange": "Sharethrough",
+            "seller_id": "4816",
+            "name": "ndtvrtb",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 158,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "195207",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 246,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "542481009",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 319,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559523605",
+            "name": "NDTV Convergence",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 321,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "156914",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 325,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158451",
+            "name": "NDTV Convergence Limited",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 326,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite Streaming (ex-Telaria/Tremor)",
+            "seller_id": "r6w6b-xh0ie",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "BOTH",
+            "line": 333,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846",
+            "name": "NDTV",
+            "domain": "ndtv.com",
+            "seller_type": "PUBLISHER",
+            "line": 468,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "188078",
+            "name": "NDTV Convergence Limited (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 247,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "5b68fa962bdf4869a42d0c193d881e20",
+            "name": "NDTV",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 252,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "7c9bf33fea190a2-OB",
+            "name": "NDTV  (via OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 312,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "541190436",
+            "name": "NDTV Convergence (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 320,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13846-EB",
+            "name": "NDTV (via EB Network)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 469,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6713767985850182",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "21274",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 49,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "7c9bf33fea190a2",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 311,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "17576",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 331,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Sovrn",
+            "seller_id": "265720",
+            "name": "AdPushup",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 19,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "62ff8a580aaea32",
+            "name": "Adpushup,Inc",
+            "domain": "adpushup.com",
+            "seller_type": "PUBLISHER",
+            "line": 24,
+            "legacy": false
+          },
+          {
+            "exchange": "TripleLift",
+            "seller_id": "13982",
+            "name": "First Media",
+            "domain": "first.media",
+            "seller_type": "PUBLISHER",
+            "line": 38,
+            "legacy": false
+          },
+          {
+            "exchange": "Nexxen (Unruly)",
+            "seller_id": "460076256",
+            "name": "Dexerto Limited",
+            "domain": "dexerto.com",
+            "seller_type": "PUBLISHER",
+            "line": 56,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "app:way2news",
+      "property": "Way2News app",
+      "publisher": "Way2News Pvt Ltd",
+      "environment": "app",
+      "device": "mobile",
+      "category": "News (hyperlocal short news)",
+      "primary_language": "te",
+      "languages": [
+        "te",
+        "ta",
+        "kn",
+        "hi",
+        "mr",
+        "bn",
+        "ml",
+        "gu"
+      ],
+      "media_types": [
+        "Display (row 12)",
+        "Video (row 13)"
+      ],
+      "reach_m_reported": [
+        13.5,
+        10
+      ],
+      "floor_cpm_inr_reported": [
+        60,
+        60
+      ],
+      "status": "check",
+      "status_reason": "Rows 12 and 13 are the same app (13 uses the iOS store title). Merged. It's a news app, not OTT; the video row at a Rs 60 floor needs confirming with the publisher.",
+      "sold_programmatically": "yes - own seat (file has 7996 lines, 85% resellers)",
+      "own_seat_on": [
+        "Google",
+        "InMobi"
+      ],
+      "reach_note": "13.5 = 15 x 0.9; rows 12 and 13 disagree",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows); video at a display price",
+      "what_changed": [
+        "merged rows 12 + 13",
+        "language: added Kannada, Marathi, Bengali, Malayalam, Gujarati",
+        "platform disagreed (\"App / App\" vs \"Mobile OTT / App, OTT\"), now app"
+      ],
+      "raw_rows": [
+        12,
+        13
+      ],
+      "ids": [
+        "ios:1021537384",
+        "android:sun.way2sms.hyd.com"
+      ],
+      "issue_ids": [
+        "I11",
+        "I14",
+        "I20",
+        "I25",
+        "I26",
+        "I28",
+        "S01"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://way2news.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "way2news.com_app-ads.txt",
+          "url": "https://way2news.com/app-ads.txt",
+          "sha256": "bd204ff052762c468bdee2366349b630584ab6489694fa624601bd6c6218de41",
+          "fetched_at": "2026-12-13T15:45:45.005Z"
+        },
+        "summary": {
+          "lines": 7996,
+          "direct": 1176,
+          "reseller": 6820,
+          "reseller_pct": 85,
+          "ad_systems": 623,
+          "variables": {
+            "inventorypartnerdomain": [
+              "thegermanemedia.com"
+            ],
+            "managerdomain": [
+              "streamlyn.com",
+              "thegermanemedia.com",
+              "yieldmonk.com",
+              "anymanager.io"
+            ],
+            "ownerdomain": [
+              "way2news.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=way2news.com matches the publisher's seats",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "1021537384",
+            "title": "Way2News - Short News App",
+            "developer": "Way2Online Interactive India Private Limited",
+            "developer_url": "https://www.way2news.com",
+            "age_rating": "4+",
+            "url": "https://apps.apple.com/in/app/way2news-short-news-app/id1021537384"
+          },
+          "android": {
+            "id": "sun.way2sms.hyd.com",
+            "title": "Way2News Daily News App",
+            "developer": "Way2News Private Limited",
+            "developer_url": "https://www.way2news.com",
+            "age_rating": "Rated for 3+",
+            "installs": "50,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 1176,
+          "checked": 413,
+          "on_other_exchanges": 763,
+          "counts": {
+            "own": 2,
+            "own_legacy": 0,
+            "name_match": 2,
+            "intermediary": 184,
+            "other_publisher": 43,
+            "confidential": 7,
+            "not_found": 175
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5935134472332636",
+            "name": "Way2news Private limited",
+            "domain": "way2news.com",
+            "seller_type": "PUBLISHER",
+            "line": 2351,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "53b5780f9880488c8cb1e4b34f115c17",
+            "name": "Way2News Private Limited",
+            "domain": "way2news.com",
+            "seller_type": "PUBLISHER",
+            "line": 2956,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "OpenX",
+            "seller_id": "559675084",
+            "name": "ADMOB way2news private limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 4100,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "560716329",
+            "name": "GAM Way2News Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 4112,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "AMX",
+            "seller_id": "105199546",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 634,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "12366",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 742,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "13841",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 803,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "15799",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 841,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "33Across",
+            "seller_id": "0010b00002e4MRRAA2",
+            "name": "NM Proprietary",
+            "domain": "nextmillennium.io",
+            "seller_type": "PUBLISHER",
+            "line": 34,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "280",
+            "name": "Microsoft Advertising Exchange",
+            "domain": "microsoft.com",
+            "seller_type": "PUBLISHER",
+            "line": 875,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2505569504233831",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2163,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2749054827332983",
+            "name": "GreedyGame Inc.",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2177,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "web:dailyhunt.in",
+      "property": "dailyhunt.in",
+      "publisher": "Eterno Infotech (VerSe Innovation)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News (aggregator - 5000+ publishers)",
+      "primary_language": "",
+      "languages": [
+        "hi",
+        "en",
+        "bn",
+        "gu",
+        "kn",
+        "ml",
+        "mr",
+        "or",
+        "pa",
+        "ta",
+        "te",
+        "ur",
+        "as"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        13.5
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "check",
+      "status_reason": "'Multilingual' can't be filtered - replaced by the list. It's an aggregator, so brand safety depends on the source publisher.",
+      "sold_programmatically": "yes - own seat (file has 2265 lines, 79% resellers)",
+      "own_seat_on": [
+        "Index Exchange",
+        "Google",
+        "PubMatic",
+        "Magnite",
+        "Teads"
+      ],
+      "reach_note": "13.5 = 15 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "language: \"Multilingual\" replaced by 13 languages"
+      ],
+      "raw_rows": [
+        14
+      ],
+      "ids": [
+        "web:dailyhunt.in"
+      ],
+      "issue_ids": [
+        "I12",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://dailyhunt.in/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "dailyhunt.in_ads.txt",
+          "url": "https://dailyhunt.in/ads.txt",
+          "sha256": "5dfbdfa0fe10b50361f3f478625a65082fc6a284dbf569906a760b5b82fd2c6c",
+          "fetched_at": "2026-12-13T15:45:45.155Z"
+        },
+        "summary": {
+          "lines": 2265,
+          "direct": 475,
+          "reseller": 1790,
+          "reseller_pct": 79,
+          "ad_systems": 341,
+          "variables": {
+            "ownerdomain": [
+              "dailyhunt.in"
+            ],
+            "managerdomain": [
+              "nexverse.ai"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=dailyhunt.in matches the publisher's seats",
+        "page": {
+          "url": "https://dailyhunt.in/",
+          "lang": "en",
+          "title": "Dailyhunt - Personalized News in 14 Indian Languages | Latest Updates"
+        },
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 475,
+          "checked": 187,
+          "on_other_exchanges": 288,
+          "counts": {
+            "own": 6,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 100,
+            "other_publisher": 15,
+            "confidential": 0,
+            "not_found": 61
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "200644",
+            "name": "ETERNO INFOTECH PRIVATE LIMITED",
+            "domain": "dailyhunt.in",
+            "seller_type": "PUBLISHER",
+            "line": 172,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9660255799901050",
+            "name": "Eterno Infotech Pvt Ltd",
+            "domain": "dailyhunt.in",
+            "seller_type": "PUBLISHER",
+            "line": 397,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "156489",
+            "name": "Eterno Infotech Private Limited",
+            "domain": "dailyhunt.com",
+            "seller_type": "PUBLISHER",
+            "line": 415,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "167893",
+            "name": "Eterno Infotech Private Limited (Dailyhunt)",
+            "domain": "dailyhunt.in",
+            "seller_type": "PUBLISHER",
+            "line": 417,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "16164",
+            "name": "Eterno Infotech Pvt. Ltd. dba Dailyhunt",
+            "domain": "dailyhunt.in",
+            "seller_type": "PUBLISHER",
+            "line": 739,
+            "legacy": false
+          },
+          {
+            "exchange": "Teads",
+            "seller_id": "29103",
+            "name": "Eterno Infotech Pvt Ltd",
+            "domain": "dailyhunt.in",
+            "seller_type": "PUBLISHER",
+            "line": 974,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "InMobi",
+            "seller_id": "21d105dbff274edebe3d5f0f325d13a5",
+            "name": "Eterno Infotech",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 319,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "158336",
+            "name": "Eterno Infotech Private Limited (Dailyhunt) (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 414,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559805998",
+            "name": "Eterno infotech pvt ltd",
+            "domain": "eternoinfotech.com",
+            "seller_type": "PUBLISHER",
+            "line": 598,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "564844097",
+            "name": "Eterno infotech pvt ltd",
+            "domain": "eternoinfotech.com",
+            "seller_type": "PUBLISHER",
+            "line": 600,
+            "legacy": false
+          },
+          {
+            "exchange": "OneTag",
+            "seller_id": "8a66baf2a052b48-OB",
+            "name": "Eterno Infotech Private Limited -OB",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 730,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "TripleLift",
+            "seller_id": "7845",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 15,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "3782",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 20,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2031672524179033",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 886,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "4012",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 206,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-3619133031508264",
+            "name": "WebTVAsia Sdn Bhd",
+            "domain": "webtvasia.com",
+            "seller_type": "PUBLISHER",
+            "line": 405,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5539691492742074",
+            "name": "IndiaDotcom Digital Private Limited (IDPL)",
+            "domain": "india.com",
+            "seller_type": "PUBLISHER",
+            "line": 411,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6488206828617342",
+            "name": "individual (name withheld)",
+            "domain": "napeek.com",
+            "seller_type": "PUBLISHER",
+            "line": 494,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-3076479851646180",
+            "name": "Readwhere Digital DMCC",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 542,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "app:roblox",
+      "property": "Roblox",
+      "publisher": "Roblox Corporation",
+      "environment": "app",
+      "device": "mobile",
+      "category": "Gaming",
+      "primary_language": "en",
+      "languages": [
+        "en"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        7.2
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "restricted",
+      "status_reason": "Real programmatic inventory (13+ only), but mostly minors. India's DPDP Rules ban targeted ads to under-18s from 13 May 2027, and it isn't Indian OTT/CTV/regional. Keep out of default results.",
+      "sold_programmatically": "yes - own seat (file has 15 lines, 40% resellers)",
+      "own_seat_on": [
+        "PubMatic",
+        "Google"
+      ],
+      "reach_note": "7.2 = 8 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "restricted: hidden from default results"
+      ],
+      "raw_rows": [
+        15
+      ],
+      "ids": [
+        "ios:431946152",
+        "android:com.roblox.client"
+      ],
+      "issue_ids": [
+        "I04",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://roblox.com/app-ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "roblox.com_app-ads.txt",
+          "url": "https://www.roblox.com/app-ads.txt",
+          "sha256": "0ba2ce55d6a6718c2f19ae15450f23f90de1cec868a42c5b2c14f19289bd615a",
+          "fetched_at": "2026-12-13T15:45:46.421Z"
+        },
+        "summary": {
+          "lines": 15,
+          "direct": 9,
+          "reseller": 6,
+          "reseller_pct": 40,
+          "ad_systems": 12,
+          "variables": {}
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": null,
+        "extra_pages": [],
+        "stores": {
+          "ios": {
+            "id": "431946152",
+            "title": "Roblox",
+            "developer": "Roblox Corporation",
+            "developer_url": "http://www.roblox.com/",
+            "age_rating": "12+",
+            "url": "https://apps.apple.com/in/app/roblox/id431946152"
+          },
+          "android": {
+            "id": "com.roblox.client",
+            "title": "Roblox",
+            "developer": "Roblox Corporation",
+            "developer_url": "http://www.roblox.com",
+            "age_rating": "Rated for 12+",
+            "installs": "1,000,000,000+",
+            "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=in"
+          }
+        },
+        "direct_check": {
+          "direct_lines": 9,
+          "checked": 8,
+          "on_other_exchanges": 1,
+          "counts": {
+            "own": 2,
+            "own_legacy": 0,
+            "name_match": 3,
+            "intermediary": 1,
+            "other_publisher": 0,
+            "confidential": 1,
+            "not_found": 1
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "164509",
+            "name": "Roblox",
+            "domain": "roblox.com",
+            "seller_type": "PUBLISHER",
+            "line": 1,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-2259409436529642",
+            "name": "Roblox Advertising Services, LLC",
+            "domain": "roblox.com",
+            "seller_type": "PUBLISHER",
+            "line": 4,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "PubMatic",
+            "seller_id": "166802",
+            "name": "Roblox (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 6,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "214070",
+            "name": "Roblox Corporation (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 7,
+            "legacy": false
+          },
+          {
+            "exchange": "InMobi",
+            "seller_id": "351176ac251d40529aec1a0204f17303",
+            "name": "Roblox Advertising Services, LLC",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 14,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-1067768462113947",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 3,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [],
+        "lookalikes": null
+      },
+      "benchmarks": [
+        {
+          "label": "Of age-verified users (Q4 2025): 35% under 13, 38% 13-17, 27% 18+",
+          "source": "AdExchanger, 4 Jun 2026",
+          "url": "https://www.adexchanger.com/gaming/roblox-opens-up-advertising-to-kids-under-13/"
+        }
+      ]
+    },
+    {
+      "property_id": "web:sarkariresult.com",
+      "property": "sarkariresult.com",
+      "publisher": "unknown (managed by vdo.ai per ads.txt)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "Jobs / exam results",
+      "primary_language": "en",
+      "languages": [
+        "en"
+      ],
+      "media_types": [
+        "Display"
+      ],
+      "reach_m_reported": [
+        27
+      ],
+      "floor_cpm_inr_reported": [
+        60
+      ],
+      "status": "restricted",
+      "status_reason": "Not news, English site, no seller on the exchanges we checked carries its domain (resold through partners), and lots of look-alike domains sell under the same name.",
+      "sold_programmatically": "resold only - no seat with its domain on the 21 exchanges checked, file managed by vdo.ai",
+      "own_seat_on": [],
+      "reach_note": "27 = 30 x 0.9",
+      "floor_note": "Rs 60 looks like a default (same on 9 of 16 rows)",
+      "what_changed": [
+        "restricted: hidden from default results",
+        "language: Hindi was wrong, now English"
+      ],
+      "raw_rows": [
+        16
+      ],
+      "ids": [
+        "web:sarkariresult.com"
+      ],
+      "issue_ids": [
+        "I05",
+        "I09",
+        "I20",
+        "I25"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "resold_only",
+        "verdict_text": "Yes, but only through other companies' seats (no seat with the publisher's domain on the exchanges checked)",
+        "attempts": [
+          {
+            "url": "https://sarkariresult.com/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "sarkariresult.com_ads.txt",
+          "url": "https://sarkariresult.com/ads.txt",
+          "sha256": "43be251fe1d20300164db116ee19eccdd99c78390d6aa7358ad1a42687524fb5",
+          "fetched_at": "2026-12-13T15:45:46.462Z"
+        },
+        "summary": {
+          "lines": 1026,
+          "direct": 229,
+          "reseller": 797,
+          "reseller_pct": 78,
+          "ad_systems": 174,
+          "variables": {
+            "managerdomain": [
+              "vdo.ai"
+            ]
+          }
+        },
+        "ownerdomain_check": "no OWNERDOMAIN declared",
+        "page": {
+          "url": "https://www.sarkariresult.com/",
+          "lang": "en-US",
+          "title": "SarkariResult.com : Sarkari Result 2026 Official Website for Sarkari Results"
+        },
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 229,
+          "checked": 91,
+          "on_other_exchanges": 138,
+          "counts": {
+            "own": 0,
+            "own_legacy": 0,
+            "name_match": 0,
+            "intermediary": 45,
+            "other_publisher": 13,
+            "confidential": 3,
+            "not_found": 30
+          }
+        },
+        "own_seats": [],
+        "likely_own": [],
+        "dead_examples": [
+          {
+            "exchange": "InMobi",
+            "seller_id": "64390d9c0d0541bc9b06ab42a124b396",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 38,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-6645287046856849",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 44,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5348345762832984",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 69,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9084396328078500",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 70,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9222595088627935",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 1,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-8431644635469171",
+            "name": "Digital Solution International Company Limited",
+            "domain": "ad360.live",
+            "seller_type": "PUBLISHER",
+            "line": 35,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "160665",
+            "name": "Rakuten",
+            "domain": "rakuten.tv",
+            "seller_type": "PUBLISHER",
+            "line": 89,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-1661229542422591",
+            "name": "BIGFOURTH GLOBAL ADVERTISING PTE LTD",
+            "domain": "inauanngon.com",
+            "seller_type": "PUBLISHER",
+            "line": 206,
+            "legacy": false
+          }
+        ],
+        "lookalikes": {
+          "count": 29,
+          "distinct_domains": 27,
+          "examples": [
+            "sarkariresultsearch.com",
+            "sarkariresult.study",
+            "thesarkariresults.com.co",
+            "dailysarkariresults.com",
+            "sarkariresultscafe.com",
+            "sarkariresultlives.com",
+            "sarkariresultsjob.com",
+            "rajsarkariresult.com"
+          ]
+        }
+      },
+      "benchmarks": []
+    },
+    {
+      "property_id": "web:tv9hindi.com",
+      "property": "tv9hindi.com (only in the audience split, not in the export)",
+      "publisher": "Associated Broadcasting Co Pvt Ltd (TV9)",
+      "environment": "web",
+      "device": "mobile + desktop",
+      "category": "News",
+      "primary_language": "hi",
+      "languages": [
+        "hi"
+      ],
+      "media_types": [],
+      "reach_m_reported": [
+        18
+      ],
+      "floor_cpm_inr_reported": [],
+      "status": "check",
+      "status_reason": "Has an audience split in the console but no row in the export. Verified anyway because it's the best Hindi-news match for the planner query.",
+      "sold_programmatically": "yes - own seat (file has 3865 lines, 79% resellers)",
+      "own_seat_on": [
+        "OpenX",
+        "PubMatic",
+        "Equativ",
+        "Sharethrough",
+        "Magnite"
+      ],
+      "reach_note": "18 = 20 x 0.9; from the audience view, not the export",
+      "floor_note": "no floor - not in the export",
+      "what_changed": [
+        "added: not in the export, only in the audience view"
+      ],
+      "raw_rows": [],
+      "ids": [
+        "web:tv9hindi.com"
+      ],
+      "issue_ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "checked_on": "2026-12-13",
+      "evidence": {
+        "verdict": "sold_own_seat",
+        "verdict_text": "Yes - sold through the publisher's own seat(s)",
+        "attempts": [
+          {
+            "url": "https://tv9hindi.com/ads.txt",
+            "status": 200,
+            "valid": true
+          }
+        ],
+        "file": {
+          "name": "tv9hindi.com_ads.txt",
+          "url": "https://tv9hindi.com/ads.txt",
+          "sha256": "6a764e5e758d26fc23e7c8152604e005470ad2b890f85d37eb9583a62a062daa",
+          "fetched_at": "2026-12-13T15:45:46.749Z"
+        },
+        "summary": {
+          "lines": 3865,
+          "direct": 803,
+          "reseller": 3062,
+          "reseller_pct": 79,
+          "ad_systems": 286,
+          "variables": {
+            "inventorypartnerdomain": [
+              "voisetech.com",
+              "amagi.com",
+              "voisetech.com"
+            ],
+            "managerdomain": [
+              "adapex.io",
+              "adpushup.com"
+            ],
+            "ownerdomain": [
+              "tv9telugu.com"
+            ]
+          }
+        },
+        "ownerdomain_check": "OWNERDOMAIN=tv9telugu.com but the publisher's own seats use tv9.com",
+        "page": {
+          "url": "https://www.tv9hindi.com/",
+          "lang": "hi",
+          "title": "Hindi News: हिंदी न्यूज़, Latest & Breaking News in Hindi, आज का ताजा समाचार, Hindi Samachar | TV9 भारतवर्ष"
+        },
+        "extra_pages": [],
+        "stores": {},
+        "direct_check": {
+          "direct_lines": 803,
+          "checked": 338,
+          "on_other_exchanges": 465,
+          "counts": {
+            "own": 8,
+            "own_legacy": 0,
+            "name_match": 5,
+            "intermediary": 195,
+            "other_publisher": 48,
+            "confidential": 8,
+            "not_found": 74
+          }
+        },
+        "own_seats": [
+          {
+            "exchange": "OpenX",
+            "seller_id": "557921614",
+            "name": "Associated Broadcasting Company Pvt Ltd",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 2631,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "559452362",
+            "name": "Associated Broadcasting Company Pvt Ltd",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 2632,
+            "legacy": false
+          },
+          {
+            "exchange": "OpenX",
+            "seller_id": "561242664",
+            "name": "Associated Broadcasting Company Pvt Ltd",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 2633,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "163246",
+            "name": "TV9 India",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 2641,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "166978",
+            "name": "Associated Broadcasting Company Private Limited",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 2642,
+            "legacy": false
+          },
+          {
+            "exchange": "Equativ",
+            "seller_id": "5961",
+            "name": "Tv9com",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 3028,
+            "legacy": false
+          },
+          {
+            "exchange": "Sharethrough",
+            "seller_id": "5961",
+            "name": "Tv9com",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 3029,
+            "legacy": false
+          },
+          {
+            "exchange": "Magnite",
+            "seller_id": "24832",
+            "name": "Associated Broadcasting Company Private Limited",
+            "domain": "tv9.com",
+            "seller_type": "PUBLISHER",
+            "line": 4253,
+            "legacy": false
+          }
+        ],
+        "likely_own": [
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-3954569533798621",
+            "name": "Associated Broadcasting Co Pvt Ltd",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 2,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-5316967398532234",
+            "name": "Associated Broadcasting Co Pvt Ltd",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 3,
+            "legacy": false
+          },
+          {
+            "exchange": "PubMatic",
+            "seller_id": "161810",
+            "name": "Associated Broadcasting Company Private Limited (via EB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 2640,
+            "legacy": false
+          },
+          {
+            "exchange": "Index Exchange",
+            "seller_id": "199061",
+            "name": "Associated Broadcasting Company Private Limited (via Google OB)",
+            "domain": "google.com",
+            "seller_type": "INTERMEDIARY",
+            "line": 2663,
+            "legacy": false
+          },
+          {
+            "exchange": "Teads",
+            "seller_id": "26264",
+            "name": "Associated Broadcasting Company Private Limited (TV9 Network)",
+            "domain": "tv9marathi.com",
+            "seller_type": "PUBLISHER",
+            "line": 2979,
+            "legacy": false
+          }
+        ],
+        "dead_examples": [
+          {
+            "exchange": "Sovrn",
+            "seller_id": "595834",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 39,
+            "legacy": false
+          },
+          {
+            "exchange": "Sovrn",
+            "seller_id": "595834-eb",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 40,
+            "legacy": false
+          },
+          {
+            "exchange": "Smaato",
+            "seller_id": "1100056735",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 470,
+            "legacy": false
+          },
+          {
+            "exchange": "Microsoft Monetize (Xandr)",
+            "seller_id": "2020000186",
+            "name": null,
+            "domain": null,
+            "seller_type": null,
+            "line": 472,
+            "legacy": false
+          }
+        ],
+        "other_publisher_examples": [
+          {
+            "exchange": "Teads",
+            "seller_id": "21974",
+            "name": "Anphonic FZ LLC",
+            "domain": "alchemyx.io",
+            "seller_type": "PUBLISHER",
+            "line": 167,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-9828813683935848",
+            "name": "ADBATTLE TECHNOLOGIES - FZCO",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 175,
+            "legacy": false
+          },
+          {
+            "exchange": "Media.net",
+            "seller_id": "8CUTQ396X",
+            "name": "MGID",
+            "domain": "mgid.com",
+            "seller_type": "PUBLISHER",
+            "line": 457,
+            "legacy": false
+          },
+          {
+            "exchange": "Google Ad Manager / AdX",
+            "seller_id": "pub-3701918577924839",
+            "name": "individual (name withheld)",
+            "domain": null,
+            "seller_type": "PUBLISHER",
+            "line": 710,
+            "legacy": false
+          }
+        ],
+        "lookalikes": null
+      },
+      "benchmarks": []
+    }
+  ],
+  "row_mapping": [
+    {
+      "row": 1,
+      "site_or_app": "JioHotstar",
+      "platform": "Mobile OTT",
+      "environment": "App, OTT",
+      "media_type": "Video",
+      "reach_m": "330",
+      "floor_cpm_inr": "218",
+      "language": "Hindi, English",
+      "environment_clean": "app",
+      "property_id": "app:jiohotstar",
+      "status": "check",
+      "note": ""
+    },
+    {
+      "row": 2,
+      "site_or_app": "JioHotstar",
+      "platform": "CTV",
+      "environment": "CTV",
+      "media_type": "Video",
+      "reach_m": "130.4",
+      "floor_cpm_inr": "260",
+      "language": "Hindi, English",
+      "environment_clean": "ctv",
+      "property_id": "ctv:jiohotstar",
+      "status": "check",
+      "note": ""
+    },
+    {
+      "row": 3,
+      "site_or_app": "facebook.com",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "315",
+      "floor_cpm_inr": "80",
+      "language": "English",
+      "environment_clean": "web",
+      "property_id": "web:facebook.com",
+      "status": "removed",
+      "note": ""
+    },
+    {
+      "row": 4,
+      "site_or_app": "whatsapp.com",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "45",
+      "floor_cpm_inr": "150",
+      "language": "English",
+      "environment_clean": "web",
+      "property_id": "web:whatsapp.com",
+      "status": "removed",
+      "note": ""
+    },
+    {
+      "row": 5,
+      "site_or_app": "Netflix",
+      "platform": "CTV",
+      "environment": "CTV",
+      "media_type": "Video",
+      "reach_m": "30",
+      "floor_cpm_inr": "650",
+      "language": "Hindi, English",
+      "environment_clean": "ctv",
+      "property_id": "ctv:netflix",
+      "status": "removed",
+      "note": ""
+    },
+    {
+      "row": 6,
+      "site_or_app": "bhaskar.com",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "31.5",
+      "floor_cpm_inr": "60",
+      "language": "Marathi",
+      "environment_clean": "web",
+      "property_id": "web:bhaskar.com",
+      "status": "ready",
+      "note": ""
+    },
+    {
+      "row": 7,
+      "site_or_app": "Dainik Bhaskar",
+      "platform": "App",
+      "environment": "App",
+      "media_type": "Display",
+      "reach_m": "22.5",
+      "floor_cpm_inr": "60",
+      "language": "Hindi",
+      "environment_clean": "app",
+      "property_id": "app:dainik-bhaskar",
+      "status": "ready",
+      "note": ""
+    },
+    {
+      "row": 8,
+      "site_or_app": "Zee News",
+      "platform": "App",
+      "environment": "App",
+      "media_type": "Display",
+      "reach_m": "9",
+      "floor_cpm_inr": "60",
+      "language": "Punjabi",
+      "environment_clean": "app",
+      "property_id": "app:zee-news",
+      "status": "ready",
+      "note": ""
+    },
+    {
+      "row": 9,
+      "site_or_app": "ndtv.com",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "45",
+      "floor_cpm_inr": "80",
+      "language": "English",
+      "environment_clean": "web",
+      "property_id": "web:ndtv.com",
+      "status": "ready",
+      "note": ""
+    },
+    {
+      "row": 10,
+      "site_or_app": "ndtv.in",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "18",
+      "floor_cpm_inr": "60",
+      "language": "English",
+      "environment_clean": "web",
+      "property_id": "web:ndtv.in",
+      "status": "ready",
+      "note": ""
+    },
+    {
+      "row": 11,
+      "site_or_app": "NDTV",
+      "platform": "App",
+      "environment": "App",
+      "media_type": "Display",
+      "reach_m": "12.2",
+      "floor_cpm_inr": "80",
+      "language": "English, Hindi",
+      "environment_clean": "app",
+      "property_id": "app:ndtv",
+      "status": "check",
+      "note": ""
+    },
+    {
+      "row": 12,
+      "site_or_app": "Way2News",
+      "platform": "App",
+      "environment": "App",
+      "media_type": "Display",
+      "reach_m": "13.5",
+      "floor_cpm_inr": "60",
+      "language": "Telugu",
+      "environment_clean": "app",
+      "property_id": "app:way2news",
+      "status": "check",
+      "note": "same property as row 13"
+    },
+    {
+      "row": 13,
+      "site_or_app": "Way2News - Short News App",
+      "platform": "Mobile OTT",
+      "environment": "App, OTT",
+      "media_type": "Video",
+      "reach_m": "10",
+      "floor_cpm_inr": "60",
+      "language": "Telugu, Tamil, + Hindi",
+      "environment_clean": "app",
+      "property_id": "app:way2news",
+      "status": "check",
+      "note": "same property as row 12; name is the iOS App Store title of 1021537384"
+    },
+    {
+      "row": 14,
+      "site_or_app": "dailyhunt.in",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "13.5",
+      "floor_cpm_inr": "60",
+      "language": "Multilingual",
+      "environment_clean": "web",
+      "property_id": "web:dailyhunt.in",
+      "status": "check",
+      "note": ""
+    },
+    {
+      "row": 15,
+      "site_or_app": "Roblox",
+      "platform": "App",
+      "environment": "App",
+      "media_type": "Display",
+      "reach_m": "7.2",
+      "floor_cpm_inr": "60",
+      "language": "English",
+      "environment_clean": "app",
+      "property_id": "app:roblox",
+      "status": "restricted",
+      "note": ""
+    },
+    {
+      "row": 16,
+      "site_or_app": "sarkariresult.com",
+      "platform": "Web",
+      "environment": "Web/mWeb",
+      "media_type": "Display",
+      "reach_m": "27",
+      "floor_cpm_inr": "60",
+      "language": "Hindi",
+      "environment_clean": "web",
+      "property_id": "web:sarkariresult.com",
+      "status": "restricted",
+      "note": ""
+    }
+  ],
+  "checks": [
+    {
+      "check": "no stable ID",
+      "rows": "1, 2, 5, 7, 8, 11, 12, 13, 15",
+      "detail": "7 rows are domains, 9 are just names. No bundle ID or store ID anywhere, so apps can't be matched to app-ads.txt or deduped safely"
+    },
+    {
+      "check": "same brand, separate properties",
+      "rows": "1, 2",
+      "detail": "JioHotstar (app), JioHotstar (ctv): not duplicates, but their reach overlaps so it can't be added up"
+    },
+    {
+      "check": "same brand, separate properties",
+      "rows": "6, 7",
+      "detail": "bhaskar.com (web), Dainik Bhaskar (app): not duplicates, but their reach overlaps so it can't be added up"
+    },
+    {
+      "check": "same brand, separate properties",
+      "rows": "9, 10, 11",
+      "detail": "ndtv.com (web), ndtv.in (web), NDTV (app): not duplicates, but their reach overlaps so it can't be added up"
+    },
+    {
+      "check": "probable duplicate",
+      "rows": "12, 13",
+      "detail": "\"Way2News\" and \"Way2News - Short News App\": same brand, same environment (app), but reach 13.5 vs 10, format Display vs Video, language \"Telugu\" vs \"Telugu, Tamil, + Hindi\""
+    },
+    {
+      "check": "reach = round number x 0.9",
+      "rows": "3, 4, 6, 7, 8, 9, 10, 12, 14, 15, 16",
+      "detail": "11 of 16 rows (by chance you'd expect ~1.8): 315=350x0.9, 45=50x0.9, 31.5=35x0.9, 22.5=25x0.9, 9=10x0.9, 45=50x0.9, 18=20x0.9, 13.5=15x0.9, 13.5=15x0.9, 7.2=8x0.9, 27=30x0.9. The audience view's 18M for tv9hindi.com fits too. Rows that don't fit: 330, 130.4, 30, 12.2, 10"
+    },
+    {
+      "check": "same floor on most rows",
+      "rows": "6, 7, 8, 10, 12, 13, 14, 15, 16",
+      "detail": "Rs 60 on 9 of 16 rows, across very different properties and both formats. Looks like a default, not a real floor"
+    },
+    {
+      "check": "video priced like display",
+      "rows": "13",
+      "detail": "Way2News - Short News App video at Rs 60; other video rows are Rs 218-650, display median is Rs 60"
+    },
+    {
+      "check": "non-round floor",
+      "rows": "1",
+      "detail": "Rs 218 is the only floor that isn't a multiple of 10. Rs 218 / 87 = $2.51, so it looks like a USD floor converted at some point (rate and date unknown)"
+    },
+    {
+      "check": "language field is not a list of languages",
+      "rows": "13, 14",
+      "detail": "row 13 \"Telugu, Tamil, + Hindi\", row 14 \"Multilingual\""
+    },
+    {
+      "check": "two values in one field",
+      "rows": "1, 13",
+      "detail": "environment = \"App, OTT\""
+    },
+    {
+      "check": "content type used as a platform",
+      "rows": "1, 13",
+      "detail": "JioHotstar: \"Mobile OTT\" / \"App, OTT\", Way2News - Short News App: \"Mobile OTT\" / \"App, OTT\". OTT describes the content, not the device"
+    },
+    {
+      "check": "desktop and mobile web in one value",
+      "rows": "3, 4, 6, 9, 10, 14, 16",
+      "detail": "\"Web/mWeb\" on 7 rows: a mobile-only plan can't tell how much of these is mobile"
+    },
+    {
+      "check": "walled garden",
+      "rows": "3, 4",
+      "detail": "facebook.com, whatsapp.com: Meta sells these only in its own ads manager, never through an SSP or a DV360 deal"
+    },
+    {
+      "check": "audience shares do not add to 100",
+      "rows": "",
+      "detail": "tv9hindi.com household_income: 4 + 12 + 27 + 33 + 25 = 101. Could be rounding, but it isn't shown"
+    },
+    {
+      "check": "no unknown bucket in the audience split",
+      "rows": "",
+      "detail": "gender, age, household_income have no \"unknown\" share"
+    },
+    {
+      "check": "audience split for a site that is not in the export",
+      "rows": "",
+      "detail": "tv9hindi.com (18M) has a split but no row"
+    }
+  ],
+  "top5": [
+    {
+      "id": "T1",
+      "rank": 1,
+      "title": "Inventory nobody can buy is listed as available",
+      "rows": "3, 4, 5 (+15, 16 restricted)",
+      "why": "A planner who builds a plan with facebook.com or Netflix finds out at activation that the deal can't deliver, or worse, it 'delivers' on mislabelled traffic. One row like this and they stop trusting every other row.",
+      "fix": "Remove now. At ingest, block any property with no ads.txt / app-ads.txt or no authorised seller, and keep a walled-garden blocklist. Put a compliance gate on minors / resold-only supply."
+    },
+    {
+      "id": "T2",
+      "rank": 2,
+      "title": "Wrong language on inventory that is sold by language",
+      "rows": "6, 8, 10, 16 wrong; 1, 2, 11, 12, 13, 14 incomplete",
+      "why": "Regional language is the reason a planner comes to SpendOptix. A 'Hindi news' search today misses ndtv.in, bhaskar.com and Zee News, three of the best answers, and nobody notices because nothing errors.",
+      "fix": "Language = content language as ISO codes (hi, mr...), checked against the page's lang attribute / store listing. Keep audience language separate. Never roll subdomains (divyamarathi.bhaskar.com) into the parent."
+    },
+    {
+      "id": "T3",
+      "rank": 3,
+      "title": "The same inventory is listed several ways, with no IDs",
+      "rows": "12+13, 9+10+11, 6+7, 1+2",
+      "why": "Way2News appears twice with different reach, format and floor. Without a domain / bundle ID per row nothing can be deduped or checked against ads.txt, and adding up reach double counts.",
+      "fix": "One canonical property ID (domain, iOS id, Android package, CTV store ids) and a publisher entity above it. Every incoming row has to match an ID before it shows up."
+    },
+    {
+      "id": "T4",
+      "rank": 4,
+      "title": "Reach and floor numbers look generated, not measured",
+      "rows": "reach: 11 of 16 rows; floor: 9 of 16 rows; row 2 unit",
+      "why": "Planners size and price plans off these two columns. 11 of 16 reach values are exactly a round number x 0.9 and 9 floors are exactly Rs 60 (including a video row). Plans built on placeholders under-deliver or fail to clear.",
+      "fix": "Define reach (metric, unit, period, source, date) and show it. Show floor basis (gross incl. curation fee, INR, FX date). Flag defaults instead of displaying them as facts."
+    },
+    {
+      "id": "T5",
+      "rank": 5,
+      "title": "The audience split can't support a targeting decision",
+      "rows": "tv9hindi.com split",
+      "why": "Income adds to 101%, the bands have no period and don't map to DV360's income tiers, and gender and age are separate, so 'women 25-34' can't be worked out. It looks precise but it can't be used.",
+      "fix": "Store gender x age (ideally x state) as a joint table with source, sample, date and an 'unknown' bucket. Use DV360's own buckets so it maps to targeting."
+    }
+  ],
+  "issues": [
+    {
+      "id": "I01",
+      "top5": "T1",
+      "rows": "3",
+      "field": "site_or_app",
+      "severity": "Critical",
+      "found_by": "crawler",
+      "issue": "facebook.com is not sold programmatically",
+      "evidence": "facebook.com/ads.txt and www.facebook.com/ads.txt return HTTP 400 (evidence/verification.json). Meta sells its own apps/sites only in Meta Ads Manager.",
+      "why_it_matters": "The deal can't exist in DV360. If anything 'delivers' against this label it is mislabelled or spoofed traffic.",
+      "fix": "Remove. Add walled gardens (facebook, instagram, whatsapp, youtube...) to an ingest blocklist. My guess on the cause: a referrer or the ad-system name (facebook.com shows up inside other apps' app-ads.txt as Meta Audience Network) got stored as the property."
+    },
+    {
+      "id": "I02",
+      "top5": "T1",
+      "rows": "4",
+      "field": "site_or_app",
+      "severity": "Critical",
+      "found_by": "crawler",
+      "issue": "whatsapp.com is not sold programmatically",
+      "evidence": "whatsapp.com/ads.txt returns HTTP 400. WhatsApp ads (Status / Updates tab) are bought in Meta Ads Manager and only show in the app.",
+      "why_it_matters": "Same as I01. Also carries the highest display floor in the file (Rs 150) for inventory that doesn't exist.",
+      "fix": "Remove."
+    },
+    {
+      "id": "I03",
+      "top5": "T1",
+      "rows": "5",
+      "field": "site_or_app",
+      "severity": "Critical",
+      "found_by": "manual + crawler",
+      "issue": "Netflix has no ad-supported plan in India",
+      "evidence": "Netflix's ad tier isn't offered in India, and India isn't in the 15 markets named for 2027 (medianews4u, 21 Oct 2026). netflix.com/app-ads.txt has one line: 'netflix.com, 1, DIRECT', so no SSP is authorised anyway.",
+      "why_it_matters": "A Rs 650 CTV line that can never deliver. Any planner who knows the market will notice this first.",
+      "fix": "Remove. Re-add only if Netflix launches ads in India and authorises sellers."
+    },
+    {
+      "id": "I04",
+      "top5": "T1",
+      "rows": "15",
+      "field": "site_or_app",
+      "severity": "High",
+      "found_by": "manual + crawler",
+      "issue": "Roblox: mostly minors, and not what SpendOptix sells",
+      "evidence": "Roblox sells only 13+ inventory programmatically (own seats on Google and PubMatic). Of its age-verified users 35% are under 13 and 38% are 13-17 (AdExchanger, Jun 2026). India's DPDP Rules ban tracking and targeted ads to under-18s from 13 May 2027.",
+      "why_it_matters": "Brand-safety and legal risk for any brand that ends up on it through a 'mobile' search. It's also not Indian OTT, CTV or regional, and in-game placements aren't standard display.",
+      "fix": "Restricted: hide from default results, needs a compliance sign-off and contextual-only buying."
+    },
+    {
+      "id": "I05",
+      "top5": "T1",
+      "rows": "16",
+      "field": "site_or_app",
+      "severity": "High",
+      "found_by": "crawler",
+      "issue": "sarkariresult.com is only resold, and look-alikes sell under its name",
+      "evidence": "ads.txt is run by a monetisation partner (MANAGERDOMAIN=vdo.ai). No seat on the 21 exchanges checked carries its domain; 30 of 91 checked DIRECT lines name seats that aren't in the exchange's sellers.json. 29 seats on other domains use the 'sarkari result' name (sarkariresult.study, thesarkariresults.com.co...).",
+      "why_it_matters": "There's no direct path to the publisher, so a 'premium' deal on it is really a resale chain, and the look-alikes make spoofing easy.",
+      "fix": "Restricted. Only buy through a path the publisher confirms, and pin the deal to that seat."
+    },
+    {
+      "id": "I06",
+      "top5": "T2",
+      "rows": "6",
+      "field": "language",
+      "severity": "Critical",
+      "found_by": "crawler",
+      "issue": "bhaskar.com marked Marathi - it's Hindi",
+      "evidence": "bhaskar.com declares <html lang=\"hi\">. The Marathi edition is divyamarathi.bhaskar.com (lang=\"mr\"). Looks like the subdomain got rolled up into the parent domain.",
+      "why_it_matters": "Hindi buyers never see one of the biggest Hindi news sites; Marathi buyers get served Hindi pages.",
+      "fix": "Hindi. Keep subdomains as their own properties when their language differs."
+    },
+    {
+      "id": "I07",
+      "top5": "T2",
+      "rows": "8",
+      "field": "language",
+      "severity": "Critical",
+      "found_by": "manual (store listings)",
+      "issue": "Zee News app marked Punjabi - it's Hindi",
+      "evidence": "Play Store title 'Zee News: Live News in Hindi', iOS bundle com.zeenews.hindiNews. The listing names 9 languages and Punjabi isn't one of them.",
+      "why_it_matters": "Same silent miss as I06.",
+      "fix": "Primary language Hindi; list the other 8 as secondary."
+    },
+    {
+      "id": "I08",
+      "top5": "T2",
+      "rows": "10",
+      "field": "language",
+      "severity": "Critical",
+      "found_by": "crawler",
+      "issue": "ndtv.in marked English - it's NDTV India, the Hindi site",
+      "evidence": "ndtv.in declares <html lang=\"hi\"> and its title starts 'Hindi News' and ends 'NDTV India' (fetched 13 Dec 2026). It also serves the same ads.txt as ndtv.com.",
+      "why_it_matters": "A Hindi news site sold as English. Also why ndtv.in carries a lower floor than ndtv.com, maybe.",
+      "fix": "Hindi."
+    },
+    {
+      "id": "I09",
+      "top5": "T2",
+      "rows": "16",
+      "field": "language",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "sarkariresult.com marked Hindi - the site is English",
+      "evidence": "<html lang=\"en-US\">, English title and content. The audience is Hindi-belt, which is probably where 'Hindi' came from.",
+      "why_it_matters": "Mixes up content language and audience language. A Hindi creative would land on an English page.",
+      "fix": "Content language en. If audience language matters, make it a separate field."
+    },
+    {
+      "id": "I10",
+      "top5": "T2",
+      "rows": "1, 2",
+      "field": "language",
+      "severity": "Medium",
+      "found_by": "manual (store listings)",
+      "issue": "JioHotstar marked 'Hindi, English' only",
+      "evidence": "App Store localisations include hi, en, ta, te, ml, mr; regional Star channels (Suvarna, Jalsha) add kn and bn.",
+      "why_it_matters": "Tamil / Telugu / Bengali buyers would never find the biggest OTT app in India.",
+      "fix": "List all content languages; ideally share of viewing by language."
+    },
+    {
+      "id": "I11",
+      "top5": "T2",
+      "rows": "12, 13",
+      "field": "language",
+      "severity": "Medium",
+      "found_by": "manual (store listings)",
+      "issue": "Way2News languages incomplete and inconsistent",
+      "evidence": "Row 12 says Telugu, row 13 says 'Telugu, Tamil, + Hindi' (looks like two sources glued with '+'). The App Store listing says 8 languages: Telugu, Tamil, Kannada, Hindi, Marathi, Bengali, Malayalam, Gujarati.",
+      "why_it_matters": "Under-sells the app and the '+' string breaks any filter.",
+      "fix": "8 ISO codes, Telugu first (that's where most of its revenue is)."
+    },
+    {
+      "id": "I12",
+      "top5": "T2",
+      "rows": "14",
+      "field": "language",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "dailyhunt.in marked 'Multilingual'",
+      "evidence": "Not a language. The site's own title says 'Personalized News in 14 Indian Languages'.",
+      "why_it_matters": "A language filter can't match 'Multilingual', so Dailyhunt drops out of every language search.",
+      "fix": "List the languages; ideally the share of impressions per language."
+    },
+    {
+      "id": "I13",
+      "top5": "T2",
+      "rows": "11",
+      "field": "language",
+      "severity": "Low",
+      "found_by": "manual (store listings)",
+      "issue": "NDTV app languages incomplete",
+      "evidence": "The Play listing says the app carries NDTV, NDTV World, NDTV India (Hindi), NDTV Marathi, NDTV MP-CG and NDTV Rajasthan.",
+      "why_it_matters": "Minor - Marathi is missing.",
+      "fix": "en, hi, mr."
+    },
+    {
+      "id": "I14",
+      "top5": "T3",
+      "rows": "12, 13",
+      "field": "site_or_app",
+      "severity": "High",
+      "found_by": "script + store listings",
+      "issue": "Way2News is listed twice",
+      "evidence": "Row 13's name 'Way2News - Short News App' is the iOS App Store title (id 1021537384). The Android listing calls it 'Way2News Daily News App' (package sun.way2sms.hyd.com). Same developer site, same app-ads.txt. The two rows disagree on reach (13.5 vs 10), format (Display vs Video), platform (App vs Mobile OTT) and language.",
+      "why_it_matters": "A planner picking both double counts reach; a planner picking one doesn't know which numbers to believe.",
+      "fix": "Merged into one property; kept both reported values side by side."
+    },
+    {
+      "id": "I15",
+      "top5": "T3",
+      "rows": "9, 10, 11",
+      "field": "site_or_app",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "Three NDTV rows, one publisher",
+      "evidence": "ndtv.com and ndtv.in serve byte-identical ads.txt files (same sha256) declaring OWNERDOMAIN=ndtv.com; all three sell through NDTV Convergence's seats.",
+      "why_it_matters": "Not duplicates (different properties) but their reach overlaps, so summing 45 + 18 + 12.2 overstates it.",
+      "fix": "Group under publisher NDTV Convergence; show reach per property and a de-duplicated publisher total when we have it."
+    },
+    {
+      "id": "I16",
+      "top5": "T3",
+      "rows": "6, 7",
+      "field": "site_or_app",
+      "severity": "Low",
+      "found_by": "script",
+      "issue": "bhaskar.com and the Dainik Bhaskar app are the same publisher",
+      "evidence": "Both point to bhaskar.com (ads.txt / app-ads.txt) and D B Corp's seats.",
+      "why_it_matters": "Overlapping reach again.",
+      "fix": "Group under D B Corp."
+    },
+    {
+      "id": "I17",
+      "top5": "T3",
+      "rows": "1, 2",
+      "field": "site_or_app",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "JioHotstar is sold under many seller names",
+      "evidence": "In sellers.json the same inventory sits under 'JioStar India', 'Viacom 18 Media', 'Novi Digital Entertainment', 'Hotstar', 'Jiostar Sports PG', 'Voot (via EB)' - leftovers from the Star / Viacom18 / JioCinema merger.",
+      "why_it_matters": "This is exactly how one property turns into several rows when each platform names it differently.",
+      "fix": "Map every seller name/seat to the one property ID; keep the legacy names as aliases."
+    },
+    {
+      "id": "I18",
+      "top5": "T3",
+      "rows": "11",
+      "field": "site_or_app",
+      "severity": "Medium",
+      "found_by": "manual (store listings)",
+      "issue": "'NDTV' app is ambiguous",
+      "evidence": "NDTV publishes several apps (NDTV News, NDTV Profit, NDTV Cricket, NDTV Shopping). I assumed the main news app (Android com.july.ndtv, iOS 377869410).",
+      "why_it_matters": "Can't verify or target an app without knowing which one it is.",
+      "fix": "Store the bundle IDs. Needs confirming with the source platform."
+    },
+    {
+      "id": "I19",
+      "top5": "T3",
+      "rows": "all",
+      "field": "site_or_app",
+      "severity": "High",
+      "found_by": "script",
+      "issue": "No stable IDs at all",
+      "evidence": "site_or_app mixes domains (ndtv.in), brand names (JioHotstar) and store titles (Way2News - Short News App). No bundle IDs, no store IDs, no CTV app IDs.",
+      "why_it_matters": "Root cause of I14-I18: without IDs you can't dedupe, can't check ads.txt, can't put the property in a DV360 deal.",
+      "fix": "Canonical ID per property (registry/properties.json is a 15-row version of this)."
+    },
+    {
+      "id": "I20",
+      "top5": "T4",
+      "rows": "3, 4, 6, 7, 8, 9, 10, 12, 14, 15, 16",
+      "field": "reach_m",
+      "severity": "High",
+      "found_by": "script",
+      "issue": "Reach values are a round number x 0.9",
+      "evidence": "315 = 350x0.9, 45 = 50x0.9, 31.5 = 35x0.9, 22.5 = 25x0.9, 9 = 10x0.9, 18 = 20x0.9, 13.5 = 15x0.9, 7.2 = 8x0.9, 27 = 30x0.9. 11 of 16 rows fit exactly, and tv9hindi's 18M does too. The 5 that don't fit (330, 130.4, 30, 12.2, 10) probably come from other sources.",
+      "why_it_matters": "My read: one platform takes the publisher's declared number and knocks off 10%. That's a guess dressed up as a measurement.",
+      "fix": "Show the source and method per number; don't show modelled numbers without saying so."
+    },
+    {
+      "id": "I21",
+      "top5": "T4",
+      "rows": "all",
+      "field": "reach_m",
+      "severity": "High",
+      "found_by": "manual",
+      "issue": "'reach_m' isn't defined",
+      "evidence": "No metric (users? devices? households?), no geography, period, source or date anywhere in the export.",
+      "why_it_matters": "Planners compare and add these numbers. Different units across rows make that meaningless.",
+      "fix": "Metric, unit, period, source and as-of date next to every reach number."
+    },
+    {
+      "id": "I22",
+      "top5": "T4",
+      "rows": "2",
+      "field": "reach_m",
+      "severity": "High",
+      "found_by": "manual",
+      "issue": "JioHotstar CTV 130.4M is about twice every CTV home in India",
+      "evidence": "India has ~62-65M CTV households and ~207M CTV viewers (WPP Media + The Trade Desk with Ormax, 2026). 130.4M only works as people (co-viewing), not homes or devices. The decimal also suggests a different source from the rest.",
+      "why_it_matters": "If a planner reads it as households (the usual CTV unit) the plan is off by 2x. And rows 1 + 2 overlap.",
+      "fix": "State the unit; show households and persons separately for CTV."
+    },
+    {
+      "id": "I23",
+      "top5": "T4",
+      "rows": "1",
+      "field": "reach_m",
+      "severity": "Medium",
+      "found_by": "manual",
+      "issue": "JioHotstar mobile 330M doesn't match what JioStar reports",
+      "evidence": "Reliance reported 451M average monthly active users for FY26 (AGM, June 2026).",
+      "why_it_matters": "Either stale or a different metric (subscribers? ad-supported users?) - can't tell.",
+      "fix": "Same as I21."
+    },
+    {
+      "id": "I24",
+      "top5": "T4",
+      "rows": "9",
+      "field": "reach_m",
+      "severity": "Low",
+      "found_by": "manual",
+      "issue": "ndtv.com 45M vs Comscore 37.3M",
+      "evidence": "Comscore MMX Multi-Platform had NDTV.com at 37.3M users in Feb 2026 (as reported by exchange4media; I couldn't open the article itself).",
+      "why_it_matters": "The console is ~20% above the third-party number. Not crazy, but nobody can tell which is right.",
+      "fix": "Prefer third-party measurement where it exists and show which one is used."
+    },
+    {
+      "id": "I25",
+      "top5": "T4",
+      "rows": "6, 7, 8, 10, 12, 13, 14, 15, 16",
+      "field": "floor_cpm_inr",
+      "severity": "High",
+      "found_by": "script",
+      "issue": "Rs 60 floor on 9 of 16 rows - looks like a default",
+      "evidence": "9 of 16 rows show exactly Rs 60, across very different properties, including a video row.",
+      "why_it_matters": "If the real floor is higher, bids at Rs 60 don't clear and the deal doesn't spend. It also makes 'floor under Rs 100' filters meaningless.",
+      "fix": "Floors should come from the deal itself; flag platform defaults instead of showing them."
+    },
+    {
+      "id": "I26",
+      "top5": "T4",
+      "rows": "13",
+      "field": "floor_cpm_inr",
+      "severity": "Medium",
+      "found_by": "script",
+      "issue": "Video at a display floor",
+      "evidence": "Way2News video at Rs 60 while the other video rows are Rs 218-650.",
+      "why_it_matters": "Either the format or the price is wrong.",
+      "fix": "Confirm with the publisher whether video inventory exists at all."
+    },
+    {
+      "id": "I27",
+      "top5": "T4",
+      "rows": "1 (all)",
+      "field": "floor_cpm_inr",
+      "severity": "Medium",
+      "found_by": "script",
+      "issue": "Floor basis unknown; Rs 218 looks converted",
+      "evidence": "Rs 218 is the only non-round floor (about $2.50 at ~Rs 87/$). Nowhere does it say if floors are gross or net of SpendOptix's curation fee, or the FX date.",
+      "why_it_matters": "Curators that charge a % margin take a median 14% (Jounce Media). If the floor shown is net of that, a planner bidding exactly the floor won't clear.",
+      "fix": "Show the price the DV360 bid has to beat, in INR, with the FX date if converted."
+    },
+    {
+      "id": "I28",
+      "top5": "",
+      "rows": "1, 13 (all)",
+      "field": "platform / environment",
+      "severity": "Medium",
+      "found_by": "script",
+      "issue": "platform and environment overlap and mix device with content",
+      "evidence": "'Mobile OTT' + 'App, OTT' vs 'App' + 'App'; Way2News (a news app) labelled OTT; 'Web/mWeb' merges desktop and mobile web.",
+      "why_it_matters": "A 'mobile' filter can't separate mobile web from desktop, and 'OTT' means nothing if a news app has it.",
+      "fix": "environment (web / app / ctv) + device (mobile / desktop / ctv) + content category, as separate fields."
+    },
+    {
+      "id": "I29",
+      "top5": "",
+      "rows": "all",
+      "field": "(missing)",
+      "severity": "High",
+      "found_by": "manual",
+      "issue": "No source platform, seller or last-updated date per row",
+      "evidence": "The brief says inventory comes from several platforms, but the export doesn't say which row came from where or when.",
+      "why_it_matters": "When two platforms disagree (Way2News) nobody can tell which to trust or who to ask.",
+      "fix": "Keep source, seller ID, deal ID and last-verified date on every row."
+    },
+    {
+      "id": "I30",
+      "top5": "",
+      "rows": "all",
+      "field": "(missing)",
+      "severity": "Medium",
+      "found_by": "manual",
+      "issue": "No geography or content category",
+      "evidence": "No state split, no category column (news vs entertainment vs jobs).",
+      "why_it_matters": "The planner query in part 3 (Hindi news, UP) can't be answered properly.",
+      "fix": "State split from the bid stream (ISO 3166-2, e.g. IN-UP) and IAB content category."
+    },
+    {
+      "id": "S01",
+      "top5": "",
+      "rows": "12, 13",
+      "field": "supply path",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "Way2News's supply is mostly resellers and unlisted seats",
+      "evidence": "app-ads.txt: 7,996 lines across 623 ad systems, 85% RESELLER. Of 413 DIRECT lines I could check, 2 are Way2News's own seats (Google, InMobi) and 175 name seats that aren't in the exchange's sellers.json.",
+      "why_it_matters": "A curated deal that isn't pinned to the own seat could be bought through any of these middlemen.",
+      "fix": "Pin deals to the publisher's own seat (Google pub-5935134472332636 / InMobi)."
+    },
+    {
+      "id": "S02",
+      "top5": "",
+      "rows": "9, 10",
+      "field": "supply path",
+      "severity": "Low",
+      "found_by": "crawler",
+      "issue": "Even good files have noise",
+      "evidence": "ndtv.in authorises PubMatic seat 165691 as DIRECT; PubMatic's sellers.json says that seat belongs to Fugo Games (fugo.com.tr). The same line is in hotstar.com's file. 16 of 113 checked DIRECT lines name seats that aren't in sellers.json.",
+      "why_it_matters": "Not fraud by itself, but it's why checking 'ads.txt exists' isn't enough.",
+      "fix": "Raise with the publisher; only package their own seats."
+    },
+    {
+      "id": "S03",
+      "top5": "",
+      "rows": "all",
+      "field": "supply path",
+      "severity": "Medium",
+      "found_by": "crawler",
+      "issue": "About 29% of DIRECT lines name a seat that sellers.json doesn't list",
+      "evidence": "Across the 12 distinct files (ndtv.com and ndtv.in serve the same one), 502 of 1,737 DIRECT lines that I could look up have no matching seat in that exchange's sellers.json (28.9%): closed seats, typos, or sellers.json files that are incomplete. Only 83 are the publisher's own seat (+51 that carry the publisher's name but no matching domain). For scale, IAB Europe's 2025 study matched ~79% of ads.txt lines.",
+      "why_it_matters": "ads.txt files rot. A one-off check goes stale; this needs to run on a schedule.",
+      "fix": "Re-run the crawler weekly and alert on changes."
+    },
+    {
+      "id": "A01",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "household_income",
+      "severity": "Low",
+      "found_by": "script",
+      "issue": "Income shares add to 101%",
+      "evidence": "4 + 12 + 27 + 33 + 25 = 101. Five shares rounded to whole numbers can add to 101 legitimately, but nothing on screen says they're rounded.",
+      "why_it_matters": "Small, but it's the first thing a planner adds up, and with no explanation it reads as 'nobody checked these numbers'.",
+      "fix": "Show one decimal or a 'rounded' note; check sums at ingest. I didn't change the numbers (cleaned file has a normalised column next to them)."
+    },
+    {
+      "id": "A02",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "household_income",
+      "severity": "Medium",
+      "found_by": "manual",
+      "issue": "Income period and source not stated",
+      "evidence": "Is Rs 1,00,000+ monthly or yearly? Household income for a website's visitors must be modelled - by whom, from what?",
+      "why_it_matters": "Can't be compared with anything else.",
+      "fix": "Show period, source and method."
+    },
+    {
+      "id": "A03",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "household_income",
+      "severity": "Medium",
+      "found_by": "manual",
+      "issue": "Income bands don't map to DV360",
+      "evidence": "DV360 household-income targeting is available for India (Google Ad Manager and YouTube inventory, per the DV360 help centre) but uses percentile tiers: Top 10%, 11-20%, 21-30%, 31-40%, 41-50%, Lower 50%, Unknown. Not rupee bands.",
+      "why_it_matters": "A planner can't turn this split into a targeting setting.",
+      "fix": "Show it in DV360's tiers (or both)."
+    },
+    {
+      "id": "A04",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "gender / age",
+      "severity": "High",
+      "found_by": "manual",
+      "issue": "Gender and age are separate, so 'women 25-34' can't be derived",
+      "evidence": "Only marginals: 38% female, 26% aged 25-34. 38% x 26% = 9.9% (about 1.8M of 18M) only if gender and age are independent, which they usually aren't.",
+      "why_it_matters": "This is exactly the question in part 3 of the brief.",
+      "fix": "Store a gender x age table (ideally x state)."
+    },
+    {
+      "id": "A05",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "all",
+      "severity": "Medium",
+      "found_by": "manual",
+      "issue": "No unknown bucket, source, sample or date",
+      "evidence": "Gender adds to exactly 100% with no 'unknown', which usually means unknowns were imputed. Not stated whether shares are of users or impressions.",
+      "why_it_matters": "Can't judge how much to trust it.",
+      "fix": "Show unknown %, source, sample size and as-of date."
+    },
+    {
+      "id": "A06",
+      "top5": "T5",
+      "rows": "audience split",
+      "field": "(missing row)",
+      "severity": "Medium",
+      "found_by": "script",
+      "issue": "tv9hindi.com has a split but no row in the export",
+      "evidence": "The console shows its audience split (18M reach) but it isn't one of the 16 rows. It is real inventory: its own seats are on OpenX, PubMatic, Equativ, Sharethrough and Magnite.",
+      "why_it_matters": "Either the export is incomplete or the two views come from different data. It's also the best match for the planner's Hindi-news query.",
+      "fix": "Check the export / view join."
+    },
+    {
+      "id": "A07",
+      "top5": "",
+      "rows": "audience split",
+      "field": "age",
+      "severity": "Low",
+      "found_by": "manual",
+      "issue": "55+ is one bucket",
+      "evidence": "DV360 has 55-64, 65+ and unknown.",
+      "why_it_matters": "Lossy mapping, minor.",
+      "fix": "Use DV360's age buckets."
+    },
+    {
+      "id": "A08",
+      "top5": "",
+      "rows": "audience split",
+      "field": "ads.txt",
+      "severity": "Low",
+      "found_by": "crawler",
+      "issue": "tv9hindi.com's OWNERDOMAIN doesn't match its own seats",
+      "evidence": "ads.txt declares OWNERDOMAIN=tv9telugu.com but TV9's seats in sellers.json use tv9.com.",
+      "why_it_matters": "A strict automatic check would wrongly fail TV9.",
+      "fix": "Tell the publisher; match on the registry's list of company domains meanwhile."
+    }
+  ],
+  "audience": {
+    "site": "tv9hindi.com",
+    "reach_m": 18,
+    "rows": [
+      {
+        "site": "tv9hindi.com",
+        "dimension": "gender",
+        "bucket": "Male",
+        "share_pct_reported": 62,
+        "share_pct_normalised": 62,
+        "approx_users_m": 11.16,
+        "dv360_bucket": "Male",
+        "note": "no unknown bucket (DV360 has one). 100% known usually means unknowns were filled in"
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "gender",
+        "bucket": "Female",
+        "share_pct_reported": 38,
+        "share_pct_normalised": 38,
+        "approx_users_m": 6.84,
+        "dv360_bucket": "Female",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "age",
+        "bucket": "18-24",
+        "share_pct_reported": 18,
+        "share_pct_normalised": 18,
+        "approx_users_m": 3.24,
+        "dv360_bucket": "18-24",
+        "note": "no under-18 or unknown bucket"
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "age",
+        "bucket": "25-34",
+        "share_pct_reported": 26,
+        "share_pct_normalised": 26,
+        "approx_users_m": 4.68,
+        "dv360_bucket": "25-34",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "age",
+        "bucket": "35-44",
+        "share_pct_reported": 24,
+        "share_pct_normalised": 24,
+        "approx_users_m": 4.32,
+        "dv360_bucket": "35-44",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "age",
+        "bucket": "45-54",
+        "share_pct_reported": 14,
+        "share_pct_normalised": 14,
+        "approx_users_m": 2.52,
+        "dv360_bucket": "45-54",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "age",
+        "bucket": "55+",
+        "share_pct_reported": 18,
+        "share_pct_normalised": 18,
+        "approx_users_m": 3.24,
+        "dv360_bucket": "55-64 + 65+ (DV360 splits these)",
+        "note": "one bucket here, two in DV360"
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "household_income",
+        "bucket": "Premium (Rs 1,00,000+)",
+        "share_pct_reported": 4,
+        "share_pct_normalised": 3.96,
+        "approx_users_m": 0.72,
+        "dv360_bucket": "no match (see note)",
+        "note": "adds to 101 (rounding?). Monthly or yearly not stated, source not stated. DV360 uses percentile tiers instead: Top 10%, 11-20%, 21-30%, 31-40%, 41-50%, Lower 50%"
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "household_income",
+        "bucket": "Upper-Middle (Rs 60,000-99,999)",
+        "share_pct_reported": 12,
+        "share_pct_normalised": 11.88,
+        "approx_users_m": 2.16,
+        "dv360_bucket": "no match (see note)",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "household_income",
+        "bucket": "Middle (Rs 30,000-59,999)",
+        "share_pct_reported": 27,
+        "share_pct_normalised": 26.73,
+        "approx_users_m": 4.86,
+        "dv360_bucket": "no match (see note)",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "household_income",
+        "bucket": "Lower-Middle (Rs 15,000-29,999)",
+        "share_pct_reported": 33,
+        "share_pct_normalised": 32.67,
+        "approx_users_m": 5.94,
+        "dv360_bucket": "no match (see note)",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "household_income",
+        "bucket": "Value (under Rs 15,000)",
+        "share_pct_reported": 25,
+        "share_pct_normalised": 24.75,
+        "approx_users_m": 4.5,
+        "dv360_bucket": "no match (see note)",
+        "note": ""
+      },
+      {
+        "site": "tv9hindi.com",
+        "dimension": "derived (NOT reliable)",
+        "bucket": "Female 25-34, only if gender and age were independent",
+        "share_pct_reported": "",
+        "share_pct_normalised": 9.9,
+        "approx_users_m": 1.8,
+        "dv360_bucket": "Female + 25-34",
+        "note": "38% x 26% assumes gender and age are independent, which they usually aren't. Only there to size the question; the real number needs a gender x age table"
+      }
+    ],
+    "women_25_34_if_independent": {
+      "share_pct": 9.9,
+      "users_m": 1.8
+    }
+  },
+  "sources": [
+    {
+      "group": "Standards",
+      "label": "IAB Tech Lab: ads.txt / app-ads.txt (1.1)",
+      "url": "https://iabtechlab.com/ads-txt/",
+      "used_for": "file format, DIRECT vs RESELLER, OWNERDOMAIN / MANAGERDOMAIN"
+    },
+    {
+      "group": "Standards",
+      "label": "IAB Tech Lab: sellers.json",
+      "url": "https://iabtechlab.com/sellers-json/",
+      "used_for": "seller_type, domain, confidential seats"
+    },
+    {
+      "group": "Standards",
+      "label": "IAB Tech Lab: OpenRTB 2.6",
+      "url": "https://github.com/InteractiveAdvertisingBureau/openrtb2.x/blob/main/2.6.md",
+      "used_for": "geo.region is an ISO 3166-2 code, so state targeting needs IN-UP etc."
+    },
+    {
+      "group": "Standards",
+      "label": "ISO 3166-2:IN (Indian state codes)",
+      "url": "https://en.wikipedia.org/wiki/ISO_3166-2:IN",
+      "used_for": "IN-UP = Uttar Pradesh"
+    },
+    {
+      "group": "Standards",
+      "label": "ISO 639-1 language codes",
+      "url": "https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes",
+      "used_for": "hi, mr, te... in the cleaned file"
+    },
+    {
+      "group": "DV360",
+      "label": "DV360 Help: household income targeting (country list includes India)",
+      "url": "https://support.google.com/displayvideo/answer/6071542",
+      "used_for": "A03"
+    },
+    {
+      "group": "DV360",
+      "label": "DV360 API: HouseholdIncome",
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/HouseholdIncome",
+      "used_for": "percentile tiers (Top 10% ... Lower 50%, Unknown)"
+    },
+    {
+      "group": "DV360",
+      "label": "DV360 API: AgeRange",
+      "url": "https://developers.google.com/display-video/api/reference/rest/v4/AgeRange",
+      "used_for": "55-64 and 65+ are separate, plus Unknown (A07)"
+    },
+    {
+      "group": "Market facts",
+      "label": "JioHotstar 451M monthly users in FY26 (indiantelevision.com, 20 Jun 2026)",
+      "url": "https://www.indiantelevision.com/iworld/jiohotstar-clocks-451-million-monthly-users-in-fy26-says-ambani/",
+      "used_for": "I23"
+    },
+    {
+      "group": "Market facts",
+      "label": "India's CTV audience: 207M viewers, ~62-65M homes (exchange4media, 2026)",
+      "url": "https://www.exchange4media.com/digital-news/indias-ctv-audience-hits-207-million-as-rural-viewing-doubles-reshaping-tv-advertising-157474.html",
+      "used_for": "I22"
+    },
+    {
+      "group": "Market facts",
+      "label": "ndtv.com 37.3M users, Feb 2026 Comscore (exchange4media; page blocks bots, figure from the search snippet)",
+      "url": "https://www.exchange4media.com/industry-briefing-news/ndtvcom-remains-most-visited-english-news-site-in-india-153186.html",
+      "used_for": "I24"
+    },
+    {
+      "group": "Market facts",
+      "label": "Netflix ad tier: 15 new markets for 2027, India not one of them (medianews4u, 21 Oct 2026)",
+      "url": "https://www.medianews4u.com/netflix-lowers-2026-ad-revenue-target-to-2-7-billion-plans-expansion-into-15-new-markets/",
+      "used_for": "I03"
+    },
+    {
+      "group": "Market facts",
+      "label": "Roblox ad age rules and user ages (AdExchanger, 4 Jun 2026)",
+      "url": "https://www.adexchanger.com/gaming/roblox-opens-up-advertising-to-kids-under-13/",
+      "used_for": "I04"
+    },
+    {
+      "group": "Market facts",
+      "label": "WhatsApp ads in the Updates tab, bought via Meta's tools (Meta newsroom, 16 Jun 2025)",
+      "url": "https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/",
+      "used_for": "I02"
+    },
+    {
+      "group": "Market facts",
+      "label": "Curation fees: median 14% where curators charge a margin (Jounce Media via AdExchanger)",
+      "url": "https://www.adexchanger.com/programmatic/publishers-dont-fear-curation-fees-theyre-just-the-same-old-ad-tech-tax",
+      "used_for": "I27"
+    },
+    {
+      "group": "Market facts",
+      "label": "IAB Europe supply-chain transparency study, Aug 2025: ~79% of ads.txt lines matched sellers.json (PPC Land)",
+      "url": "https://ppc.land/european-publishers-show-73-adoption-of-supply-chain-transparency-standards/",
+      "used_for": "for scale next to my 29% unlisted DIRECT lines (S03)"
+    },
+    {
+      "group": "Regulation",
+      "label": "DPDP Rules 2025 notified, PIB backgrounder (14 Nov 2025)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655",
+      "used_for": "I04: no tracking or targeted ads to under-18s"
+    },
+    {
+      "group": "Regulation",
+      "label": "DPDP Rules 2025, which rules start when (SCC Online)",
+      "url": "https://www.scconline.com/blog/post/2025/11/14/meity-notified-digital-personal-data-protection-rules-2025/",
+      "used_for": "I04: most obligations, incl. children's, from 13 May 2027"
+    },
+    {
+      "group": "Store listings",
+      "label": "Way2News on the App Store (8 languages)",
+      "url": "https://apps.apple.com/in/app/way2news-short-news-app/id1021537384",
+      "used_for": "I11, I14"
+    },
+    {
+      "group": "Store listings",
+      "label": "Zee News on Google Play (9 languages, no Punjabi)",
+      "url": "https://play.google.com/store/apps/details?id=com.zeenews.hindinews",
+      "used_for": "I07"
+    },
+    {
+      "group": "Store listings",
+      "label": "NDTV on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.july.ndtv",
+      "used_for": "I13, I18"
+    }
+  ]
+}
