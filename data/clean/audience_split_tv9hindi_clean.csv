@@ -1,0 +1,14 @@
+site,dimension,bucket,share_pct_reported,share_pct_normalised,approx_users_m,dv360_bucket,note
+tv9hindi.com,gender,Male,62,62,11.16,Male,no unknown bucket (DV360 has one). 100% known usually means unknowns were filled in
+tv9hindi.com,gender,Female,38,38,6.84,Female,
+tv9hindi.com,age,18-24,18,18,3.24,18-24,no under-18 or unknown bucket
+tv9hindi.com,age,25-34,26,26,4.68,25-34,
+tv9hindi.com,age,35-44,24,24,4.32,35-44,
+tv9hindi.com,age,45-54,14,14,2.52,45-54,
+tv9hindi.com,age,55+,18,18,3.24,55-64 + 65+ (DV360 splits these),"one bucket here, two in DV360"
+tv9hindi.com,household_income,"Premium (Rs 1,00,000+)",4,3.96,0.72,no match (see note),"adds to 101 (rounding?). Monthly or yearly not stated, source not stated. DV360 uses percentile tiers instead: Top 10%, 11-20%, 21-30%, 31-40%, 41-50%, Lower 50%"
+tv9hindi.com,household_income,"Upper-Middle (Rs 60,000-99,999)",12,11.88,2.16,no match (see note),
+tv9hindi.com,household_income,"Middle (Rs 30,000-59,999)",27,26.73,4.86,no match (see note),
+tv9hindi.com,household_income,"Lower-Middle (Rs 15,000-29,999)",33,32.67,5.94,no match (see note),
+tv9hindi.com,household_income,"Value (under Rs 15,000)",25,24.75,4.5,no match (see note),
+tv9hindi.com,derived (NOT reliable),"Female 25-34, only if gender and age were independent",,9.9,1.8,Female + 25-34,"38% x 26% assumes gender and age are independent, which they usually aren't. Only there to size the question; the real number needs a gender x age table"

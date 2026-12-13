@@ -1,0 +1,17 @@
+row,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,environment_clean,property_id,status,note
+1,JioHotstar,Mobile OTT,"App, OTT",Video,330,218,"Hindi, English",app,app:jiohotstar,check,
+2,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",ctv,ctv:jiohotstar,check,
+3,facebook.com,Web,Web/mWeb,Display,315,80,English,web,web:facebook.com,removed,
+4,whatsapp.com,Web,Web/mWeb,Display,45,150,English,web,web:whatsapp.com,removed,
+5,Netflix,CTV,CTV,Video,30,650,"Hindi, English",ctv,ctv:netflix,removed,
+6,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Marathi,web,web:bhaskar.com,ready,
+7,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,app,app:dainik-bhaskar,ready,
+8,Zee News,App,App,Display,9,60,Punjabi,app,app:zee-news,ready,
+9,ndtv.com,Web,Web/mWeb,Display,45,80,English,web,web:ndtv.com,ready,
+10,ndtv.in,Web,Web/mWeb,Display,18,60,English,web,web:ndtv.in,ready,
+11,NDTV,App,App,Display,12.2,80,"English, Hindi",app,app:ndtv,check,
+12,Way2News,App,App,Display,13.5,60,Telugu,app,app:way2news,check,same property as row 13
+13,Way2News - Short News App,Mobile OTT,"App, OTT",Video,10,60,"Telugu, Tamil, + Hindi",app,app:way2news,check,same property as row 12; name is the iOS App Store title of 1021537384
+14,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Multilingual,web,web:dailyhunt.in,check,
+15,Roblox,App,App,Display,7.2,60,English,app,app:roblox,restricted,
+16,sarkariresult.com,Web,Web/mWeb,Display,27,60,Hindi,web,web:sarkariresult.com,restricted,

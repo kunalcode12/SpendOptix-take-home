@@ -1,0 +1,18 @@
+check,rows,detail
+no stable ID,"1, 2, 5, 7, 8, 11, 12, 13, 15","7 rows are domains, 9 are just names. No bundle ID or store ID anywhere, so apps can't be matched to app-ads.txt or deduped safely"
+"same brand, separate properties","1, 2","JioHotstar (app), JioHotstar (ctv): not duplicates, but their reach overlaps so it can't be added up"
+"same brand, separate properties","6, 7","bhaskar.com (web), Dainik Bhaskar (app): not duplicates, but their reach overlaps so it can't be added up"
+"same brand, separate properties","9, 10, 11","ndtv.com (web), ndtv.in (web), NDTV (app): not duplicates, but their reach overlaps so it can't be added up"
+probable duplicate,"12, 13","""Way2News"" and ""Way2News - Short News App"": same brand, same environment (app), but reach 13.5 vs 10, format Display vs Video, language ""Telugu"" vs ""Telugu, Tamil, + Hindi"""
+reach = round number x 0.9,"3, 4, 6, 7, 8, 9, 10, 12, 14, 15, 16","11 of 16 rows (by chance you'd expect ~1.8): 315=350x0.9, 45=50x0.9, 31.5=35x0.9, 22.5=25x0.9, 9=10x0.9, 45=50x0.9, 18=20x0.9, 13.5=15x0.9, 13.5=15x0.9, 7.2=8x0.9, 27=30x0.9. The audience view's 18M for tv9hindi.com fits too. Rows that don't fit: 330, 130.4, 30, 12.2, 10"
+same floor on most rows,"6, 7, 8, 10, 12, 13, 14, 15, 16","Rs 60 on 9 of 16 rows, across very different properties and both formats. Looks like a default, not a real floor"
+video priced like display,13,"Way2News - Short News App video at Rs 60; other video rows are Rs 218-650, display median is Rs 60"
+non-round floor,1,"Rs 218 is the only floor that isn't a multiple of 10. Rs 218 / 87 = $2.51, so it looks like a USD floor converted at some point (rate and date unknown)"
+language field is not a list of languages,"13, 14","row 13 ""Telugu, Tamil, + Hindi"", row 14 ""Multilingual"""
+two values in one field,"1, 13","environment = ""App, OTT"""
+content type used as a platform,"1, 13","JioHotstar: ""Mobile OTT"" / ""App, OTT"", Way2News - Short News App: ""Mobile OTT"" / ""App, OTT"". OTT describes the content, not the device"
+desktop and mobile web in one value,"3, 4, 6, 9, 10, 14, 16","""Web/mWeb"" on 7 rows: a mobile-only plan can't tell how much of these is mobile"
+walled garden,"3, 4","facebook.com, whatsapp.com: Meta sells these only in its own ads manager, never through an SSP or a DV360 deal"
+audience shares do not add to 100,,"tv9hindi.com household_income: 4 + 12 + 27 + 33 + 25 = 101. Could be rounding, but it isn't shown"
+no unknown bucket in the audience split,,"gender, age, household_income have no ""unknown"" share"
+audience split for a site that is not in the export,,tv9hindi.com (18M) has a split but no row
